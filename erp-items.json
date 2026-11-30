@@ -1,6 +1,6 @@
 {
-  "source": "erp-priced-items_c9a6.tsv",
-  "imported": "2026-11-27",
+  "source": "erp-new-items.tsv",
+  "imported": "2026-11-30",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -466,6 +466,16 @@
         {
           "part_number": "DMR-363X-1000",
           "description": "DataMatrix reader, fixed mount with PowerGrid"
+        }
+      ]
+    },
+    {
+      "brand": "DECKEL MAHO",
+      "brand_slug": "deckel-maho",
+      "parts": [
+        {
+          "part_number": "123687",
+          "description": "Maho Doppelgreifer für MAHO MH 600 E inklusive Zubehör"
         }
       ]
     },
@@ -1618,6 +1628,16 @@
       ]
     },
     {
+      "brand": "Minimax",
+      "brand_slug": "minimax",
+      "parts": [
+        {
+          "part_number": "186004",
+          "description": "Düse Nozzle Ar/N2 - Art. Nr. 186004"
+        }
+      ]
+    },
+    {
       "brand": "Mori Seiki",
       "brand_slug": "mori-seiki",
       "parts": [
@@ -1748,6 +1768,10 @@
           "description": "Gasket"
         },
         {
+          "part_number": "4021800009",
+          "description": "OIL FILTER ELEMENT"
+        },
+        {
           "part_number": "5240160321",
           "description": "Valve cover gasket"
         },
@@ -1780,8 +1804,36 @@
           "description": "Gasket"
         },
         {
+          "part_number": "5501425880",
+          "description": "GASKET"
+        },
+        {
+          "part_number": "5502035780",
+          "description": "GASKET"
+        },
+        {
           "part_number": "553 203 0480",
           "description": "Gasket"
+        },
+        {
+          "part_number": "5552010005",
+          "description": "SHAFT"
+        },
+        {
+          "part_number": "5562010105",
+          "description": "SHAFT"
+        },
+        {
+          "part_number": "5592000901",
+          "description": "COOLANT PUMP"
+        },
+        {
+          "part_number": "5592001001",
+          "description": "WATER PUMP"
+        },
+        {
+          "part_number": "5592010007",
+          "description": "IMPELLER"
         },
         {
           "part_number": "700 429 033000",
@@ -1804,8 +1856,16 @@
           "description": "O-Ring for various MTU engines"
         },
         {
+          "part_number": "700429260000",
+          "description": "O-RING"
+        },
+        {
           "part_number": "8591840006",
           "description": "Lube Oil Filter Element"
+        },
+        {
+          "part_number": "8692030121",
+          "description": "ACTUATOR"
         },
         {
           "part_number": "X52404500059",
@@ -3106,6 +3166,16 @@
       ]
     },
     {
+      "brand": "TER",
+      "brand_slug": "ter",
+      "parts": [
+        {
+          "part_number": "PF33752100",
+          "description": "Limit Switch PF33752100 TER Series 7000"
+        }
+      ]
+    },
+    {
       "brand": "TERMET",
       "brand_slug": "termet",
       "parts": [
@@ -3302,6 +3372,10 @@
         {
           "part_number": "602806",
           "description": "VIQUA UV Max Ersatzstrahler Typ E4/E4+ frachtfrei"
+        },
+        {
+          "part_number": "650733R-001",
+          "description": "Power Supply (EX. 650718 )"
         }
       ]
     },

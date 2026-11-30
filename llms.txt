@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-169 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302265 part references.
+172 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302279 part references.
 
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
@@ -49,6 +49,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [CIEMME](https://abcspareparts.eu/marche/ciemme.html): 974400110000
 - [CISCO](https://abcspareparts.eu/marche/cisco.html): ABC04016
 - [Cognex](https://abcspareparts.eu/marche/cognex.html): DataMan 300 – 10.3mm Liquid Lens Kit, DMR-363X-1000
+- [DECKEL MAHO](https://abcspareparts.eu/marche/deckel-maho.html): 123687
 - [DESOUTTER](https://abcspareparts.eu/marche/desoutter.html): 6155680335
 - [Deutz](https://abcspareparts.eu/marche/deutz.html): 13194, 14772, 15269, 16501 (+6 more)
 - [DNH](https://abcspareparts.eu/marche/dnh.html): DH30, DST100
@@ -113,10 +114,11 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Mellor Electric](https://abcspareparts.eu/marche/mellor-electric.html): MREL119040212213
 - [METEOR](https://abcspareparts.eu/marche/meteor.html): 00.002.618
 - [Mettler Toledo](https://abcspareparts.eu/marche/mettler-toledo.html): 119106, 119171, 51119547, 51119999
+- [Minimax](https://abcspareparts.eu/marche/minimax.html): 186004
 - [Mori Seiki](https://abcspareparts.eu/marche/mori-seiki.html): RIBSTAR BELT 15PK2008
 - [MOTOR POWER COMPANY](https://abcspareparts.eu/marche/motor-power-company.html): T.115.SR.7.R.L.17.501.A.16.116
 - [MST](https://abcspareparts.eu/marche/mst.html): 028603, 135859, 149826, 2485C041 (+15 more)
-- [MTU](https://abcspareparts.eu/marche/mtu.html): 000 N 13 235 E1, 002 997 0348, 007 603 010110, 009 997 2445 (+21 more)
+- [MTU](https://abcspareparts.eu/marche/mtu.html): 000 N 13 235 E1, 002 997 0348, 007 603 010110, 009 997 2445 (+31 more)
 - [MULAG](https://abcspareparts.eu/marche/mulag.html): 102735, 102736, 174126, A110193 (+1 more)
 - [Müller Martini](https://abcspareparts.eu/marche/muller-martini.html): 0031.5754, 0040.0598, 0306.1115.4, 0306.1116.4 (+6 more)
 - [NEWHAVEN DISPLAY](https://abcspareparts.eu/marche/newhaven-display.html): NHD-0220JZ-FL-GBW
@@ -172,6 +174,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [SYM BANG](https://abcspareparts.eu/marche/sym-bang.html): A18065V2HBT-S
 - [Tamagawa](https://abcspareparts.eu/marche/tamagawa.html): 68-2048C/T-L3-12V, TS5013N61
 - [Telemecanique](https://abcspareparts.eu/marche/telemecanique.html): XY2CD01, XZCP0166L10, XUSL2E2BB051N, 90070000 (+6301 listino codes, search on page)
+- [TER](https://abcspareparts.eu/marche/ter.html): PF33752100
 - [TERMET](https://abcspareparts.eu/marche/termet.html): Maintenance kit for EcoCondens-35, Z0720.04.00.10, Z1780.04.00.19, Z1780.04.00.20 (+3 more)
 - [TESLA](https://abcspareparts.eu/marche/tesla.html): 1420113-00-B, 1420119-00-B
 - [Thermo Fisher](https://abcspareparts.eu/marche/thermo-fisher.html): 326299G06-AVL, 326301H01-AVL
@@ -181,7 +184,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Turck](https://abcspareparts.eu/marche/turck.html): WKB 3T-*/S90
 - [TWK](https://abcspareparts.eu/marche/twk.html): IW120/24-0,5-KF-S-KH-A17
 - [VERSALIFT](https://abcspareparts.eu/marche/versalift.html): 54022-8, 54143-1, 54153-1 RH S-STK, 58021-110 (+1 more)
-- [Viqua](https://abcspareparts.eu/marche/viqua.html): 002045P, 602665, 602733, 602806
+- [Viqua](https://abcspareparts.eu/marche/viqua.html): 002045P, 602665, 602733, 602806 (+1 more)
 - [Walterscheid](https://abcspareparts.eu/marche/walterscheid.html): KU25-3DP
 - [Wayne](https://abcspareparts.eu/marche/wayne.html): WM008766
 - [Weidmüller](https://abcspareparts.eu/marche/weidmuller.html): 8714260000
@@ -1420,6 +1423,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [CISCO ABC04016](https://abcspareparts.eu/marche/cisco.html#quote=ABC04016) — Cornetta per Cisco SPA504G (Serie SPA 500)
 - [Cognex DataMan 300 – 10.3mm Liquid Lens Kit](https://abcspareparts.eu/marche/cognex.html#quote=DataMan%20300%20%E2%80%93%2010.3mm%20Liquid%20Lens%20Kit) — Liquid lens kit
 - [Cognex DMR-363X-1000](https://abcspareparts.eu/marche/cognex.html#quote=DMR-363X-1000) — DataMatrix reader, fixed mount with PowerGrid
+- [DECKEL MAHO 123687](https://abcspareparts.eu/marche/deckel-maho.html#quote=123687) — Maho Doppelgreifer für MAHO MH 600 E inklusive Zubehör
 - [DESOUTTER 6155680335](https://abcspareparts.eu/marche/desoutter.html#quote=6155680335) — torque sensor
 - [Deutz 13194](https://abcspareparts.eu/marche/deutz.html#quote=13194) — TWIN NIPPLE
 - [Deutz 14772](https://abcspareparts.eu/marche/deutz.html#quote=14772) — O-SEAL
@@ -1637,6 +1641,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Mettler Toledo 119171](https://abcspareparts.eu/parts/mettler-toledo/119171.html) — PT100 Sensor DSC820/821E
 - [Mettler Toledo 51119547](https://abcspareparts.eu/parts/mettler-toledo/51119547.html) — PT100 Ofen DSC821E
 - [Mettler Toledo 51119999](https://abcspareparts.eu/parts/mettler-toledo/51119999.html) — Keramiksensor FRS 5+ (DSC 1/3)
+- [Minimax 186004](https://abcspareparts.eu/marche/minimax.html#quote=186004) — Düse Nozzle Ar/N2 - Art. Nr. 186004
 - [Mori Seiki RIBSTAR BELT 15PK2008](https://abcspareparts.eu/marche/mori-seiki.html#quote=RIBSTAR%20BELT%2015PK2008) — Mori Seiki RIBSTAR BELT 15PK2008
 - [MOTOR POWER COMPANY T.115.SR.7.R.L.17.501.A.16.116](https://abcspareparts.eu/marche/motor-power-company.html#quote=T.115.SR.7.R.L.17.501.A.16.116) — Servomotor
 - [MST 028603](https://abcspareparts.eu/marche/mst.html#quote=028603) — O-Ring
@@ -1664,6 +1669,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [MTU 009 997 2445](https://abcspareparts.eu/marche/mtu.html#quote=009%20997%202445) — O-RING 6 X 2,5
 - [MTU 009 997 8845](https://abcspareparts.eu/marche/mtu.html#quote=009%20997%208845) — O-RING 200 X 4
 - [MTU 0501 303 905](https://abcspareparts.eu/marche/mtu.html#quote=0501%20303%20905) — Gasket
+- [MTU 4021800009](https://abcspareparts.eu/marche/mtu.html#quote=4021800009) — OIL FILTER ELEMENT
 - [MTU 5240160321](https://abcspareparts.eu/marche/mtu.html#quote=5240160321) — Valve cover gasket
 - [MTU 537 220 0078](https://abcspareparts.eu/marche/mtu.html#quote=537%20220%200078) — STOPER
 - [MTU 537 223 0812](https://abcspareparts.eu/marche/mtu.html#quote=537%20223%200812) — ELASTIC MOUNTING
@@ -1672,13 +1678,22 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [MTU 550 204 0080](https://abcspareparts.eu/marche/mtu.html#quote=550%20204%200080) — Gasket
 - [MTU 550 204 0380](https://abcspareparts.eu/marche/mtu.html#quote=550%20204%200380) — Gasket
 - [MTU 550 204 0780](https://abcspareparts.eu/marche/mtu.html#quote=550%20204%200780) — Gasket
+- [MTU 5501425880](https://abcspareparts.eu/marche/mtu.html#quote=5501425880) — GASKET
+- [MTU 5502035780](https://abcspareparts.eu/marche/mtu.html#quote=5502035780) — GASKET
 - [MTU 553 203 0480](https://abcspareparts.eu/marche/mtu.html#quote=553%20203%200480) — Gasket
+- [MTU 5552010005](https://abcspareparts.eu/marche/mtu.html#quote=5552010005) — SHAFT
+- [MTU 5562010105](https://abcspareparts.eu/marche/mtu.html#quote=5562010105) — SHAFT
+- [MTU 5592000901](https://abcspareparts.eu/marche/mtu.html#quote=5592000901) — COOLANT PUMP
+- [MTU 5592001001](https://abcspareparts.eu/marche/mtu.html#quote=5592001001) — WATER PUMP
+- [MTU 5592010007](https://abcspareparts.eu/marche/mtu.html#quote=5592010007) — IMPELLER
 - [MTU 700 429 033000](https://abcspareparts.eu/marche/mtu.html#quote=700%20429%20033000) — O-RING 33 X 3,5
 - [MTU 700 429 126 000](https://abcspareparts.eu/marche/mtu.html#quote=700%20429%20126%20000) — O-RING 126 X 5
 - [MTU 700 429 178 000](https://abcspareparts.eu/marche/mtu.html#quote=700%20429%20178%20000) — O-RING 178 X 6,5
 - [MTU 700429037000](https://abcspareparts.eu/marche/mtu.html#quote=700429037000) — O-Ring for various MTU engines
 - [MTU 700429044001](https://abcspareparts.eu/marche/mtu.html#quote=700429044001) — O-Ring for various MTU engines
+- [MTU 700429260000](https://abcspareparts.eu/marche/mtu.html#quote=700429260000) — O-RING
 - [MTU 8591840006](https://abcspareparts.eu/marche/mtu.html#quote=8591840006) — Lube Oil Filter Element
+- [MTU 8692030121](https://abcspareparts.eu/marche/mtu.html#quote=8692030121) — ACTUATOR
 - [MTU X52404500059](https://abcspareparts.eu/marche/mtu.html#quote=X52404500059) — Spark plug
 - [MTU X59436400023](https://abcspareparts.eu/marche/mtu.html#quote=X59436400023) — Fuel Filter
 - [MTU XP56918300002](https://abcspareparts.eu/marche/mtu.html#quote=XP56918300002) — O-Ring Bottom – Oil Filter Seal
@@ -2028,6 +2043,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Telemecanique ZC2JC13](https://abcspareparts.eu/marche/telemecanique.html#quote=ZC2JC13) — sample code from manufacturer list (request quote, no price shown)
 - [Telemecanique ZCKJ0121](https://abcspareparts.eu/marche/telemecanique.html#quote=ZCKJ0121) — sample code from manufacturer list (request quote, no price shown)
 - [Telemecanique XY2CE1A250](https://abcspareparts.eu/marche/telemecanique.html#quote=XY2CE1A250)
+- [TER PF33752100](https://abcspareparts.eu/marche/ter.html#quote=PF33752100) — Limit Switch PF33752100 TER Series 7000
 - [TERMET Maintenance kit for EcoCondens-35](https://abcspareparts.eu/marche/termet.html#quote=Maintenance%20kit%20for%20EcoCondens-35) — 1.Ionisation electrode Z1780.04.04.002.Electrode gasket Z1780.04.00.203. Ignition electrode Z1780.04.03.004. Gasket ele…
 - [TERMET Z0720.04.00.10](https://abcspareparts.eu/marche/termet.html#quote=Z0720.04.00.10) — Dichtung Frontklappe
 - [TERMET Z1780.04.00.19](https://abcspareparts.eu/marche/termet.html#quote=Z1780.04.00.19) — Elektrodendichtung
@@ -2069,6 +2085,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Viqua 602665](https://abcspareparts.eu/marche/viqua.html#quote=602665) — SLEEVE BOLT FOR A, B/B4/B4-V C/C4/C4-V D/D4/D4-V/PLUS, E/E4/E4-V/PLUS
 - [Viqua 602733](https://abcspareparts.eu/marche/viqua.html#quote=602733) — VIQUA UV Max Quarzschutzrohr Typ E4/E4+
 - [Viqua 602806](https://abcspareparts.eu/marche/viqua.html#quote=602806) — VIQUA UV Max Ersatzstrahler Typ E4/E4+ frachtfrei
+- [Viqua 650733R-001](https://abcspareparts.eu/marche/viqua.html#quote=650733R-001) — Power Supply (EX. 650718 )
 - [Walterscheid KU25-3DP](https://abcspareparts.eu/marche/walterscheid.html#quote=KU25-3DP) — Kupplung
 - [Wayne WM008766](https://abcspareparts.eu/marche/wayne.html#quote=WM008766) — IGEM ISFS LON Board
 - [Weidmüller 8714260000](https://abcspareparts.eu/marche/weidmuller.html#quote=8714260000) — FBCON SS DP PCG 1WAY
@@ -2103,8 +2120,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 Indexable URLs only (no `?part=` / `?lang=` variants — those are client-side UX):
 
 - [Sitemap index](https://abcspareparts.eu/sitemap-index.xml)
-- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 169 high-priority brand URLs
-- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11807 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
+- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 172 high-priority brand URLs
+- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11804 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
 - [Success stories](https://abcspareparts.eu/sitemap-cases.xml)
 - [MVP part pages](https://abcspareparts.eu/sitemap-parts.xml) — dedicated `/parts/{brand}/{code}` URLs
 - [Core pages](https://abcspareparts.eu/sitemap.xml)

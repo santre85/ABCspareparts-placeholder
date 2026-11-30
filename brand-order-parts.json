@@ -1,6 +1,6 @@
 {
-  "source": "ORDINI_ARTICOLI_MARCHE.txt + OFFERTE_ARTICOLI_MARCHE.txt + listini/ + erp-items.json (hydac) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (hydac) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (radio-energie) + erp-items.json (kolbus) + erp-items.json (mulag) + erp-items.json (tld) + erp-items.json (sigloch) + erp-items.json (mst) + erp-items.json (fisher) + erp-items.json (phoenix-contact) + erp-items.json (siemens) + erp-items.json (tld) + erp-items.json (mulag) + erp-items.json (omec) + erp-items.json (siemens) + erp-items.json (phoenix-contact) + erp-items.json (viqua) + erp-items.json (pitco) + erp-items.json (m-and-s-armaturen) + erp-items.json (measurex) + erp-items.json (powasert) + erp-items.json (zetkama) + erp-items.json (parker) + erp-items.json (keystone) + erp-items.json (bosch-rexroth) + erp-items.json (woodward) + erp-items.json (kfm) + erp-items.json (caterpillar) + erp-items.json (nivus) + erp-items.json (siemens) + erp-items.json (woodward) + erp-items.json (novexx) + erp-items.json (fasco) + erp-items.json (smc) + erp-items.json (ascon-technologic) + erp-items.json (rickmeier) + erp-items.json (novexx) + erp-items.json (imi-norgren) + erp-items.json (biesse) + erp-items.json (powasert) + erp-items.json (meteor) + erp-items.json (sulzer) + erp-items.json (kockum-sonics) + erp-items.json (ebro) + erp-items.json (sauro) + erp-items.json (ice) + erp-items.json (zanardo) + erp-items.json (manitou) + erp-items.json (siemens) + erp-items.json (benz-hilgers) + erp-items.json (mac) + erp-items.json (versalift) + erp-items.json (m-and-s-armaturen) + erp-items.json (elumatec) + erp-items.json (imi-norgren) + erp-items.json (rinaldi) + erp-items.json (imi-norgren) + erp-items.json (siemens) + erp-items.json (deutz) + erp-items.json (atlas-filtri) + erp-items.json (sick) + erp-items.json (baumer) + erp-items.json (telemecanique) + erp-items.json (schmersal) + erp-items.json (handtmann) + erp-items.json (haberle) + erp-items.json (woodward) + erp-items.json (mtu) + erp-items.json (imi-norgren) + erp-items.json (westlock) + erp-items.json (mtu) + erp-items.json (siemens)",
-  "generated": "2026-11-27",
+  "source": "ORDINI_ARTICOLI_MARCHE.txt + OFFERTE_ARTICOLI_MARCHE.txt + listini/ + erp-items.json (hydac) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (hydac) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (radio-energie) + erp-items.json (kolbus) + erp-items.json (mulag) + erp-items.json (tld) + erp-items.json (sigloch) + erp-items.json (mst) + erp-items.json (fisher) + erp-items.json (phoenix-contact) + erp-items.json (siemens) + erp-items.json (tld) + erp-items.json (mulag) + erp-items.json (omec) + erp-items.json (siemens) + erp-items.json (phoenix-contact) + erp-items.json (viqua) + erp-items.json (pitco) + erp-items.json (m-and-s-armaturen) + erp-items.json (measurex) + erp-items.json (powasert) + erp-items.json (zetkama) + erp-items.json (parker) + erp-items.json (keystone) + erp-items.json (bosch-rexroth) + erp-items.json (woodward) + erp-items.json (kfm) + erp-items.json (caterpillar) + erp-items.json (nivus) + erp-items.json (siemens) + erp-items.json (woodward) + erp-items.json (novexx) + erp-items.json (fasco) + erp-items.json (smc) + erp-items.json (ascon-technologic) + erp-items.json (rickmeier) + erp-items.json (novexx) + erp-items.json (imi-norgren) + erp-items.json (biesse) + erp-items.json (powasert) + erp-items.json (meteor) + erp-items.json (sulzer) + erp-items.json (kockum-sonics) + erp-items.json (ebro) + erp-items.json (sauro) + erp-items.json (ice) + erp-items.json (zanardo) + erp-items.json (manitou) + erp-items.json (siemens) + erp-items.json (benz-hilgers) + erp-items.json (mac) + erp-items.json (versalift) + erp-items.json (m-and-s-armaturen) + erp-items.json (elumatec) + erp-items.json (imi-norgren) + erp-items.json (rinaldi) + erp-items.json (imi-norgren) + erp-items.json (siemens) + erp-items.json (deutz) + erp-items.json (atlas-filtri) + erp-items.json (sick) + erp-items.json (baumer) + erp-items.json (telemecanique) + erp-items.json (schmersal) + erp-items.json (handtmann) + erp-items.json (haberle) + erp-items.json (woodward) + erp-items.json (mtu) + erp-items.json (imi-norgren) + erp-items.json (westlock) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (deckel-maho) + erp-items.json (minimax) + erp-items.json (mtu) + erp-items.json (ter) + erp-items.json (viqua)",
+  "generated": "2026-11-30",
   "listini_files": 301648,
   "brands": [
     {
@@ -507,6 +507,16 @@
         {
           "part_number": "DMR-363X-1000",
           "description": "DataMatrix reader, fixed mount with PowerGrid"
+        }
+      ]
+    },
+    {
+      "brand": "DECKEL MAHO",
+      "brand_slug": "deckel-maho",
+      "parts": [
+        {
+          "part_number": "123687",
+          "description": "Maho Doppelgreifer für MAHO MH 600 E inklusive Zubehör"
         }
       ]
     },
@@ -1706,6 +1716,16 @@
       ]
     },
     {
+      "brand": "Minimax",
+      "brand_slug": "minimax",
+      "parts": [
+        {
+          "part_number": "186004",
+          "description": "Düse Nozzle Ar/N2 - Art. Nr. 186004"
+        }
+      ]
+    },
+    {
       "brand": "Mori Seiki",
       "brand_slug": "mori-seiki",
       "parts": [
@@ -1836,6 +1856,10 @@
           "description": "Gasket"
         },
         {
+          "part_number": "4021800009",
+          "description": "OIL FILTER ELEMENT"
+        },
+        {
           "part_number": "5240160321",
           "description": "Valve cover gasket"
         },
@@ -1868,8 +1892,36 @@
           "description": "Gasket"
         },
         {
+          "part_number": "5501425880",
+          "description": "GASKET"
+        },
+        {
+          "part_number": "5502035780",
+          "description": "GASKET"
+        },
+        {
           "part_number": "553 203 0480",
           "description": "Gasket"
+        },
+        {
+          "part_number": "5552010005",
+          "description": "SHAFT"
+        },
+        {
+          "part_number": "5562010105",
+          "description": "SHAFT"
+        },
+        {
+          "part_number": "5592000901",
+          "description": "COOLANT PUMP"
+        },
+        {
+          "part_number": "5592001001",
+          "description": "WATER PUMP"
+        },
+        {
+          "part_number": "5592010007",
+          "description": "IMPELLER"
         },
         {
           "part_number": "700 429 033000",
@@ -1892,8 +1944,16 @@
           "description": "O-Ring for various MTU engines"
         },
         {
+          "part_number": "700429260000",
+          "description": "O-RING"
+        },
+        {
           "part_number": "8591840006",
           "description": "Lube Oil Filter Element"
+        },
+        {
+          "part_number": "8692030121",
+          "description": "ACTUATOR"
         },
         {
           "part_number": "X52404500059",
@@ -3379,6 +3439,16 @@
       }
     },
     {
+      "brand": "TER",
+      "brand_slug": "ter",
+      "parts": [
+        {
+          "part_number": "PF33752100",
+          "description": "Limit Switch PF33752100 TER Series 7000"
+        }
+      ]
+    },
+    {
       "brand": "TERMET",
       "brand_slug": "termet",
       "parts": [
@@ -3605,6 +3675,10 @@
         {
           "part_number": "602806",
           "description": "VIQUA UV Max Ersatzstrahler Typ E4/E4+ frachtfrei"
+        },
+        {
+          "part_number": "650733R-001",
+          "description": "Power Supply (EX. 650718 )"
         }
       ]
     },
