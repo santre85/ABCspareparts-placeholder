@@ -38938,5 +38938,1149 @@
         "bx_note": "Westlock est un nom de surveillance de position de vannes, cité uniquement pour identifier les produits. Informations de sources publiques. Mise à jour : novembre 2026."
       }
     }
+  },
+  "deckel-maho": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "dmg-mori",
+      "mori-seiki",
+      "gildemeister",
+      "hermle",
+      "heidenhain",
+      "maho"
+    ],
+    "related_labels": {
+      "dmg-mori": "DMG MORI",
+      "mori-seiki": "Mori Seiki",
+      "gildemeister": "GILDEMEISTER",
+      "hermle": "HERMLE",
+      "heidenhain": "Heidenhain",
+      "maho": "MAHO"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/deckel-maho.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/deckel-maho.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/deckel-maho.html#brand",
+          "name": "DECKEL MAHO"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/deckel-maho.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/deckel-maho.html#brand"
+          },
+          "name": "DECKEL MAHO"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/deckel-maho.html#service",
+          "name": "Beschaffung von DECKEL MAHO Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/deckel-maho.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "DECKEL MAHO Ersatzteile | ABCspareparts",
+        "meta_description": "DECKEL MAHO Ersatzteile für CNC-Fräsen und Bearbeitungszentren, u. a. Doppelgreifer 123687. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "DECKEL MAHO – Ersatzteile für CNC-Fräsmaschinen und Bearbeitungszentren",
+        "brand_intro": "DECKEL MAHO ist ein deutscher Werkzeugmaschinenhersteller für Fräsmaschinen und CNC-Bearbeitungszentren. Die Marke geht auf die historischen Unternehmen Deckel und Maho zurück und gehört zur Gruppe DMG MORI. Das gelistete Teil 123687 ist ein Maho-Doppelgreifer für MAHO MH 600 E inklusive Zubehör.",
+        "brand_intro_p2": "Fräs- und Wechsler-Teile über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über DECKEL MAHO",
+        "bx_about_text": "<p>DECKEL MAHO stellt Fräsmaschinen und CNC-Bearbeitungszentren her. Öffentliche Quellen nennen die historischen Marken Deckel und Maho; das Fräsgeschäft gehört zur Gruppe DMG MORI. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Maschinenkonfiguration.</p><p>Gelistete Anfragen betreffen den Maho-Doppelgreifer 123687 für MAHO MH 600 E inklusive Zubehör. Senden Sie die Nummer vom Teil oder aus der Stückliste.</p>",
+        "bx_products_title": "DECKEL MAHO-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Doppelgreifer für MAHO MH 600 E inklusive Zubehör (z. B. 123687)</li><li>Weitere Wechsler- und Frästeile mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei DECKEL MAHO-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. 123687).</li><li><strong>Maschine:</strong> Typ soweit bekannt (MH 600 E).</li><li><strong>Baugruppe:</strong> Werkzeugwechsler, Greifer – so wie gekennzeichnet.</li><li><strong>Foto:</strong> Schild am Teil und, falls vorhanden, an der Maschine.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>CNC-Fräsen und Bearbeiten</li><li>Werkzeug- und Formenbau</li><li>Fertigung auf Bearbeitungszentren</li><li>Instandhaltung von Maho-Fräsmaschinen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Maschinentyp, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich DECKEL MAHO-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Maschinenkontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts DECKEL MAHO-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die DECKEL MAHO-Nummer 123687?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 123687 als Maho-Doppelgreifer für MAHO MH 600 E inklusive Zubehör geführt. Die genaue Wechsler- oder Greiferausführung folgt der Nummer, nicht einer angenommenen Maschinenkonfiguration.",
+        "brand_faq_q4": "Welche DECKEL MAHO-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Doppelgreifer und weitere Wechsler- oder Frästeile für Maho-Maschinen wie die MH 600 E. Nennen Sie die volle Nummer, nicht nur „Greifer“ oder „Wechsler“.",
+        "brand_faq_q5": "Reicht der Maschinentyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Greifer und Wechsler-Teile je nach Maschine (z. B. MH 600 E) und Ausführung differieren. Geben Sie die Nummer vom physischen Teil an.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, das Maschinenschild. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "DECKEL MAHO ist eine Marke für Fräsmaschinen und Bearbeitungszentren (Gruppe DMG MORI). Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "DECKEL MAHO spare parts | ABCspareparts",
+        "meta_description": "DECKEL MAHO spare parts for CNC milling and machining centers, including gripper 123687. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "DECKEL MAHO – spare parts for CNC milling machines and machining centers",
+        "brand_intro": "DECKEL MAHO is a German machine-tool maker of milling machines and CNC machining centers. The brand comes from the historic Deckel and Maho companies and belongs to the DMG MORI group. Listed part 123687 is a Maho double gripper for MAHO MH 600 E including accessories.",
+        "brand_intro_p2": "Request milling and changer parts through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About DECKEL MAHO",
+        "bx_about_text": "<p>DECKEL MAHO makes milling machines and CNC machining centers. Public sources cite the historic Deckel and Maho names; the milling business belongs to the DMG MORI group. The exact spare part is identified by its part number, not by an assumed machine layout.</p><p>Listed enquiries include Maho double gripper 123687 for MAHO MH 600 E including accessories. Send the number from the part or the bill of materials.</p>",
+        "bx_products_title": "DECKEL MAHO parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Double grippers for MAHO MH 600 E including accessories (e.g. 123687)</li><li>Other changer and milling parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a DECKEL MAHO enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. 123687).</li><li><strong>Machine:</strong> type if known (MH 600 E).</li><li><strong>Assembly:</strong> tool changer, gripper – as marked.</li><li><strong>Photo:</strong> marking on the part and, if present, on the machine.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>CNC milling and machining</li><li>Tool and die making</li><li>Production on machining centers</li><li>Maintenance of Maho milling machines</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Machine type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request DECKEL MAHO spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and machine context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship DECKEL MAHO parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is DECKEL MAHO part 123687?",
+        "brand_faq_a3": "Listed enquiries record 123687 as a Maho double gripper for MAHO MH 600 E including accessories. The exact changer or gripper design follows the number, not an assumed machine layout.",
+        "brand_faq_q4": "Which DECKEL MAHO parts are often requested?",
+        "brand_faq_a4": "Double grippers and other changer or milling parts for Maho machines such as the MH 600 E. Give the full number, not only “gripper” or “changer”.",
+        "brand_faq_q5": "Is the machine type enough without a part number?",
+        "brand_faq_a5": "Usually not, because gripper and changer parts differ by machine (e.g. MH 600 E) and variant. State the number from the physical part.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the machine nameplate. Blurry photos without numbers help little.",
+        "bx_note": "DECKEL MAHO is a name for milling machines and machining centers (DMG MORI group), mentioned solely to identify products. Information is based on publicly available sources. As of December 2026."
+      },
+      "it": {
+        "meta_title": "DECKEL MAHO Ricambi | ABCspareparts",
+        "meta_description": "DECKEL MAHO ricambi per fresatrici CNC e centri di lavoro, tra cui pinza 123687. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "DECKEL MAHO – ricambi per fresatrici CNC e centri di lavoro",
+        "brand_intro": "DECKEL MAHO è un produttore tedesco di macchine utensili per fresatrici e centri di lavoro CNC. Il marchio deriva dalle storiche aziende Deckel e Maho e appartiene al gruppo DMG MORI. Il ricambio elencato 123687 è una pinza doppia Maho per MAHO MH 600 E con accessori.",
+        "brand_intro_p2": "Richieda i pezzi fresa e cambio utensile tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è DECKEL MAHO",
+        "bx_about_text": "<p>DECKEL MAHO produce fresatrici e centri di lavoro CNC. Le fonti pubbliche citano i marchi storici Deckel e Maho; l’attività di fresatura appartiene al gruppo DMG MORI. Il ricambio esatto si identifica con il numero di parte, non con una configurazione macchina ipotizzata.</p><p>Le richieste elencate riguardano la pinza doppia Maho 123687 per MAHO MH 600 E con accessori. Invii il numero dal pezzo o dalla distinta.</p>",
+        "bx_products_title": "Ricambi DECKEL MAHO richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Pinze doppie per MAHO MH 600 E con accessori (es. 123687)</li><li>Altri pezzi di cambio utensile e fresatura con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta DECKEL MAHO",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. 123687).</li><li><strong>Macchina:</strong> tipo se noto (MH 600 E).</li><li><strong>Gruppo:</strong> cambio utensile, pinza – come indicato.</li><li><strong>Foto:</strong> marcatura del pezzo e, se presente, targhetta macchina.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Fresatura e lavorazione CNC</li><li>Costruzione di utensili e stampi</li><li>Produzione su centri di lavoro</li><li>Manutenzione di fresatrici Maho</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di macchina se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi DECKEL MAHO ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto macchina con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi DECKEL MAHO in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice DECKEL MAHO 123687?",
+        "brand_faq_a3": "Nelle richieste elencate 123687 figura come pinza doppia Maho per MAHO MH 600 E con accessori. L’esecuzione esatta del cambio o della pinza segue il numero, non una configurazione macchina ipotizzata.",
+        "brand_faq_q4": "Quali ricambi DECKEL MAHO vengono chiesti di frequente?",
+        "brand_faq_a4": "Pinze doppie e altri pezzi di cambio utensile o fresatura per macchine Maho come la MH 600 E. Indichi il numero completo, non solo «pinza» o «cambio».",
+        "brand_faq_q5": "Basta il tipo di macchina senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché pinze e pezzi del cambio differiscono per macchina (es. MH 600 E) e esecuzione. Indichi il numero del pezzo fisico.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, la targhetta della macchina. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "DECKEL MAHO è un nome di fresatrici e centri di lavoro (gruppo DMG MORI), citato solo per identificare i prodotti. Informazioni da fonti pubbliche. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "DECKEL MAHO Recambios | ABCspareparts",
+        "meta_description": "DECKEL MAHO recambios para fresadoras CNC y centros de mecanizado, p. ej. pinza 123687. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "DECKEL MAHO – recambios para fresadoras CNC y centros de mecanizado",
+        "brand_intro": "DECKEL MAHO es un fabricante alemán de máquinas-herramienta para fresadoras y centros de mecanizado CNC. La marca procede de las históricas Deckel y Maho y pertenece al grupo DMG MORI. El recambio listado 123687 es una pinza doble Maho para MAHO MH 600 E con accesorios.",
+        "brand_intro_p2": "Solicite piezas de fresado y cambiador a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre DECKEL MAHO",
+        "bx_about_text": "<p>DECKEL MAHO fabrica fresadoras y centros de mecanizado CNC. Las fuentes públicas citan las marcas históricas Deckel y Maho; el negocio de fresado pertenece al grupo DMG MORI. El recambio exacto se identifica por el número de pieza, no por una configuración de máquina supuesta.</p><p>Las solicitudes listadas cubren la pinza doble Maho 123687 para MAHO MH 600 E con accesorios. Envíe el número de la pieza o de la lista de materiales.</p>",
+        "bx_products_title": "Recambios DECKEL MAHO solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Pinzas dobles para MAHO MH 600 E con accesorios (p. ej. 123687)</li><li>Otras piezas de cambiador y fresado con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud DECKEL MAHO",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. 123687).</li><li><strong>Máquina:</strong> tipo si se conoce (MH 600 E).</li><li><strong>Conjunto:</strong> cambiador de herramientas, pinza – según el marcado.</li><li><strong>Foto:</strong> marcado de la pieza y, si existe, placa de la máquina.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Fresado y mecanizado CNC</li><li>Fabricación de utillajes y moldes</li><li>Producción en centros de mecanizado</li><li>Mantenimiento de fresadoras Maho</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de máquina si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios DECKEL MAHO a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de máquina con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas DECKEL MAHO en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código DECKEL MAHO 123687?",
+        "brand_faq_a3": "En las solicitudes listadas, 123687 figura como pinza doble Maho para MAHO MH 600 E con accesorios. El diseño exacto del cambiador o de la pinza sigue el número, no una configuración de máquina supuesta.",
+        "brand_faq_q4": "¿Qué recambios DECKEL MAHO se solicitan con frecuencia?",
+        "brand_faq_a4": "Pinzas dobles y otras piezas de cambiador o fresado para máquinas Maho como la MH 600 E. Indique el número completo, no solo «pinza» o «cambiador».",
+        "brand_faq_q5": "¿Basta el tipo de máquina sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque pinzas y piezas del cambiador varían según la máquina (p. ej. MH 600 E) y la ejecución. Indique el número de la pieza física.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, la placa de la máquina. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "DECKEL MAHO es un nombre de fresadoras y centros de mecanizado (grupo DMG MORI), mencionado solo para identificar los productos. Información de fuentes públicas. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "DECKEL MAHO Pièces | ABCspareparts",
+        "meta_description": "DECKEL MAHO pièces pour fraiseuses CNC et centres d’usinage, dont pince 123687. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "DECKEL MAHO – pièces pour fraiseuses CNC et centres d’usinage",
+        "brand_intro": "DECKEL MAHO est un fabricant allemand de machines-outils pour fraiseuses et centres d’usinage CNC. La marque vient des entreprises historiques Deckel et Maho et appartient au groupe DMG MORI. La pièce listée 123687 est une pince double Maho pour MAHO MH 600 E avec accessoires.",
+        "brand_intro_p2": "Demandez les pièces de fraisage et de changeur via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de DECKEL MAHO",
+        "bx_about_text": "<p>DECKEL MAHO fabrique des fraiseuses et des centres d’usinage CNC. Les sources publiques citent les marques historiques Deckel et Maho ; l’activité de fraisage appartient au groupe DMG MORI. La pièce exacte s’identifie par son numéro, non par une configuration machine supposée.</p><p>Les demandes listées concernent la pince double Maho 123687 pour MAHO MH 600 E avec accessoires. Envoyez le numéro de la pièce ou de la nomenclature.</p>",
+        "bx_products_title": "Pièces DECKEL MAHO souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Pinces doubles pour MAHO MH 600 E avec accessoires (p. ex. 123687)</li><li>Autres pièces de changeur et de fraisage avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande DECKEL MAHO",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. 123687).</li><li><strong>Machine :</strong> type si connu (MH 600 E).</li><li><strong>Ensemble :</strong> changeur d’outils, pince – tel que marqué.</li><li><strong>Photo :</strong> marquage de la pièce et, s’il existe, plaque machine.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Fraisage et usinage CNC</li><li>Outillage et moulage</li><li>Production sur centres d’usinage</li><li>Maintenance des fraiseuses Maho</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type de machine si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces DECKEL MAHO à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte machine via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces DECKEL MAHO en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne la référence DECKEL MAHO 123687 ?",
+        "brand_faq_a3": "Dans les demandes listées, 123687 figure comme pince double Maho pour MAHO MH 600 E avec accessoires. La conception exacte du changeur ou de la pince suit le numéro, non une configuration machine supposée.",
+        "brand_faq_q4": "Quelles pièces DECKEL MAHO sont souvent demandées ?",
+        "brand_faq_a4": "Pinces doubles et autres pièces de changeur ou de fraisage pour machines Maho telles que la MH 600 E. Indiquez le numéro complet, pas seulement « pince » ou « changeur ».",
+        "brand_faq_q5": "Le type de machine suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car pinces et pièces de changeur diffèrent selon la machine (p. ex. MH 600 E) et l’exécution. Indiquez le numéro de la pièce physique.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, la plaque de la machine. Des photos floues sans numéros aident peu.",
+        "bx_note": "DECKEL MAHO est un nom de fraiseuses et de centres d’usinage (groupe DMG MORI), cité uniquement pour identifier les produits. Informations de sources publiques. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "minimax": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "viking",
+      "honeywell",
+      "johnson-controls",
+      "notifier",
+      "tyco"
+    ],
+    "related_labels": {
+      "viking": "Viking",
+      "honeywell": "Honeywell",
+      "johnson-controls": "Johnson Controls",
+      "notifier": "Notifier",
+      "tyco": "Tyco"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/minimax.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/minimax.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/minimax.html#brand",
+          "name": "Minimax"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/minimax.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/minimax.html#brand"
+          },
+          "name": "Minimax"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/minimax.html#service",
+          "name": "Beschaffung von Minimax Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/minimax.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Minimax Ersatzteile | ABCspareparts",
+        "meta_description": "Minimax Ersatzteile für Brandschutz und Gaslöschung, u. a. Düse Ar/N2 186004. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Minimax – Ersatzteile für Brandschutz- und Löschtechnik",
+        "brand_intro": "Minimax ist ein deutscher Hersteller von Brandschutz- und Löschtechnik und gehört zur Minimax Viking Group. Öffentliche Angaben nennen Sprinkler-, Gaslösch- und Brandmeldetechnik, darunter Inertgaslöschung mit Argon und Stickstoff. Das gelistete Teil 186004 ist eine Düse Nozzle Ar/N2. Diese Seite betrifft nicht Holzbearbeitungsmaschinen anderer Anbieter gleichen Namens.",
+        "brand_intro_p2": "Löschdüsen und Brandschutzteile über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über Minimax",
+        "bx_about_text": "<p>Minimax stellt Brandschutz- und Löschtechnik her und gehört zur Minimax Viking Group. Öffentliche Quellen nennen Sprinkleranlagen, Gaslöschanlagen und Brandmeldetechnik; Inertgaslöschung arbeitet mit Argon und Stickstoff. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Anlagenkonfiguration. Diese Seite betrifft den deutschen Brandschutzhersteller, nicht Holzbearbeitungsmaschinen anderen Ursprungs gleichen Namens.</p><p>Gelistete Anfragen betreffen die Düse 186004 (Düse Nozzle Ar/N2). Senden Sie die Nummer vom Teil oder aus der Stückliste.</p>",
+        "bx_products_title": "Minimax-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Düsen für Argon- und Stickstoff-Löschung (z. B. 186004 Düse Nozzle Ar/N2)</li><li>Weitere Teile für Gaslösch- und Brandschutzanlagen mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei Minimax-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. 186004).</li><li><strong>Anlage:</strong> Gaslöschung oder anderer Brandschutz, soweit bekannt.</li><li><strong>Medium:</strong> Ar/N2 so wie gekennzeichnet.</li><li><strong>Foto:</strong> Schild am Teil und, falls vorhanden, an der Düse oder Leitung.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Inertgaslöschung mit Argon und Stickstoff</li><li>Industrieller und Objektschutz</li><li>Brandmeldetechnik</li><li>Instandhaltung von Löschdüsen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Anlagentyp, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Minimax-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Anlagenkontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Minimax-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die Minimax-Nummer 186004?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 186004 als Düse Nozzle Ar/N2 geführt. Die genaue Düsenausführung folgt der Nummer, nicht einer angenommenen Löschanlage.",
+        "brand_faq_q4": "Welche Minimax-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Düsen für Argon- und Stickstoff-Löschung und weitere Brandschutzteile. Nennen Sie die volle Nummer, nicht nur „Düse“ oder „Ar/N2“.",
+        "brand_faq_q5": "Reicht der Anlagentyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Düsen je nach Medium (Ar/N2) und Ausführung differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Brandschutz, nicht Holzbearbeitungsmaschinen gleichen Namens.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, die Kennzeichnung an Düse oder Leitung. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Minimax ist eine Marke für Brandschutz- und Löschtechnik (Minimax Viking Group), nicht für Holzbearbeitungsmaschinen. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Minimax spare parts | ABCspareparts",
+        "meta_description": "Minimax spare parts for fire protection and gas suppression, including Ar/N2 nozzle 186004. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Minimax – spare parts for fire protection and suppression systems",
+        "brand_intro": "Minimax is a German manufacturer of fire protection and suppression equipment and belongs to the Minimax Viking Group. Public sources cite sprinklers, gas extinguishing and fire detection, including inert-gas suppression with argon and nitrogen. Listed part 186004 is a Düse Nozzle Ar/N2. This page does not cover woodworking machines from other suppliers of the same name.",
+        "brand_intro_p2": "Request nozzles and fire-protection parts through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About Minimax",
+        "bx_about_text": "<p>Minimax makes fire protection and suppression equipment and belongs to the Minimax Viking Group. Public sources cite sprinkler systems, gas extinguishing and fire detection; inert-gas suppression uses argon and nitrogen. The exact spare part is identified by its part number, not by an assumed system layout. This page covers the German fire-protection manufacturer, not woodworking machines of another origin under the same name.</p><p>Listed enquiries include nozzle 186004 (Düse Nozzle Ar/N2). Send the number from the part or the bill of materials.</p>",
+        "bx_products_title": "Minimax parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Nozzles for argon and nitrogen extinguishing (e.g. 186004 Düse Nozzle Ar/N2)</li><li>Other gas-extinguishing and fire-protection parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a Minimax enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. 186004).</li><li><strong>System:</strong> gas extinguishing or other fire protection if known.</li><li><strong>Agent:</strong> Ar/N2 as marked.</li><li><strong>Photo:</strong> marking on the part and, if present, on the nozzle or pipework.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Inert-gas extinguishing with argon and nitrogen</li><li>Industrial and object protection</li><li>Fire detection</li><li>Maintenance of extinguishing nozzles</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>System type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Minimax spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and system context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Minimax parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is Minimax part 186004?",
+        "brand_faq_a3": "Listed enquiries record 186004 as Düse Nozzle Ar/N2. The exact nozzle design follows the number, not an assumed extinguishing system.",
+        "brand_faq_q4": "Which Minimax parts are often requested?",
+        "brand_faq_a4": "Nozzles for argon and nitrogen extinguishing and other fire-protection parts. Give the full number, not only “nozzle” or “Ar/N2”.",
+        "brand_faq_q5": "Is the system type enough without a part number?",
+        "brand_faq_a5": "Usually not, because nozzles differ by agent (Ar/N2) and variant. State the number from the physical part. This page covers fire protection, not woodworking machines of the same name.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the marking on the nozzle or pipework. Blurry photos without numbers help little.",
+        "bx_note": "Minimax is a name for fire protection and suppression (Minimax Viking Group), not for woodworking machines, mentioned solely to identify products. Information is based on publicly available sources. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Minimax Ricambi | ABCspareparts",
+        "meta_description": "Minimax ricambi per antincendio e spegnimento a gas, tra cui ugello Ar/N2 186004. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Minimax – ricambi per protezione antincendio e spegnimento",
+        "brand_intro": "Minimax è un produttore tedesco di protezione antincendio e spegnimento e appartiene al gruppo Minimax Viking. Le fonti pubbliche citano sprinkler, spegnimento a gas e rivelazione incendio, compreso lo spegnimento a gas inerti con argon e azoto. Il ricambio elencato 186004 è un ugello Düse Nozzle Ar/N2. Questa pagina non riguarda macchine per la lavorazione del legno di altri fornitori con lo stesso nome.",
+        "brand_intro_p2": "Richieda ugelli e pezzi antincendio tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è Minimax",
+        "bx_about_text": "<p>Minimax produce protezione antincendio e spegnimento e appartiene al gruppo Minimax Viking. Le fonti pubbliche citano impianti sprinkler, spegnimento a gas e rivelazione incendio; lo spegnimento a gas inerti usa argon e azoto. Il ricambio esatto si identifica con il numero di parte, non con una configurazione impianto ipotizzata. Questa pagina riguarda il produttore tedesco di antincendio, non macchine per legno di altra origine con lo stesso nome.</p><p>Le richieste elencate riguardano l’ugello 186004 (Düse Nozzle Ar/N2). Invii il numero dal pezzo o dalla distinta.</p>",
+        "bx_products_title": "Ricambi Minimax richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Ugelli per spegnimento ad argon e azoto (es. 186004 Düse Nozzle Ar/N2)</li><li>Altri pezzi per spegnimento a gas e antincendio con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Minimax",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. 186004).</li><li><strong>Impianto:</strong> spegnimento a gas o altro antincendio, se noto.</li><li><strong>Agente:</strong> Ar/N2 come indicato.</li><li><strong>Foto:</strong> marcatura del pezzo e, se presente, su ugello o tubazione.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Spegnimento a gas inerti con argon e azoto</li><li>Protezione industriale e di oggetti</li><li>Rivelazione incendio</li><li>Manutenzione di ugelli di spegnimento</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di impianto se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Minimax ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto impianto con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Minimax in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice Minimax 186004?",
+        "brand_faq_a3": "Nelle richieste elencate 186004 figura come Düse Nozzle Ar/N2 (ugello). L’esecuzione esatta dell’ugello segue il numero, non un impianto di spegnimento ipotizzato.",
+        "brand_faq_q4": "Quali ricambi Minimax vengono chiesti di frequente?",
+        "brand_faq_a4": "Ugelli per spegnimento ad argon e azoto e altri pezzi antincendio. Indichi il numero completo, non solo «ugello» o «Ar/N2».",
+        "brand_faq_q5": "Basta il tipo di impianto senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché gli ugelli differiscono per agente (Ar/N2) e esecuzione. Indichi il numero del pezzo fisico. Questa pagina riguarda l’antincendio, non macchine per legno con lo stesso nome.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, la marcatura su ugello o tubazione. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Minimax è un nome di protezione antincendio e spegnimento (gruppo Minimax Viking), non di macchine per legno, citato solo per identificare i prodotti. Informazioni da fonti pubbliche. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Minimax Recambios | ABCspareparts",
+        "meta_description": "Minimax recambios para protección contra incendios y extinción por gas, p. ej. tobera 186004. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Minimax – recambios para protección contra incendios y extinción",
+        "brand_intro": "Minimax es un fabricante alemán de protección contra incendios y extinción y pertenece al grupo Minimax Viking. Las fuentes públicas citan rociadores, extinción por gas y detección de incendios, incluida la extinción por gases inertes con argón y nitrógeno. El recambio listado 186004 es una tobera Düse Nozzle Ar/N2. Esta página no cubre máquinas para madera de otros proveedores del mismo nombre.",
+        "brand_intro_p2": "Solicite toberas y piezas de protección contra incendios a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre Minimax",
+        "bx_about_text": "<p>Minimax fabrica protección contra incendios y extinción y pertenece al grupo Minimax Viking. Las fuentes públicas citan rociadores, extinción por gas y detección; la extinción por gases inertes usa argón y nitrógeno. El recambio exacto se identifica por el número de pieza, no por una configuración de instalación supuesta. Esta página cubre al fabricante alemán de protección contra incendios, no máquinas para madera de otro origen con el mismo nombre.</p><p>Las solicitudes listadas cubren la tobera 186004 (Düse Nozzle Ar/N2). Envíe el número de la pieza o de la lista de materiales.</p>",
+        "bx_products_title": "Recambios Minimax solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Toberas para extinción con argón y nitrógeno (p. ej. 186004 Düse Nozzle Ar/N2)</li><li>Otras piezas de extinción por gas y protección contra incendios con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud Minimax",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. 186004).</li><li><strong>Instalación:</strong> extinción por gas u otra protección, si se conoce.</li><li><strong>Agente:</strong> Ar/N2 según el marcado.</li><li><strong>Foto:</strong> marcado de la pieza y, si existe, en la tobera o tubería.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Extinción por gases inertes con argón y nitrógeno</li><li>Protección industrial y de objetos</li><li>Detección de incendios</li><li>Mantenimiento de toberas de extinción</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de instalación si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Minimax a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de instalación con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Minimax en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código Minimax 186004?",
+        "brand_faq_a3": "En las solicitudes listadas, 186004 figura como Düse Nozzle Ar/N2 (tobera). El diseño exacto de la tobera sigue el número, no una instalación de extinción supuesta.",
+        "brand_faq_q4": "¿Qué recambios Minimax se solicitan con frecuencia?",
+        "brand_faq_a4": "Toberas para extinción con argón y nitrógeno y otras piezas de protección contra incendios. Indique el número completo, no solo «tobera» o «Ar/N2».",
+        "brand_faq_q5": "¿Basta el tipo de instalación sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque las toberas varían según el agente (Ar/N2) y la ejecución. Indique el número de la pieza física. Esta página cubre protección contra incendios, no máquinas para madera del mismo nombre.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, el marcado en la tobera o tubería. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Minimax es un nombre de protección contra incendios y extinción (grupo Minimax Viking), no de máquinas para madera, mencionado solo para identificar los productos. Información de fuentes públicas. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Minimax Pièces | ABCspareparts",
+        "meta_description": "Minimax pièces pour protection incendie et extinction gaz, dont buse Ar/N2 186004. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Minimax – pièces pour protection incendie et extinction",
+        "brand_intro": "Minimax est un fabricant allemand de protection incendie et d’extinction et appartient au groupe Minimax Viking. Les sources publiques citent sprinklers, extinction gaz et détection incendie, y compris l’extinction par gaz inertes à l’argon et à l’azote. La pièce listée 186004 est une buse Düse Nozzle Ar/N2. Cette page ne concerne pas les machines à bois d’autres fournisseurs du même nom.",
+        "brand_intro_p2": "Demandez buses et pièces de protection incendie via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de Minimax",
+        "bx_about_text": "<p>Minimax fabrique des équipements de protection incendie et d’extinction et appartient au groupe Minimax Viking. Les sources publiques citent sprinklers, extinction gaz et détection ; l’extinction par gaz inertes utilise l’argon et l’azote. La pièce exacte s’identifie par son numéro, non par une configuration d’installation supposée. Cette page concerne le fabricant allemand de protection incendie, non des machines à bois d’une autre origine sous le même nom.</p><p>Les demandes listées concernent la buse 186004 (Düse Nozzle Ar/N2). Envoyez le numéro de la pièce ou de la nomenclature.</p>",
+        "bx_products_title": "Pièces Minimax souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Buses d’extinction argon et azote (p. ex. 186004 Düse Nozzle Ar/N2)</li><li>Autres pièces d’extinction gaz et de protection incendie avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Minimax",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. 186004).</li><li><strong>Installation :</strong> extinction gaz ou autre protection, si connue.</li><li><strong>Agent :</strong> Ar/N2 tel que marqué.</li><li><strong>Photo :</strong> marquage de la pièce et, s’il existe, sur la buse ou la tuyauterie.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Extinction par gaz inertes à l’argon et à l’azote</li><li>Protection industrielle et d’objets</li><li>Détection incendie</li><li>Maintenance des buses d’extinction</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type d’installation si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Minimax à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte d’installation via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Minimax en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne la référence Minimax 186004 ?",
+        "brand_faq_a3": "Dans les demandes listées, 186004 figure comme Düse Nozzle Ar/N2 (buse). La conception exacte de la buse suit le numéro, non une installation d’extinction supposée.",
+        "brand_faq_q4": "Quelles pièces Minimax sont souvent demandées ?",
+        "brand_faq_a4": "Buses d’extinction argon et azote et autres pièces de protection incendie. Indiquez le numéro complet, pas seulement « buse » ou « Ar/N2 ».",
+        "brand_faq_q5": "Le type d’installation suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car les buses diffèrent selon l’agent (Ar/N2) et l’exécution. Indiquez le numéro de la pièce physique. Cette page concerne la protection incendie, non des machines à bois du même nom.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, le marquage sur la buse ou la tuyauterie. Des photos floues sans numéros aident peu.",
+        "bx_note": "Minimax est un nom de protection incendie et d’extinction (groupe Minimax Viking), non de machines à bois, cité uniquement pour identifier les produits. Informations de sources publiques. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "ter": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "telemecanique",
+      "schmersal",
+      "demag",
+      "stahl",
+      "omron",
+      "sick"
+    ],
+    "related_labels": {
+      "telemecanique": "Telemecanique",
+      "schmersal": "Schmersal",
+      "demag": "DEMAG",
+      "stahl": "Stahl",
+      "omron": "Omron",
+      "sick": "Sick"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/ter.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/ter.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/ter.html#brand",
+          "name": "TER"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/ter.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/ter.html#brand"
+          },
+          "name": "TER"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/ter.html#service",
+          "name": "Beschaffung von TER Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/ter.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "TER Ersatzteile | ABCspareparts",
+        "meta_description": "TER Ersatzteile für Endschalter und Kransteuerung, u. a. Limit Switch PF33752100 Serie 7000. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "TER – Ersatzteile für Endschalter und Steuergeräte für Krane und Hebezeuge",
+        "brand_intro": "TER (Tecnoelettrica Ravasi) ist ein italienischer Hersteller industrieller Steuergeräte. Öffentliche Angaben nennen Positionsendschalter, Drehendschalter, Hängetaster und Joysticks für Krane, Hebezeuge und Maschinen. Das gelistete Teil PF33752100 ist ein Limit Switch der TER Series 7000.",
+        "brand_intro_p2": "Endschalter und Steuerteile über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über TER",
+        "bx_about_text": "<p>TER (Tecnoelettrica Ravasi) stellt industrielle Steuergeräte her. Öffentliche Quellen nennen Positionsendschalter, Drehendschalter, Hängetaster und Joysticks für Krane, Hebezeuge und Maschinen. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Schalterkonfiguration.</p><p>Gelistete Anfragen betreffen PF33752100 (Limit Switch TER Series 7000). Senden Sie die Nummer vom Teil oder aus der Stückliste.</p>",
+        "bx_products_title": "TER-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Positionsendschalter der Series 7000 (z. B. PF33752100 Limit Switch TER Series 7000)</li><li>Weitere Endschalter, Hängetaster und Joysticks mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei TER-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. PF33752100).</li><li><strong>Gerät:</strong> Endschalter, Hängetaster oder Joystick, soweit bekannt.</li><li><strong>Serie:</strong> Series 7000 so wie gekennzeichnet.</li><li><strong>Foto:</strong> Schild am Teil und, falls vorhanden, am Gehäuse.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Krane und Hebezeuge</li><li>Laufkrane und Winden</li><li>Industrielle Bewegungssteuerung</li><li>Instandhaltung von Endschaltern</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Gerätetyp, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich TER-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts TER-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die TER-Nummer PF33752100?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist PF33752100 als Limit Switch TER Series 7000 geführt. Die genaue Schalterausführung folgt der Nummer, nicht einer angenommenen Serie-7000-Variante.",
+        "brand_faq_q4": "Welche TER-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Positionsendschalter der Series 7000 und weitere Steuergeräte für Krane und Hebezeuge. Nennen Sie die volle Nummer, nicht nur „Endschalter“ oder „Series 7000“.",
+        "brand_faq_q5": "Reicht der Gerätetyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Endschalter je nach Serie (z. B. Series 7000) und Ausführung differieren. Geben Sie die Nummer vom physischen Teil an.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, das Gehäuseschild. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "TER (Tecnoelettrica Ravasi) ist eine Marke für industrielle Steuergeräte. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "TER spare parts | ABCspareparts",
+        "meta_description": "TER spare parts for limit switches and crane controls, including PF33752100 Series 7000. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "TER – spare parts for limit switches and controls for cranes and hoists",
+        "brand_intro": "TER (Tecnoelettrica Ravasi) is an Italian manufacturer of industrial control devices. Public sources cite position limit switches, rotary limit switches, pendant stations and joysticks for cranes, hoists and machinery. Listed part PF33752100 is a Limit Switch TER Series 7000.",
+        "brand_intro_p2": "Request switches and control parts through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About TER",
+        "bx_about_text": "<p>TER (Tecnoelettrica Ravasi) makes industrial control devices. Public sources cite position limit switches, rotary limit switches, pendant stations and joysticks for cranes, hoists and machinery. The exact spare part is identified by its part number, not by an assumed switch layout.</p><p>Listed enquiries include PF33752100 (Limit Switch TER Series 7000). Send the number from the part or the bill of materials.</p>",
+        "bx_products_title": "TER parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Position limit switches of Series 7000 (e.g. PF33752100 Limit Switch TER Series 7000)</li><li>Other limit switches, pendant stations and joysticks with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a TER enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. PF33752100).</li><li><strong>Device:</strong> limit switch, pendant or joystick if known.</li><li><strong>Series:</strong> Series 7000 as marked.</li><li><strong>Photo:</strong> marking on the part and, if present, on the housing.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Cranes and hoists</li><li>Overhead cranes and winches</li><li>Industrial motion control</li><li>Maintenance of limit switches</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Device type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request TER spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and device context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship TER parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is TER part PF33752100?",
+        "brand_faq_a3": "Listed enquiries record PF33752100 as Limit Switch TER Series 7000. The exact switch design follows the number, not an assumed Series 7000 variant.",
+        "brand_faq_q4": "Which TER parts are often requested?",
+        "brand_faq_a4": "Position limit switches of Series 7000 and other control devices for cranes and hoists. Give the full number, not only “limit switch” or “Series 7000”.",
+        "brand_faq_q5": "Is the device type enough without a part number?",
+        "brand_faq_a5": "Usually not, because limit switches differ by series (e.g. Series 7000) and variant. State the number from the physical part.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the housing nameplate. Blurry photos without numbers help little.",
+        "bx_note": "TER (Tecnoelettrica Ravasi) is a name for industrial control devices, mentioned solely to identify products. Information is based on publicly available sources. As of December 2026."
+      },
+      "it": {
+        "meta_title": "TER Ricambi | ABCspareparts",
+        "meta_description": "TER ricambi per finecorsa e comandi gru, tra cui PF33752100 Series 7000. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "TER – ricambi per finecorsa e dispositivi di comando per gru e sollevamento",
+        "brand_intro": "TER (Tecnoelettrica Ravasi) è un produttore italiano di dispositivi di comando industriali. Le fonti pubbliche citano finecorsa di posizione, finecorsa a giri, pulsantiere pensili e joystick per gru, sollevatori e macchine. Il ricambio elencato PF33752100 è un Limit Switch TER Series 7000.",
+        "brand_intro_p2": "Richieda finecorsa e pezzi di comando tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è TER",
+        "bx_about_text": "<p>TER (Tecnoelettrica Ravasi) produce dispositivi di comando industriali. Le fonti pubbliche citano finecorsa di posizione, finecorsa a giri, pulsantiere pensili e joystick per gru, sollevatori e macchine. Il ricambio esatto si identifica con il numero di parte, non con una configurazione interruttore ipotizzata.</p><p>Le richieste elencate riguardano PF33752100 (Limit Switch TER Series 7000). Invii il numero dal pezzo o dalla distinta.</p>",
+        "bx_products_title": "Ricambi TER richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Finecorsa di posizione Series 7000 (es. PF33752100 Limit Switch TER Series 7000)</li><li>Altri finecorsa, pulsantiere pensili e joystick con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta TER",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. PF33752100).</li><li><strong>Apparecchio:</strong> finecorsa, pulsantiera o joystick, se noto.</li><li><strong>Serie:</strong> Series 7000 come indicato.</li><li><strong>Foto:</strong> marcatura del pezzo e, se presente, targhetta del contenitore.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Gru e sollevatori</li><li>Carriponte e argani</li><li>Controllo del movimento industriale</li><li>Manutenzione di finecorsa</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di apparecchio se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi TER ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi TER in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice TER PF33752100?",
+        "brand_faq_a3": "Nelle richieste elencate PF33752100 figura come Limit Switch TER Series 7000. L’esecuzione esatta dell’interruttore segue il numero, non una variante Series 7000 ipotizzata.",
+        "brand_faq_q4": "Quali ricambi TER vengono chiesti di frequente?",
+        "brand_faq_a4": "Finecorsa di posizione Series 7000 e altri dispositivi di comando per gru e sollevamento. Indichi il numero completo, non solo «finecorsa» o «Series 7000».",
+        "brand_faq_q5": "Basta il tipo di apparecchio senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché i finecorsa differiscono per serie (es. Series 7000) e esecuzione. Indichi il numero del pezzo fisico.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, la targhetta del contenitore. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "TER (Tecnoelettrica Ravasi) è un nome di dispositivi di comando industriali, citato solo per identificare i prodotti. Informazioni da fonti pubbliche. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "TER Recambios | ABCspareparts",
+        "meta_description": "TER recambios para finales de carrera y mando de grúas, p. ej. PF33752100 Series 7000. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "TER – recambios para finales de carrera y mandos para grúas y polipastos",
+        "brand_intro": "TER (Tecnoelettrica Ravasi) es un fabricante italiano de dispositivos de mando industriales. Las fuentes públicas citan finales de carrera de posición, finales de carrera rotativos, botoneras colgantes y joysticks para grúas, polipastos y maquinaria. El recambio listado PF33752100 es un Limit Switch TER Series 7000.",
+        "brand_intro_p2": "Solicite finales de carrera y piezas de mando a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre TER",
+        "bx_about_text": "<p>TER (Tecnoelettrica Ravasi) fabrica dispositivos de mando industriales. Las fuentes públicas citan finales de carrera de posición, finales de carrera rotativos, botoneras colgantes y joysticks para grúas, polipastos y maquinaria. El recambio exacto se identifica por el número de pieza, no por una configuración de interruptor supuesta.</p><p>Las solicitudes listadas cubren PF33752100 (Limit Switch TER Series 7000). Envíe el número de la pieza o de la lista de materiales.</p>",
+        "bx_products_title": "Recambios TER solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Finales de carrera de posición Series 7000 (p. ej. PF33752100 Limit Switch TER Series 7000)</li><li>Otros finales de carrera, botoneras colgantes y joysticks con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud TER",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. PF33752100).</li><li><strong>Equipo:</strong> final de carrera, botonera o joystick, si se conoce.</li><li><strong>Serie:</strong> Series 7000 según el marcado.</li><li><strong>Foto:</strong> marcado de la pieza y, si existe, placa de la carcasa.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Grúas y polipastos</li><li>Puentes grúa y cabrestantes</li><li>Control de movimiento industrial</li><li>Mantenimiento de finales de carrera</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de equipo si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios TER a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas TER en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código TER PF33752100?",
+        "brand_faq_a3": "En las solicitudes listadas, PF33752100 figura como Limit Switch TER Series 7000. El diseño exacto del interruptor sigue el número, no una variante Series 7000 supuesta.",
+        "brand_faq_q4": "¿Qué recambios TER se solicitan con frecuencia?",
+        "brand_faq_a4": "Finales de carrera de posición Series 7000 y otros dispositivos de mando para grúas y polipastos. Indique el número completo, no solo «final de carrera» o «Series 7000».",
+        "brand_faq_q5": "¿Basta el tipo de equipo sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque los finales de carrera varían según la serie (p. ej. Series 7000) y la ejecución. Indique el número de la pieza física.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, la placa de la carcasa. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "TER (Tecnoelettrica Ravasi) es un nombre de dispositivos de mando industriales, mencionado solo para identificar los productos. Información de fuentes públicas. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "TER Pièces | ABCspareparts",
+        "meta_description": "TER pièces pour fins de course et commandes de ponts, dont PF33752100 Series 7000. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "TER – pièces pour fins de course et commandes pour ponts et palans",
+        "brand_intro": "TER (Tecnoelettrica Ravasi) est un fabricant italien de dispositifs de commande industriels. Les sources publiques citent fins de course de position, fins de course rotatifs, boîtes à boutons pendantes et joysticks pour ponts, palans et machines. La pièce listée PF33752100 est un Limit Switch TER Series 7000.",
+        "brand_intro_p2": "Demandez fins de course et pièces de commande via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de TER",
+        "bx_about_text": "<p>TER (Tecnoelettrica Ravasi) fabrique des dispositifs de commande industriels. Les sources publiques citent fins de course de position, fins de course rotatifs, boîtes à boutons pendantes et joysticks pour ponts, palans et machines. La pièce exacte s’identifie par son numéro, non par une configuration d’interrupteur supposée.</p><p>Les demandes listées concernent PF33752100 (Limit Switch TER Series 7000). Envoyez le numéro de la pièce ou de la nomenclature.</p>",
+        "bx_products_title": "Pièces TER souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Fins de course de position Series 7000 (p. ex. PF33752100 Limit Switch TER Series 7000)</li><li>Autres fins de course, boîtes à boutons pendantes et joysticks avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande TER",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. PF33752100).</li><li><strong>Appareil :</strong> fin de course, boîte à boutons ou joystick, si connu.</li><li><strong>Série :</strong> Series 7000 telle que marquée.</li><li><strong>Photo :</strong> marquage de la pièce et, s’il existe, plaque du boîtier.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Ponts et palans</li><li>Ponts roulants et treuils</li><li>Commande de mouvement industriel</li><li>Maintenance des fins de course</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type d’appareil si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces TER à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces TER en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne la référence TER PF33752100 ?",
+        "brand_faq_a3": "Dans les demandes listées, PF33752100 figure comme Limit Switch TER Series 7000. La conception exacte de l’interrupteur suit le numéro, non une variante Series 7000 supposée.",
+        "brand_faq_q4": "Quelles pièces TER sont souvent demandées ?",
+        "brand_faq_a4": "Fins de course de position Series 7000 et autres dispositifs de commande pour ponts et palans. Indiquez le numéro complet, pas seulement « fin de course » ou « Series 7000 ».",
+        "brand_faq_q5": "Le type d’appareil suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car les fins de course diffèrent selon la série (p. ex. Series 7000) et l’exécution. Indiquez le numéro de la pièce physique.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, la plaque du boîtier. Des photos floues sans numéros aident peu.",
+        "bx_note": "TER (Tecnoelettrica Ravasi) est un nom de dispositifs de commande industriels, cité uniquement pour identifier les produits. Informations de sources publiques. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "viqua": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "trojan",
+      "grundfos",
+      "pentair"
+    ],
+    "related_labels": {
+      "trojan": "Trojan",
+      "grundfos": "Grundfos",
+      "pentair": "Pentair"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/viqua.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/viqua.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/viqua.html#brand",
+          "name": "Viqua"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/viqua.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/viqua.html#brand"
+          },
+          "name": "Viqua"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/viqua.html#service",
+          "name": "Beschaffung von Viqua Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/viqua.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Viqua Ersatzteile | ABCspareparts",
+        "meta_description": "Viqua Ersatzteile für UV-Max-Desinfektion, u. a. Netzteil 650733R-001, Strahler 602806. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Viqua – Ersatzteile für UV-Wasserdesinfektion und UV-Max-Systeme",
+        "brand_intro": "Viqua ist ein kanadischer Hersteller von UV-Wasserdesinfektionsanlagen und gehört zu Trojan Technologies. Die gelisteten Teile betreffen UV-Max-Systeme, darunter Netzteil 650733R-001 (Power Supply EX. 650718), Quarzschutzrohr 602733, Ersatzstrahler 602806, O-Ringe 002045P und Sleeve Bolt 602665.",
+        "brand_intro_p2": "UV-Lampen, Hülsen und Netzteile über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über Viqua",
+        "bx_about_text": "<p>Viqua stellt UV-Wasserdesinfektionsanlagen her und gehört zu Trojan Technologies. Öffentliche Quellen nennen Steuerungen bzw. Netzteile, UV-Lampen und Quarzschutzrohre; ältere Anlagen sind als UV-Max gekennzeichnet. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Anlagenkonfiguration.</p><p>Gelistete Anfragen betreffen Netzteil 650733R-001 (Power Supply EX. 650718), Quarzschutzrohr 602733 für Typ E4/E4+, Ersatzstrahler 602806 für Typ E4/E4+, O-Ringe 002045P für Quarzschutzrohr Typ G bis J+ und PRO sowie Sleeve Bolt 602665 für Typen A, B/B4/B4-V, C/C4/C4-V, D/D4/D4-V/PLUS und E/E4/E4-V/PLUS. Senden Sie die Nummer vom Teil oder aus der Stückliste.</p>",
+        "bx_products_title": "Viqua-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Netzteile bzw. Steuerungen (z. B. 650733R-001 Power Supply EX. 650718)</li><li>Quarzschutzrohre UV-Max Typ E4/E4+ (z. B. 602733)</li><li>Ersatzstrahler UV-Max Typ E4/E4+ (z. B. 602806)</li><li>O-Ringe für Quarzschutzrohr Typ G bis J+ und PRO (z. B. 002045P)</li><li>Sleeve Bolts für Typen A bis E einschließlich B4/C4/D4/E4 und PLUS (z. B. 602665)</li>",
+        "bx_tech_title": "Worauf es bei Viqua-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. 650733R-001, 602806).</li><li><strong>Anlage:</strong> UV-Max-Typ soweit bekannt (E4/E4+, G bis J+, PRO, A–E).</li><li><strong>Baugruppe:</strong> Netzteil, Strahler, Quarzschutzrohr, O-Ring, Sleeve Bolt – so wie gekennzeichnet.</li><li><strong>Foto:</strong> Schild am Teil und, falls vorhanden, an der UV-Kammer.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>UV-Desinfektion von Trink- und Brauchwasser</li><li>UV-Max-Anlagen in Haus und Gewerbe</li><li>Austausch von Strahler, Hülse und Netzteil</li><li>Instandhaltung von UV-Kammern</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Anlagentyp, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Viqua-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Anlagenkontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Viqua-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die Viqua-Nummer 650733R-001?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 650733R-001 als Power Supply (EX. 650718) geführt. Weitere gelistete Nummern sind 602733 (Quarzschutzrohr E4/E4+), 602806 (Ersatzstrahler E4/E4+), 002045P (O-Ringe) und 602665 (Sleeve Bolt). Die genaue Ausführung folgt der Nummer, nicht einer angenommenen UV-Max-Variante.",
+        "brand_faq_q4": "Welche Viqua-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Netzteile, UV-Strahler, Quarzschutzrohre, O-Ringe und Sleeve Bolts für UV-Max. Nennen Sie die volle Nummer, nicht nur „Netzteil“, „Strahler“ oder „E4“.",
+        "brand_faq_q5": "Reicht der Anlagentyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Strahler, Hülsen und Netzteile je nach UV-Max-Typ (z. B. E4/E4+, G bis J+, PRO) differieren. Geben Sie die Nummer vom physischen Teil an.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, das Schild an der UV-Kammer. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Viqua ist eine Marke für UV-Wasserdesinfektion (Trojan Technologies). Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Viqua spare parts | ABCspareparts",
+        "meta_description": "Viqua spare parts for UV Max disinfection, including power supply 650733R-001 and lamp 602806. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Viqua – spare parts for UV water disinfection and UV Max systems",
+        "brand_intro": "Viqua is a Canadian manufacturer of UV water-disinfection systems and belongs to Trojan Technologies. Listed parts cover UV Max systems, including power supply 650733R-001 (Power Supply EX. 650718), quartz sleeve 602733, replacement lamp 602806, O-rings 002045P and sleeve bolt 602665.",
+        "brand_intro_p2": "Request UV lamps, sleeves and power supplies through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About Viqua",
+        "bx_about_text": "<p>Viqua makes UV water-disinfection systems and belongs to Trojan Technologies. Public sources cite controllers or power supplies, UV lamps and quartz sleeves; older systems are marked UV Max. The exact spare part is identified by its part number, not by an assumed system layout.</p><p>Listed enquiries include power supply 650733R-001 (Power Supply EX. 650718), quartz sleeve 602733 for type E4/E4+, replacement lamp 602806 for type E4/E4+, O-rings 002045P for quartz sleeve types G to J+ and PRO, and sleeve bolt 602665 for types A, B/B4/B4-V, C/C4/C4-V, D/D4/D4-V/PLUS and E/E4/E4-V/PLUS. Send the number from the part or the bill of materials.</p>",
+        "bx_products_title": "Viqua parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Power supplies / controllers (e.g. 650733R-001 Power Supply EX. 650718)</li><li>UV Max quartz sleeves type E4/E4+ (e.g. 602733)</li><li>UV Max replacement lamps type E4/E4+ (e.g. 602806)</li><li>O-rings for quartz sleeve types G to J+ and PRO (e.g. 002045P)</li><li>Sleeve bolts for types A to E including B4/C4/D4/E4 and PLUS (e.g. 602665)</li>",
+        "bx_tech_title": "What matters in a Viqua enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. 650733R-001, 602806).</li><li><strong>System:</strong> UV Max type if known (E4/E4+, G to J+, PRO, A–E).</li><li><strong>Assembly:</strong> power supply, lamp, quartz sleeve, O-ring, sleeve bolt – as marked.</li><li><strong>Photo:</strong> marking on the part and, if present, on the UV chamber.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>UV disinfection of drinking and process water</li><li>UV Max systems in homes and commercial sites</li><li>Replacement of lamp, sleeve and power supply</li><li>Maintenance of UV chambers</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>System type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Viqua spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and system context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Viqua parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is Viqua part 650733R-001?",
+        "brand_faq_a3": "Listed enquiries record 650733R-001 as Power Supply (EX. 650718). Other listed numbers are 602733 (quartz sleeve E4/E4+), 602806 (replacement lamp E4/E4+), 002045P (O-rings) and 602665 (sleeve bolt). The exact design follows the number, not an assumed UV Max variant.",
+        "brand_faq_q4": "Which Viqua parts are often requested?",
+        "brand_faq_a4": "Power supplies, UV lamps, quartz sleeves, O-rings and sleeve bolts for UV Max. Give the full number, not only “power supply”, “lamp” or “E4”.",
+        "brand_faq_q5": "Is the system type enough without a part number?",
+        "brand_faq_a5": "Usually not, because lamps, sleeves and power supplies differ by UV Max type (e.g. E4/E4+, G to J+, PRO). State the number from the physical part.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the marking on the UV chamber. Blurry photos without numbers help little.",
+        "bx_note": "Viqua is a name for UV water disinfection (Trojan Technologies), mentioned solely to identify products. Information is based on publicly available sources. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Viqua Ricambi | ABCspareparts",
+        "meta_description": "Viqua ricambi per disinfezione UV Max, tra cui alimentatore 650733R-001 e lampada 602806. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Viqua – ricambi per disinfezione UV dell’acqua e sistemi UV Max",
+        "brand_intro": "Viqua è un produttore canadese di impianti di disinfezione UV dell’acqua e appartiene a Trojan Technologies. I ricambi elencati riguardano sistemi UV Max, tra cui alimentatore 650733R-001 (Power Supply EX. 650718), tubetto di quarzo 602733, lampada 602806, O-ring 002045P e sleeve bolt 602665.",
+        "brand_intro_p2": "Richieda lampade UV, tubetti e alimentatori tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è Viqua",
+        "bx_about_text": "<p>Viqua produce impianti di disinfezione UV dell’acqua e appartiene a Trojan Technologies. Le fonti pubbliche citano controller o alimentatori, lampade UV e tubetti di quarzo; gli impianti più datati sono contrassegnati UV Max. Il ricambio esatto si identifica con il numero di parte, non con una configurazione impianto ipotizzata.</p><p>Le richieste elencate riguardano alimentatore 650733R-001 (Power Supply EX. 650718), tubetto di quarzo 602733 per tipo E4/E4+, lampada 602806 per tipo E4/E4+, O-ring 002045P per tubetto tipi G fino a J+ e PRO e sleeve bolt 602665 per tipi A, B/B4/B4-V, C/C4/C4-V, D/D4/D4-V/PLUS e E/E4/E4-V/PLUS. Invii il numero dal pezzo o dalla distinta.</p>",
+        "bx_products_title": "Ricambi Viqua richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Alimentatori / controller (es. 650733R-001 Power Supply EX. 650718)</li><li>Tubetti di quarzo UV Max tipo E4/E4+ (es. 602733)</li><li>Lampade UV Max tipo E4/E4+ (es. 602806)</li><li>O-ring per tubetto tipi G fino a J+ e PRO (es. 002045P)</li><li>Sleeve bolt per tipi A–E inclusi B4/C4/D4/E4 e PLUS (es. 602665)</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Viqua",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. 650733R-001, 602806).</li><li><strong>Impianto:</strong> tipo UV Max se noto (E4/E4+, G fino a J+, PRO, A–E).</li><li><strong>Gruppo:</strong> alimentatore, lampada, tubetto, O-ring, sleeve bolt – come indicato.</li><li><strong>Foto:</strong> marcatura del pezzo e, se presente, targhetta della camera UV.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Disinfezione UV di acqua potabile e di processo</li><li>Sistemi UV Max in ambito domestico e commerciale</li><li>Sostituzione di lampada, tubetto e alimentatore</li><li>Manutenzione delle camere UV</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di impianto se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Viqua ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto impianto con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Viqua in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice Viqua 650733R-001?",
+        "brand_faq_a3": "Nelle richieste elencate 650733R-001 figura come Power Supply (EX. 650718). Altri numeri elencati sono 602733 (tubetto E4/E4+), 602806 (lampada E4/E4+), 002045P (O-ring) e 602665 (sleeve bolt). L’esecuzione esatta segue il numero, non una variante UV Max ipotizzata.",
+        "brand_faq_q4": "Quali ricambi Viqua vengono chiesti di frequente?",
+        "brand_faq_a4": "Alimentatori, lampade UV, tubetti di quarzo, O-ring e sleeve bolt per UV Max. Indichi il numero completo, non solo «alimentatore», «lampada» o «E4».",
+        "brand_faq_q5": "Basta il tipo di impianto senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché lampade, tubetti e alimentatori differiscono per tipo UV Max (es. E4/E4+, G fino a J+, PRO). Indichi il numero del pezzo fisico.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, la targhetta della camera UV. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Viqua è un nome di disinfezione UV dell’acqua (Trojan Technologies), citato solo per identificare i prodotti. Informazioni da fonti pubbliche. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Viqua Recambios | ABCspareparts",
+        "meta_description": "Viqua recambios para desinfección UV Max, p. ej. fuente 650733R-001 y lámpara 602806. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Viqua – recambios para desinfección UV del agua y sistemas UV Max",
+        "brand_intro": "Viqua es un fabricante canadiense de sistemas de desinfección UV del agua y pertenece a Trojan Technologies. Los recambios listados cubren sistemas UV Max, entre ellos fuente 650733R-001 (Power Supply EX. 650718), funda de cuarzo 602733, lámpara 602806, juntas tóricas 002045P y sleeve bolt 602665.",
+        "brand_intro_p2": "Solicite lámparas UV, fundas y fuentes a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre Viqua",
+        "bx_about_text": "<p>Viqua fabrica sistemas de desinfección UV del agua y pertenece a Trojan Technologies. Las fuentes públicas citan controladores o fuentes, lámparas UV y fundas de cuarzo; los equipos más antiguos están marcados UV Max. El recambio exacto se identifica por el número de pieza, no por una configuración de sistema supuesta.</p><p>Las solicitudes listadas cubren fuente 650733R-001 (Power Supply EX. 650718), funda de cuarzo 602733 para tipo E4/E4+, lámpara 602806 para tipo E4/E4+, juntas tóricas 002045P para funda tipos G a J+ y PRO, y sleeve bolt 602665 para tipos A, B/B4/B4-V, C/C4/C4-V, D/D4/D4-V/PLUS y E/E4/E4-V/PLUS. Envíe el número de la pieza o de la lista de materiales.</p>",
+        "bx_products_title": "Recambios Viqua solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Fuentes / controladores (p. ej. 650733R-001 Power Supply EX. 650718)</li><li>Fundas de cuarzo UV Max tipo E4/E4+ (p. ej. 602733)</li><li>Lámparas UV Max tipo E4/E4+ (p. ej. 602806)</li><li>Juntas tóricas para funda tipos G a J+ y PRO (p. ej. 002045P)</li><li>Sleeve bolts para tipos A a E incluidos B4/C4/D4/E4 y PLUS (p. ej. 602665)</li>",
+        "bx_tech_title": "Qué importa en una solicitud Viqua",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. 650733R-001, 602806).</li><li><strong>Equipo:</strong> tipo UV Max si se conoce (E4/E4+, G a J+, PRO, A–E).</li><li><strong>Conjunto:</strong> fuente, lámpara, funda, junta tórica, sleeve bolt – según el marcado.</li><li><strong>Foto:</strong> marcado de la pieza y, si existe, placa de la cámara UV.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Desinfección UV de agua potable y de proceso</li><li>Sistemas UV Max en vivienda y comercio</li><li>Sustitución de lámpara, funda y fuente</li><li>Mantenimiento de cámaras UV</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de equipo si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Viqua a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Viqua en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código Viqua 650733R-001?",
+        "brand_faq_a3": "En las solicitudes listadas, 650733R-001 figura como Power Supply (EX. 650718). Otros números listados son 602733 (funda E4/E4+), 602806 (lámpara E4/E4+), 002045P (juntas tóricas) y 602665 (sleeve bolt). El diseño exacto sigue el número, no una variante UV Max supuesta.",
+        "brand_faq_q4": "¿Qué recambios Viqua se solicitan con frecuencia?",
+        "brand_faq_a4": "Fuentes, lámparas UV, fundas de cuarzo, juntas tóricas y sleeve bolts para UV Max. Indique el número completo, no solo «fuente», «lámpara» o «E4».",
+        "brand_faq_q5": "¿Basta el tipo de equipo sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque lámparas, fundas y fuentes varían según el tipo UV Max (p. ej. E4/E4+, G a J+, PRO). Indique el número de la pieza física.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, la placa de la cámara UV. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Viqua es un nombre de desinfección UV del agua (Trojan Technologies), mencionado solo para identificar los productos. Información de fuentes públicas. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Viqua Pièces | ABCspareparts",
+        "meta_description": "Viqua pièces pour désinfection UV Max, dont alimentation 650733R-001 et lampe 602806. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Viqua – pièces pour désinfection UV de l’eau et systèmes UV Max",
+        "brand_intro": "Viqua est un fabricant canadien de systèmes de désinfection UV de l’eau et appartient à Trojan Technologies. Les pièces listées concernent les systèmes UV Max, dont alimentation 650733R-001 (Power Supply EX. 650718), gaine de quartz 602733, lampe 602806, joints toriques 002045P et sleeve bolt 602665.",
+        "brand_intro_p2": "Demandez lampes UV, gaines et alimentations via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de Viqua",
+        "bx_about_text": "<p>Viqua fabrique des systèmes de désinfection UV de l’eau et appartient à Trojan Technologies. Les sources publiques citent contrôleurs ou alimentations, lampes UV et gaines de quartz ; les installations plus anciennes sont marquées UV Max. La pièce exacte s’identifie par son numéro, non par une configuration d’installation supposée.</p><p>Les demandes listées concernent alimentation 650733R-001 (Power Supply EX. 650718), gaine de quartz 602733 pour type E4/E4+, lampe 602806 pour type E4/E4+, joints toriques 002045P pour gaine types G à J+ et PRO, et sleeve bolt 602665 pour types A, B/B4/B4-V, C/C4/C4-V, D/D4/D4-V/PLUS et E/E4/E4-V/PLUS. Envoyez le numéro de la pièce ou de la nomenclature.</p>",
+        "bx_products_title": "Pièces Viqua souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Alimentations / contrôleurs (p. ex. 650733R-001 Power Supply EX. 650718)</li><li>Gaines de quartz UV Max type E4/E4+ (p. ex. 602733)</li><li>Lampes UV Max type E4/E4+ (p. ex. 602806)</li><li>Joints toriques pour gaine types G à J+ et PRO (p. ex. 002045P)</li><li>Sleeve bolts pour types A à E y compris B4/C4/D4/E4 et PLUS (p. ex. 602665)</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Viqua",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. 650733R-001, 602806).</li><li><strong>Installation :</strong> type UV Max si connu (E4/E4+, G à J+, PRO, A–E).</li><li><strong>Ensemble :</strong> alimentation, lampe, gaine, joint torique, sleeve bolt – tel que marqué.</li><li><strong>Photo :</strong> marquage de la pièce et, s’il existe, plaque de la chambre UV.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Désinfection UV d’eau potable et de process</li><li>Systèmes UV Max en habitat et tertiaire</li><li>Remplacement de lampe, gaine et alimentation</li><li>Maintenance des chambres UV</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type d’installation si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Viqua à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte d’installation via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Viqua en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne la référence Viqua 650733R-001 ?",
+        "brand_faq_a3": "Dans les demandes listées, 650733R-001 figure comme Power Supply (EX. 650718). Les autres numéros listés sont 602733 (gaine E4/E4+), 602806 (lampe E4/E4+), 002045P (joints toriques) et 602665 (sleeve bolt). La conception exacte suit le numéro, non une variante UV Max supposée.",
+        "brand_faq_q4": "Quelles pièces Viqua sont souvent demandées ?",
+        "brand_faq_a4": "Alimentations, lampes UV, gaines de quartz, joints toriques et sleeve bolts pour UV Max. Indiquez le numéro complet, pas seulement « alimentation », « lampe » ou « E4 ».",
+        "brand_faq_q5": "Le type d’installation suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car lampes, gaines et alimentations diffèrent selon le type UV Max (p. ex. E4/E4+, G à J+, PRO). Indiquez le numéro de la pièce physique.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, la plaque de la chambre UV. Des photos floues sans numéros aident peu.",
+        "bx_note": "Viqua est un nom de désinfection UV de l’eau (Trojan Technologies), cité uniquement pour identifier les produits. Informations de sources publiques. Mise à jour : décembre 2026."
+      }
+    }
   }
 }
