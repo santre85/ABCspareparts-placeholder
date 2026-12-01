@@ -155,7 +155,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/deckel-maho.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -545,7 +545,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/minimax.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -569,7 +569,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/mtu.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -581,6 +581,12 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/muller-martini.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/marche/ndw.html</loc>
     <lastmod>2026-11-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
@@ -905,7 +911,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/ter.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -965,7 +971,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/viqua.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>

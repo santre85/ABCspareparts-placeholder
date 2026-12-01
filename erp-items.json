@@ -1,6 +1,6 @@
 {
-  "source": "erp-new-items.tsv",
-  "imported": "2026-11-30",
+  "source": "erp-priced-items.tsv",
+  "imported": "2026-12-01",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -1954,6 +1954,16 @@
         {
           "part_number": "1522.3212.4",
           "description": "Solenoid Valve"
+        }
+      ]
+    },
+    {
+      "brand": "NDW",
+      "brand_slug": "ndw",
+      "parts": [
+        {
+          "part_number": "901-ADP-BWU3290",
+          "description": "Adapterkabel für BWU3290"
         }
       ]
     },

@@ -2,6 +2,7 @@ item_code	brand	description
 #VO202600725100010	BIESSE	KUPPLUNG FNAS350033
 .	Powasert	Rotor-Gehäuse gebraucht Sonderpreis Gewicht pro Stück: 0,000 kg
 00.002.618	Meteor	MOTO RID. Ø6 24 VDC 151 RPM (RAP 33) DC30 METEOR MOTO RID. Ø6 230 VAC 30 RPM UL
+000 N 13 235 E1	Mtu	SEALING RING
 00017135	Kolbus	Linear Bearing
 00017143	Kolbus	Guide
 0002019985	Caterpillar	Caterpillar 0002019985Außenspiegel
@@ -10,13 +11,17 @@ item_code	brand	description
 0006346470	Caterpillar	Caterpillar 0006346470Abstandshalter
 0014140082	PALAZZANI	AIR FILTER
 0014140085	PALAZZANI	AIR FILTER CARTRIDGE
+002 997 0348	Mtu	O-RING 90 X 7
 002045P	Viqua	UV-Max O-Ringe f. Quarzschutzrohr passend für Typ G bis J+ und PRO
 0031.5754	Müller Martini	Zylinderstift 6M6X32-ISO8734AUrsprungsland: TW Zolltarifnummer: 73182900 Gewicht: 0,035 KG1:1 Ersatz: das Material 0881.0030.4 wurde durch das Materia
 0040.0598	Müller Martini	DruckschlauchUrsprungsland: IT Zolltarifnummer: 39173100 Gewicht: 0,004 KG
 0050120247	PALAZZANI	OIL FILTER CARTRIDGE
 0053070049	PALAZZANI	FUEL FILTER CARTRIDGE
 0053070050	PALAZZANI	ENGINE OIL FILTER
+007 603 010110	Mtu	SEALING RING 10 X 13,5
 007601014102		007601014102
+009 997 2445	Mtu	O-RING 6 X 2,5
+009 997 8845	Mtu	O-RING 200 X 4
 01123995101	SIDEL	SIDEL 01123995101RAMP
 01123995301	SIDEL	SIDEL 01123995301RAMP
 01124344702	SIDEL	SIDEL 01124344702Skid support
@@ -27,7 +32,9 @@ item_code	brand	description
 0306.1115.4	Müller Martini	AnschlagUrsprungsland: CH Zolltarifnummer: 84409000 Gewicht: 0,302 KG
 0306.1116.4	Müller Martini	AnschlagUrsprungsland: CH Zolltarifnummer: 84409000 Gewicht: 0,292 KG
 031.033	R2 Rinaldi	031.033
+0501 303 905	Mtu	Gasket
 0634713	HENGSTLER	HENGSTLER IMP.ZAE 24DC 7ST RO
+077048752	HÄBERLE	Schneckenrad ET H300-325-350 T6,05
 0801A0214	BIESSE	FLANSCH
 0806C0048	BIESSE	Distanzring
 0881.0006.4	Müller Martini	Hebel FL40/11,9Ursprungsland: CH Zolltarifnummer: 84409000 Gewicht: 0,116 KG
@@ -42,10 +49,12 @@ item_code	brand	description
 1-000-000-87061		ACON PWM Modul, 6Kan,50mA/24VDC,m0,LP-AuZolltarifnummer: 8537 10 10Ursprungsland: AT
 1.69507.105/1502	Rafi	INDICATOR, BRAND RAFI, 24V, GREEN
 100.030.139.400	ABC	O-Ring
+101208523	Schmersal	A-K4P-M12-S-G-5M-BK-1-X-A-1 Steckverbinder (ersetzt Teile-Nr. 1148412 ) Zolltarif-Nr. / Ursprungsland: 85444290 / Deutschland Nettogewicht Position: 0
 1017380	Sick	ISD260-1112
 1020418303011000	BOSCH REXROTH	Ventilblock
 102735	MULAG	MULAG 102735 Kugelgelenk
 102736	MULAG	MULAG 102736 Kugelgelenk
+103006652	Schmersal	PS116-T11-ST-S200 Positionsschalter
 1040855	TLD	TLD 1040855
 104453	Anton-paar	Schraubkappe HVT (montiert)
 1046805	Phoenix contact	Phoenix Contact 1046805QUINT4-PS/24DC/24DC/20/SC (1046805)PHOENIX CONTACT · CONVERTER,PHOE-CON,1046805,18TO32VDC · QUINT4-PS/24DC/24DC/20/SC (1046805)
@@ -72,8 +81,10 @@ item_code	brand	description
 1211499 / 18483347	Sick	DETEC4 CORE C4C-SA10530A10000Barriera SICK emettitore mm 1050, Portata 0–10 m
 1211500 / 18481699	Sick	DETEC4 CORE C4C-EA10530A10000Barriera SICK ricevitore mm 1050 ,Portata 0–10 m
 1214948		TLD 1214948
+1229319	Jenbacher	THROTTLE VALVE F-SERIES 48MM -23PIN
 123	IFM	ifm electronic O6G500/OG5PGFAKG/US Lichtschranke/Distanzsensor
 1234-abcsp	Sulzer	10 Meter cable
+123687	DECKEL MAHO	Maho Doppelgreifer für MAHO MH 600 E inklusive Zubehör
 127-0354	Kepco	Circuit Breaker
 13144.04	Baldwin	RUECKSCHLAGVENTIL I.RV 0015.RGG 1/4",0.2 BAR
 13144.05	Baldwin	RUECKSCHLAGVENTIL IRV 0013G 1/4",0,2 BAR
@@ -122,6 +133,7 @@ item_code	brand	description
 1794-IB16	Allen Bradley	Allen Bradley 1794-IB16Allen Bradley · Flex 16 Point Digital Input Module · 1794-IB16
 18.00.00.072	R2 Rinaldi	18.00.00.072
 18.01.01.030	R2 Rinaldi	18.01.01.030
+186004	Minimax	Düse Nozzle Ar/N2 - Art. Nr. 186004
 1FT7105-5AF71-1NL2	Siemens	Motor
 1LE1523-1CB29-0KB4-Z	Siemens	Motor{M1Y:380VD_50HZ_10HP} {M1Y:440VD_60HZ_10HP}-1:1 replacement for UD1808/2056935-001-002
 1LE1523-1CB29-0KB4-Z  F50+F70+H20+M11+M1Y+Q02+R12+R50+Y99	Siemens	1LE1523-1CB29-0KB4-ZF50+F70+H20+M11+M1Y+Q02+R12+R50+Y99Y99:spezielles MotordesignM1Y: 50Hz 380VD S3/50% 7.5kW, 60Hz 440VDS3/50% 7.5kWxxx:Bremse KFB10 
@@ -268,6 +280,7 @@ item_code	brand	description
 3SU1550-0AA10-0AA0	Siemens	Siemens 3SU1550-0AA10-0AA0
 3WA1232-3AB03-2BL0	Siemens	Circuit breaker
 3WL1232-2CB64-6AJ2	Siemens	Circuit breaker
+4021800009	Mtu	OIL FILTER ELEMENT
 40701	MST	FILTER, OIL
 41024VDC	Humphrey	Valve
 42000330	PITCO	COMPUTER,K12 SINGLE MFG2
@@ -293,6 +306,8 @@ item_code	brand	description
 5300026-062	TLD	TLD 5300026-062
 53024331	Konecranes	End Plate
 53200-49300	Keysight	Window - RF
+537 220 0078	Mtu	STOPER
+537 223 0812	Mtu	ELASTIC MOUNTING
 53800105	Leuze	RSL410-M Laserscanner
 53800117	Leuze	Connection unit
 5400051-004	TLD	TLD 5400051-004
@@ -314,7 +329,20 @@ item_code	brand	description
 5421899	MST	BEARING STRAP
 5423412	MST	Expansion Tank
 5423413	MST	Cap, Tank
+550 017 0260	Mtu	SEALING RING
+550 203 0580	Mtu	Gasket
+550 204 0080	Mtu	Gasket
+550 204 0380	Mtu	Gasket
+550 204 0780	Mtu	Gasket
+5501425880	Mtu	GASKET
+5502035780	Mtu	GASKET
 552937	Festo	DPA-100-16-CRVZS20
+553 203 0480	Mtu	Gasket
+5552010005	Mtu	SHAFT
+5562010105	Mtu	SHAFT
+5592000901	Mtu	COOLANT PUMP
+5592001001	Mtu	WATER PUMP
+5592010007	Mtu	IMPELLER
 56040-0250700	M&S Armaturen	M&S Armaturen 56040-0250700
 56040-0650700	M&S Armaturen	M&S Armaturen 56040-0650700
 56040-1000700	M&S Armaturen	M&S Armaturen 56040-1000700
@@ -359,6 +387,7 @@ item_code	brand	description
 635143	HYDAC	Pressure gauge 0-400bar
 6420A0119	BIESSE	Wartungseinheit
 650000153300	M&S Armaturen	Tellerrückschlagventil G-Sähnl. Nr. 770, blank, EPDM
+650733R-001	Viqua	Power Supply (EX. 650718 )
 651000400300	M&S Armaturen	Dichtungssatz TRV ZFfür TellerrückschlagventilZwischenflanschausführung
 651000401300	M&S Armaturen	Tellerrückschlagventil Nr. 772ZwischenflanschausführungDichtung: EPDM, blank
 651001000300	M&S Armaturen	Dichtungssatz TRV ZFfür TellerrückschlagventilZwischenflanschausführung
@@ -391,9 +420,13 @@ item_code	brand	description
 6SL3210-1PE34-8AL0	Siemens	SINAMICS G120/S120 POWER MODULE PM240-2 FSG C2 WITH BUILT IN BRAKING CHOPPER 3AC380-480V+10/-10% 47-63Hz OUTPUT HIGH OVERLOAD: 200kW FOR 200% 3S,150% 
 6SL51201UE230SC1	Siemens	SINAMICS S220 Motor Module
 70.1.405810	R2 Rinaldi	70.1.405810
+700 429 033000	Mtu	O-RING 33 X 3,5
+700 429 126 000	Mtu	O-RING 126 X 5
+700 429 178 000	Mtu	O-RING 178 X 6,5
 700009B	HARTMANN	Bandmesser (18 St.) 176''/4470,4 x 12 x 0,45 mm, Welle 12 mm
 700429037000	Mtu	O-Ring for various MTU engines
 700429044001	Mtu	O-Ring for various MTU engines
+700429260000	Mtu	O-RING
 732658	IMPA	STAINLESS STEEL THREATED REDUCING NIPPLES / SIZE: 3/4X1/2
 7333444	TLD	TLD 7333444
 750551	IMPA	MARINE BRONZE 20 KGF/CM2 GLOBE VALVE F-7388 / SIZE: M20X1.5
@@ -401,18 +434,26 @@ item_code	brand	description
 76.147.92.00	KUHNKE	Elettrovalvola
 761479100	KUHNKE	5/2 ELECTRICAL VALVE
 7633018	TLD	TLD 7633018
+7MH7114 - 1BA10	Siemens	Sensing Plate
+7MH7114-1AA10	Siemens	Sensing Plate
 8.F5863.1234.G221	Kübler	1 =Klemmflansch, ø 58 mm, IP65 2 =ø10mmx20mm 3 =SSI, BiSS + 2048 ppr SinCos / 5 V DC 4 =M23-Stecker radial, 12-polig G=SSI, Gray 2 =12bit ST 2 =12bit 
 8020865	NORGREN	SOLENOID VALVE 3/2-WAY-600PSI
 80701.000507	ATLAS COPCO SCA	BALL JOINT ASSEMBLY
 8253854	SEW Eurodrive	Raddrizzatore SEW BGE 1.5
 8277311	SEW Eurodrive	INVERTER SEW MOVIDRIVE MDX61B0008-5A3-4-0T 0,75KW 400V
 8440-2088	Woodward	Control - Easygen-3500XT-P2 Genset Controller../1-5A 24VDC
+8440-2088 (EX. 8440-1407 )	Woodward	Control - Easygen-3500XT-P2 Genset Controller../1-5A 24VDC
 8445-1046 (ex. 5448-902 )	Woodward	Esepro Profibus Gateway for Canopen Controllers
 85365019	Wenglor	SENSORE DISTANZA LASER TOF WENGLOR P1PY131
+8591840006	Mtu	Lube Oil Filter Element
 8670455	SEW Eurodrive	BOBINA FRENO SEW BMG2 380V MONOFASE
+8692030121	Mtu	ACTUATOR
 8714260000	Weidmüller	FBCON SS DP PCG 1WAY
 8752370	SEW Eurodrive	Bobina freno SEW BMG8 380V monofase
+9003727	Handtmann	SERVICE-KIT 2000h, VF620-634, WITH 40m³/WITHOUT GD93-3
+901-ADP-BWU3290	NDW	Adapterkabel für BWU3290
 902254	Tokheim	WWC LON-IFSF/COM ECHELON
+93878A193	McMaster	screws
 939401S115080	Gorter	Pilot Spare KITP095-HPS/MPSPart-No. 939401S115080For REGULATING VALVE ASSY : MODEL: R100S SIZE: 8" / 600#S/No: 2008025922,
 941828	Tokheim	LCD Anzeige Quantium / WWC mit LED Hintergrundbeleuchtung
 947944-004	Tokheim	TQC LCD Display
@@ -464,6 +505,9 @@ D-M9P	SMC	Solid state auto switch, direct mounting style for pneumatic cylinders
 D-UT 4/1P-H	Phoenix  Contact	CONTROL TERMINAL END COVER
 D1050A	Fasco	FASCO D1050A OEM Replacement Motor, 1/8 HP, 1 Phase, 60 Hz,230 V, 1550 rpm, 1 Speed, 42 Frame
 D166- L- G- 43- NNL2000   (Ex. Type D166/L/21)	GHR	DOM Pressure RegulatorMedium: GasTemperature: max. 80°Cp1 Inlet: max. 100 barp2 Outlet: 0.5–100 bar, adjustableSeat: 9 mmMaterial: Brass housingIntern
+D201138L	valmet	CARD/MODULE BUS CONTROLLER METSO
+D201379L	valmet	BOARD MBB-IBC/IPS MOUNTING APPLICATION DCS SYSTEM FLASH FURNACE MODEL
+D201832L	valmet	POWER SUPPLY CONDITION FIX INPUT VOLTAGE 21...32 VDC OUTPUT VOLTAGE 5.3/24 VDC OUTPUT CURRENT 8/2 A
 D2171B6012W-2 ( EX. D2171B6012)	Ross	G1PL 2/2-WAY VALVE N.G.SOLENOID-OPERATED 24 VDCPart Number: 84812090Country of Origin: US
 DH30	AMPLIDAN - DNH	DNH Horn without driver 345mm for DST100 RAL7035
 DMR-363X-1000	Cognex	DataMatrix reader, fixed mount with PowerGrid
@@ -504,12 +548,14 @@ KH-513DL-24V-G	KOINO	30mm 1NO 1NC Push button switch
 KH-513DL-24V-Y	KOINO	30mm 1NO 1NC Push button switch
 KP22580HA2BL-C	Kunpeng	Hochleistungs-Axiallüfter für industrielle Anwendungen.Technische Daten:Spannung: 220V AC (50/60Hz)Leistung: 42W / 52WNenstrom: 0.19A / 0.24ADrehzahl:
 KU25-3DP	Walterscheid	Kupplung
+Kleinauftragzuschlag		
 LM 100-H125 / 314065	Schunk	Universal Linear Axis
 LM 100-H175 / 314067	Schunk	Universal Linear Axis
 LM 50-H75 / 314058	Schunk	Universal Linear Axis
 LR-W50	Keyence	self-contained full-spectrum sensor
 LT.0D.11.00	HERBORNER PUMPEN	Impeller LT-HK/50A-1-120, item 230Material: GG-25
 M/146140/600	IMI NORGREN	Lintra plus rodless cylinder
+M/P43314/11	IMI NORGREN	Valve Connector
 M100063	ASCON TECHNOLOGIC	Steuerungsplatine
 M16x1,5/8,0-5,0	PFLITSCH	Winkelkabelverschraubung M16x1,5/8,0-5,*
 MB082GA310	Speeder Motion Line	SERVODRIVE
@@ -532,6 +578,7 @@ OP-88242	Keyence	Desiccant cartridge for Keyence 3-axis UV laser marker (spare d
 OP-88679	Keyence	M12 connector, A-coded, 12-pin, female connector to open cable ends.
 OPTI-0050L0PB0016-D5S00S0E600IB	Keystone	OptiSeal weichdichtende Absperrklappe
 PA-DPS-88	Sontay	Pressure Transmitter
+PF33752100	Ter	Limit Switch PF33752100 TER Series 7000
 PGN-plus 64-2-AS / 371093	Schunk	Universal Gripper
 PKC50	Hi force	Hi-Force Model no.: PKC50, 50 tonne capacity comprehensive hydraulic puller kit comprising 2-jaw, 3-jaw, bearing pullers, bearing cup pullers and cros
 PT00004423	PITCO	Digital Controller, 12 Keys
@@ -565,6 +612,7 @@ SPC/141548	IMI NORGREN	Entkuppelzylinder 50/Hub=80mm EW P-Zyli*
 SPC/171502	IMI NORGREN	Zylinder SPC/171502
 SR-X100	Keyence	AI-Powered 1D/2D Code Reader – Standard Model (1.4 MP)
 STS7041	ICE	Check Synchronising Protective Relay Référence n° : LDR STS7041 Indice : D
+SW10108-LN5/LN8/L05	Westlock	XT-90 Rhodium Magnum Switch Hermetically Sealed SPDT
 SZ-VH1X	Keyence	TESTA SCANNER KEYENCE SZ-VH1X PER MODELLI CON TELECAMERA
 Sechskantmutter MM-SW19/M16x1,5 2,8 Ms *	PMA	Size/dimension: SW19/M16X1,5 2,8 Werkstoff: Ms GalNi
 T.115.SR.7.R.L.17.501.A.16.116	MOTOR POWER COMPANY	Servomotor
@@ -588,14 +636,12 @@ WM008766	Wayne	IGEM ISFS LON Board
 Wellrohr XPCSG-NW17-21,2/15,2 PA XPCSG-*	PMA	Size/dimension: NW17-21,2/15,2 Werkstoff: PA
 X52404500059	Mtu	Spark plug
 X527-458	VERSALIFT	Seal kit
+X59436400023	Mtu	Fuel Filter
 XFP150G CB1.3	Sulzer	Girante / Laufrad
 XLCR 25	FLEXLINK	Gleitschiene HDPE, (schwarz), Länge 25 m
+XP56918300002	Mtu	O-Ring Bottom – Oil Filter Seal
+XP56918300003	Mtu	O-Ring Top – Oil Filter Seal
 XPCSG-17BG	ABB	Wellrohr
 XY2CE1A250	Telemecanique	XY2CE1A250
 ZSM1-121L	SMC	Diaphragm type vacuum switch, ZSM1‑121 series, reed contact type, connection R 1/8, max. operating pressure 0.5 MPa, regulating range −27 to −80 kPa, 
 ZUB0NFW0IP68	Nivus	NIVUS ZUB0NFW0IP68NIVUS protective housing for transmitters, type NFxx
-101208523	Schmersal	A-K4P-M12-S-G-5M-BK-1-X-A-1 Steckverbinder (ersetzt Teile-Nr. 1148412 ) Zolltarif-Nr. / Ursprungsland: 85444290 / Deutschland Nettogewicht Position: 0
-103006652	Schmersal	PS116-T11-ST-S200 Positionsschalter
-9003727	Handtmann	SERVICE-KIT 2000h, VF620-634, WITH 40m³/WITHOUT GD93-3
-93878A193	McMaster	screws
-Kleinauftragzuschlag
