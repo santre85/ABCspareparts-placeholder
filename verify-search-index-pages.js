@@ -25,7 +25,8 @@ const EXCLUDED_BRANDS = [
   'axiomtek / markem-imaje',
   'axiomtek / markem imaje',
   'axiomtek-markem-imaje',
-  'axiomtek markem imaje'
+  'axiomtek markem imaje',
+  'krones'
 ];
 
 function normalizeForComparison(str) {

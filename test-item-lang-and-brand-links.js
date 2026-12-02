@@ -285,6 +285,7 @@ ok(!nivusItem.includes('id="languageSelect"'), 'NIVUS item HTML is not rewritten
 console.log('\nExclusions still absent');
 ok(!fs.existsSync(path.join(MARCHE, 'keysight.html')), 'no keysight brand page');
 ok(!fs.existsSync(path.join(MARCHE, 'markem.html')), 'no markem brand page');
+ok(!fs.existsSync(path.join(MARCHE, 'krones.html')), 'no krones brand page');
 
 const reportPath = path.join(ROOT, 'artifacts');
 if (!fs.existsSync(reportPath)) fs.mkdirSync(reportPath, { recursive: true });

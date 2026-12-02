@@ -40,7 +40,8 @@ const EXCLUDED_BRANDS = [
   'axiomtek / markem-imaje',
   'axiomtek / markem imaje',
   'axiomtek-markem-imaje',
-  'axiomtek markem imaje'
+  'axiomtek markem imaje',
+  'krones'
 ];
 
 const { searchIndexPageField, sanitizePartCode, isSearchablePartCode } = require('./part-page-paths.js');
