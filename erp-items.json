@@ -1,6 +1,6 @@
 {
-  "source": "erp-priced-items.tsv",
-  "imported": "2026-12-01",
+  "source": "erp-priced-items.tsv + erp-nightly-2026-12-02.tsv",
+  "imported": "2026-12-02",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -236,6 +236,16 @@
         {
           "part_number": "300-475-0010",
           "description": "Knife"
+        }
+      ]
+    },
+    {
+      "brand": "BERGHOF",
+      "brand_slug": "berghof",
+      "parts": [
+        {
+          "part_number": "CCPU8/8/4-CSC-1131 TS (SL)",
+          "description": "CAN BUS MODULE"
         }
       ]
     },
@@ -1961,6 +1971,10 @@
       "brand": "NDW",
       "brand_slug": "ndw",
       "parts": [
+        {
+          "part_number": "5054400244422044",
+          "description": "Motorrolle (Typenschild: 24 V, 36 W, 400 U/min, IP54, 44/2022)"
+        },
         {
           "part_number": "901-ADP-BWU3290",
           "description": "Adapterkabel für BWU3290"

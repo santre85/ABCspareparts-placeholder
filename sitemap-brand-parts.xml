@@ -95,7 +95,13 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/benz-hilgers.html</loc>
-    <lastmod>2026-11-17</lastmod>
+    <lastmod>2026-12-02</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/marche/berghof.html</loc>
+    <lastmod>2026-11-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -587,7 +593,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/ndw.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -821,7 +827,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/sidel.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-02</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
