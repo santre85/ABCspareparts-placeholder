@@ -33604,13 +33604,10 @@
       }
     ],
     "related_slugs": [
-      "krones",
       "khs",
-      "sacmi",
-      "krones"
+      "sacmi"
     ],
     "related_labels": {
-      "krones": "Krones",
       "khs": "KHS",
       "sacmi": "SACMI",
       "gebo-cermex": "Gebo Cermex"
@@ -36677,13 +36674,11 @@
     "faq": [],
     "related_slugs": [
       "sidel",
-      "krones",
       "khs",
       "multivac"
     ],
     "related_labels": {
       "sidel": "SIDEL",
-      "krones": "Krones",
       "khs": "KHS",
       "multivac": "Multivac"
     },

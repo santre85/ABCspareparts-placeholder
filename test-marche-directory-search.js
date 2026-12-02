@@ -100,9 +100,10 @@ async function main() {
   let browser;
   const started = Date.now();
   try {
-    ok(EXPECTED === 11976, `source-of-truth directoryBrandCount=${EXPECTED}`);
+    ok(EXPECTED === 11975, `source-of-truth directoryBrandCount=${EXPECTED}`);
     ok(!fs.existsSync(path.join(ROOT, 'marche/keysight.html')), 'Keysight still excluded');
     ok(!fs.existsSync(path.join(ROOT, 'marche/markem.html')), 'Markem still excluded');
+    ok(!fs.existsSync(path.join(ROOT, 'marche/krones.html')), 'Krones still excluded');
 
     for (const hub of HUBS) {
       const abs = path.join(ROOT, hub.path.replace(/^\//, ''));
@@ -112,7 +113,7 @@ async function main() {
       ok(countStaticLinks(html) === EXPECTED, `${hub.lang} static A-Z links=${countStaticLinks(html)}`);
       ok(String(EXPECTED).length && html.includes(String(EXPECTED)), `${hub.lang} metadata/copy includes ${EXPECTED}`);
       ok(!html.includes('11959'), `${hub.lang} has no stale 11959 count`);
-      ok(!/keysight|markem-imaje/i.test(html.match(/id="brandGroups">[\s\S]*?<\/div>\s*<\/div>\s*<\/main>/)[0]), `${hub.lang} A-Z has no excluded brands`);
+      ok(!/keysight|markem-imaje|krones\.html/i.test(html.match(/id="brandGroups">[\s\S]*?<\/div>\s*<\/div>\s*<\/main>/)[0]), `${hub.lang} A-Z has no excluded brands`);
     }
 
     const { chromium } = require('playwright');

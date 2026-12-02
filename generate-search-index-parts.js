@@ -18,7 +18,7 @@
  * 
  * Skips any page that already exists (on disk, in sitemap-parts.xml, or
  * parts-mvp.json) including dotted vs dashed slug variants. Never overwrites
- * or renames live URLs. Excludes Keysight, Markem, Markem Imaje, and unbranded items.
+ * or renames live URLs. Excludes Keysight, Markem, Markem Imaje, Krones, and unbranded items.
  */
 
 const fs = require('fs');
@@ -54,7 +54,8 @@ const EXCLUDED_BRANDS = [
   'axiomtek / markem-imaje',
   'axiomtek / markem imaje',
   'axiomtek-markem-imaje',
-  'axiomtek markem imaje'
+  'axiomtek markem imaje',
+  'krones'
 ];
 
 function normalizeExcludedKey(str) {

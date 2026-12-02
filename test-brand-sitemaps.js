@@ -38,7 +38,7 @@ for (const stub of ['miele', 'rommelsbacher', 'valmet']) {
     fail(`redirect stub ${stub} must not be treated as indexable`);
   }
 }
-for (const excluded of ['keysight', 'markem', 'markem-imaje', 'axiomtek-markem-imaje']) {
+for (const excluded of ['keysight', 'markem', 'markem-imaje', 'axiomtek-markem-imaje', 'krones']) {
   if (indexableUrls.has(`${BASE}/marche/${excluded}.html`)) {
     fail(`excluded brand ${excluded} must not be indexable`);
   }
