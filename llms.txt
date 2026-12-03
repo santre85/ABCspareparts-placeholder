@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-174 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302282 part references.
+174 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302287 part references.
 
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
@@ -69,7 +69,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Gorter](https://abcspareparts.eu/marche/gorter.html): 939401S115080, SOFT PART SET
 - [Grundfos](https://abcspareparts.eu/marche/grundfos.html): 97851334, 98122409, SEV.65.65.40.2.51D
 - [HABERLE](https://abcspareparts.eu/marche/haberle.html): 077048752
-- [HANDTMANN](https://abcspareparts.eu/marche/handtmann.html): 9003727
+- [HANDTMANN](https://abcspareparts.eu/marche/handtmann.html): 855523, 855542, 863120, 899031 (+1 more)
 - [Harmsco](https://abcspareparts.eu/marche/harmsco.html): Guarnizione coperchio 550 e11
 - [Harting](https://abcspareparts.eu/marche/harting.html): 09 14 006 0371, 09 33 000 6XXX
 - [Hartmann](https://abcspareparts.eu/marche/hartmann.html): 700009B
@@ -1474,6 +1474,10 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Grundfos 98122409](https://abcspareparts.eu/marche/grundfos.html#quote=98122409) — POMPA GRUNDFOS TP 40-60/2AFABQQE-CX1 0,25KW Q=10,4m³/h H=4,6m
 - [Grundfos SEV.65.65.40.2.51D](https://abcspareparts.eu/marche/grundfos.html#quote=SEV.65.65.40.2.51D) — GRUNDFOS AbwasserpumpeFreistromlaufradSEV.65.65.40.2.51D 10m KabelNachfolgemodell zu 96047733Typ: SEV.65.65.40.2.51DTec…
 - [HABERLE 077048752](https://abcspareparts.eu/marche/haberle.html#quote=077048752) — Schneckenrad ET H300-325-350 T6,05
+- [HANDTMANN 855523](https://abcspareparts.eu/marche/handtmann.html#quote=855523) — Vanes for the rotors
+- [HANDTMANN 855542](https://abcspareparts.eu/marche/handtmann.html#quote=855542) — Rotor
+- [HANDTMANN 863120](https://abcspareparts.eu/marche/handtmann.html#quote=863120) — Meat pump
+- [HANDTMANN 899031](https://abcspareparts.eu/marche/handtmann.html#quote=899031) — Plate
 - [HANDTMANN 9003727](https://abcspareparts.eu/marche/handtmann.html#quote=9003727) — SERVICE-KIT 2000h, VF620-634, WITH 40m³/WITHOUT GD93-3
 - [Harmsco Guarnizione coperchio 550 e11](https://abcspareparts.eu/parts/harmsco/guarnizione-coperchio-550-e11.html) — Guarnizione EPDM/HIF7/24-HUR-BB-HP rif. HARMSCO 550-E
 - [Harting 09 14 006 0371](https://abcspareparts.eu/marche/harting.html#quote=09%2014%20006%200371) — Gelenkrahmen Han 6B; 2 Module 09 14 006* Size/dimension: 51,2X34,4X36,3
@@ -1998,6 +2002,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Siemens 6SL51201UE230SC1](https://abcspareparts.eu/marche/siemens.html#quote=6SL51201UE230SC1) — SINAMICS S220 Motor Module
 - [Siemens 7MH7114 - 1BA10](https://abcspareparts.eu/marche/siemens.html#quote=7MH7114%20-%201BA10) — Sensing Plate
 - [Siemens 7MH7114-1AA10](https://abcspareparts.eu/marche/siemens.html#quote=7MH7114-1AA10) — Sensing Plate
+- [Siemens S54310-F18-A1](https://abcspareparts.eu/marche/siemens.html#quote=S54310-F18-A1) — Smoke Detector
 - [SIGLOCH 14523168](https://abcspareparts.eu/marche/sigloch.html#quote=14523168) — Umlenkrolle
 - [SIGLOCH 14523240](https://abcspareparts.eu/marche/sigloch.html#quote=14523240) — Umlenkrolle
 - [SIGLOCH 14523254](https://abcspareparts.eu/marche/sigloch.html#quote=14523254) — Laufrolle
