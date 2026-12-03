@@ -40365,5 +40365,293 @@
         "bx_note": "NDW est un nom de rouleaux convoyeurs et d’intralogistique, cité uniquement pour identifier les produits. Informations de sources publiques. Mise à jour : décembre 2026."
       }
     }
+  },
+  "berghof": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "beckhoff",
+      "wago",
+      "phoenix-contact",
+      "siemens",
+      "ifm",
+      "hilscher"
+    ],
+    "related_labels": {
+      "beckhoff": "Beckhoff",
+      "wago": "Wago",
+      "phoenix-contact": "Phoenix Contact",
+      "siemens": "Siemens",
+      "ifm": "ifm",
+      "hilscher": "Hilscher"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/berghof.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/berghof.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/berghof.html#brand",
+          "name": "BERGHOF"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/berghof.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/berghof.html#brand"
+          },
+          "name": "BERGHOF"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/berghof.html#service",
+          "name": "Beschaffung von BERGHOF Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/berghof.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "BERGHOF Ersatzteile | ABCspareparts",
+        "meta_description": "BERGHOF Ersatzteile für CODESYS-Steuerungen und CAN-Module, u. a. CCPU8/8/4-CSC-1131 TS (SL). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "BERGHOF – Ersatzteile für CODESYS-Steuerungen, Kompakt-CPUs und CAN-Module",
+        "brand_intro": "BERGHOF ist eine deutsche Industriegruppe. Berghof Automation fertigt Steuerungen auf der offenen Plattform CODESYS, darunter Kompakt- und Modularsteuerungen, CAN- und CANopen-Bus- sowie I/O-Module und Display-Controller. Öffentliche Angaben nennen zudem Prüfsysteme; weitere Sparten der Gruppe umfassen Fluorkunststoffe (PTFE), Membrantechnik und Laborgeräte. Das gelistete Teil CCPU8/8/4-CSC-1131 TS (SL) ist als CAN BUS MODULE geführt. Diese Seite betrifft Automatisierungsteile, nicht PTFE-, Membran- oder Laborprodukte.",
+        "brand_intro_p2": "CAN-Module und Steuerungskomponenten über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über BERGHOF",
+        "bx_about_text": "<p>BERGHOF ist eine deutsche Industriegruppe. Berghof Automation stellt Steuerungen für die Industrieautomation her. Öffentliche Quellen nennen die offene Plattform CODESYS (IEC 61131-3), Kompaktsteuerungen (Compact Controller, CC) mit integrierten I/Os, Modularsteuerungen (MC), Display-Controller (DC) und Ethernet-Terminals sowie CAN-, CANopen- und EtherCAT-Anbindungen; Berghof Automation fertigt auch Prüf- und Inspektionssysteme. Weitere Gesellschaften der Gruppe arbeiten mit PTFE-Fluorkunststoffen, Rohr-Ultrafiltrationsmembranen und Labortechnik. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Steuerungskonfiguration. Diese Seite betrifft Automatisierungskomponenten, nicht PTFE-, Membran- oder Laborprodukte.</p><p>Gelistete Anfragen betreffen CCPU8/8/4-CSC-1131 TS (SL) (CAN BUS MODULE). Öffentliche Industriekataloge führen CCPU 8/8/4-CSC-1131 als Berghof-CPU-Modul. Senden Sie die vollständige Nummer vom Teil oder aus der Stückliste, einschließlich der Kennzeichnung TS (SL).</p>",
+        "bx_products_title": "BERGHOF-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>CAN-Bus-Module und Kompakt-CPU-Module (z. B. CCPU8/8/4-CSC-1131 TS (SL) CAN BUS MODULE)</li><li>Weitere Steuerungs-, I/O- und Feldbusteile mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei BERGHOF-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. CCPU8/8/4-CSC-1131 TS (SL)).</li><li><strong>Gerät:</strong> CAN-Modul, Kompakt-CPU oder Steuerung, soweit bekannt.</li><li><strong>Bus:</strong> CAN oder CANopen so wie gekennzeichnet.</li><li><strong>Foto:</strong> Schild am Teil und, falls vorhanden, an Stecker oder Gehäuse.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Maschinen- und Anlagenautomation</li><li>CODESYS-Steuerungen in Kompakt- und Modulbauweise</li><li>CAN- und CANopen-Netzwerke</li><li>Instandhaltung von CPU- und Busmodulen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Gerätetyp, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich BERGHOF-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts BERGHOF-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die BERGHOF-Nummer CCPU8/8/4-CSC-1131 TS (SL)?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist CCPU8/8/4-CSC-1131 TS (SL) als CAN BUS MODULE geführt. Öffentliche Kataloge nennen CCPU 8/8/4-CSC-1131 als Berghof-CPU-Modul. Die genaue Ausführung folgt der vollen Nummer inklusive TS (SL), nicht einer angenommenen I/O- oder Busbelegung.",
+        "brand_faq_q4": "Welche BERGHOF-Teile werden häufig angefragt?",
+        "brand_faq_a4": "CAN-Bus-Module und Kompakt-CPU-Module sowie weitere Steuerungs- und I/O-Teile. Nennen Sie die volle Nummer, nicht nur „CAN-Modul“ oder „CCPU“.",
+        "brand_faq_q5": "Reicht der Gerätetyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil CPU- und Busmodule je nach Typbezeichnung (z. B. CCPU8/8/4-CSC-1131) und Kennzeichnung TS (SL) differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Automatisierungstechnik, nicht PTFE-, Membran- oder Laborprodukte.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, die Kennzeichnung an Stecker oder Gehäuse. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "BERGHOF ist eine Marke der deutschen Berghof-Gruppe für Automatisierungstechnik (CODESYS-Steuerungen); die Gruppe umfasst auch Fluorkunststoff-, Membran- und Labortechnik. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "BERGHOF spare parts | ABCspareparts",
+        "meta_description": "BERGHOF spare parts for CODESYS controllers and CAN modules, including CCPU8/8/4-CSC-1131 TS (SL). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "BERGHOF – spare parts for CODESYS controllers, compact CPUs and CAN modules",
+        "brand_intro": "BERGHOF is a German industrial group. Berghof Automation makes controllers on the open CODESYS platform, including compact and modular PLCs, CAN and CANopen bus and I/O modules, and display controllers. Public sources also cite test and inspection systems; other group units cover fluoroplastics (PTFE), membrane technology and laboratory equipment. Listed part CCPU8/8/4-CSC-1131 TS (SL) is a CAN BUS MODULE. This page covers automation parts, not PTFE, membrane or laboratory products.",
+        "brand_intro_p2": "Request CAN modules and controller components through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About BERGHOF",
+        "bx_about_text": "<p>BERGHOF is a German industrial group. Berghof Automation makes controllers for industrial automation. Public sources cite the open CODESYS platform (IEC 61131-3), compact controllers (Compact Controller, CC) with integrated I/Os, modular controllers (MC), display controllers (DC) and Ethernet terminals, plus CAN, CANopen and EtherCAT connections; Berghof Automation also makes test and inspection systems. Other group companies work with PTFE fluoroplastics, tubular ultrafiltration membranes and laboratory equipment. The exact spare part is identified by its part number, not by an assumed controller layout. This page covers automation components, not PTFE, membrane or laboratory products.</p><p>Listed enquiries include CCPU8/8/4-CSC-1131 TS (SL) (CAN BUS MODULE). Public industrial catalogues list CCPU 8/8/4-CSC-1131 as a Berghof CPU module. Send the full number from the part or the bill of materials, including the TS (SL) marking.</p>",
+        "bx_products_title": "BERGHOF parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>CAN bus modules and compact CPU modules (e.g. CCPU8/8/4-CSC-1131 TS (SL) CAN BUS MODULE)</li><li>Other controller, I/O and fieldbus parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a BERGHOF enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. CCPU8/8/4-CSC-1131 TS (SL)).</li><li><strong>Device:</strong> CAN module, compact CPU or controller if known.</li><li><strong>Bus:</strong> CAN or CANopen as marked.</li><li><strong>Photo:</strong> marking on the part and, if present, on the connector or housing.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Machine and plant automation</li><li>CODESYS controllers in compact and modular designs</li><li>CAN and CANopen networks</li><li>Maintenance of CPU and bus modules</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Device type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request BERGHOF spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and device context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship BERGHOF parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is BERGHOF part CCPU8/8/4-CSC-1131 TS (SL)?",
+        "brand_faq_a3": "Listed enquiries record CCPU8/8/4-CSC-1131 TS (SL) as CAN BUS MODULE. Public catalogues list CCPU 8/8/4-CSC-1131 as a Berghof CPU module. The exact design follows the full number including TS (SL), not an assumed I/O or bus layout.",
+        "brand_faq_q4": "Which BERGHOF parts are often requested?",
+        "brand_faq_a4": "CAN bus modules and compact CPU modules plus other controller and I/O parts. Give the full number, not only “CAN module” or “CCPU”.",
+        "brand_faq_q5": "Is the device type enough without a part number?",
+        "brand_faq_a5": "Usually not, because CPU and bus modules differ by type designation (e.g. CCPU8/8/4-CSC-1131) and TS (SL) marking. State the number from the physical part. This page covers automation equipment, not PTFE, membrane or laboratory products.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the marking on the connector or housing. Blurry photos without numbers help little.",
+        "bx_note": "BERGHOF is a name of the German Berghof group for automation technology (CODESYS controllers); the group also covers fluoroplastics, membranes and laboratory equipment, mentioned solely to identify products. Information is based on publicly available sources. As of December 2026."
+      },
+      "it": {
+        "meta_title": "BERGHOF Ricambi | ABCspareparts",
+        "meta_description": "BERGHOF ricambi per PLC CODESYS e moduli CAN, tra cui CCPU8/8/4-CSC-1131 TS (SL). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "BERGHOF – ricambi per PLC CODESYS, CPU compatte e moduli CAN",
+        "brand_intro": "BERGHOF è un gruppo industriale tedesco. Berghof Automation produce controllori sulla piattaforma aperta CODESYS, tra cui PLC compatti e modulari, moduli bus CAN e CANopen e I/O, e display controller. Le fonti pubbliche citano anche sistemi di prova e collaudo; altre unità del gruppo coprono fluoroplastici (PTFE), tecnologia a membrana e strumentazione da laboratorio. Il ricambio elencato CCPU8/8/4-CSC-1131 TS (SL) è un CAN BUS MODULE. Questa pagina riguarda i componenti di automazione, non prodotti in PTFE, membrane o da laboratorio.",
+        "brand_intro_p2": "Richieda moduli CAN e componenti di controllo tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è BERGHOF",
+        "bx_about_text": "<p>BERGHOF è un gruppo industriale tedesco. Berghof Automation produce controllori per l’automazione industriale. Le fonti pubbliche citano la piattaforma aperta CODESYS (IEC 61131-3), controllori compatti (Compact Controller, CC) con I/O integrati, controllori modulari (MC), display controller (DC) e terminali Ethernet, oltre a collegamenti CAN, CANopen ed EtherCAT; Berghof Automation produce anche sistemi di prova e ispezione. Altre società del gruppo lavorano con fluoroplastici PTFE, membrane tubolari di ultrafiltrazione e tecnica da laboratorio. Il ricambio esatto si identifica con il numero di parte, non con una configurazione di controllo ipotizzata. Questa pagina riguarda i componenti di automazione, non prodotti in PTFE, membrane o da laboratorio.</p><p>Le richieste elencate riguardano CCPU8/8/4-CSC-1131 TS (SL) (CAN BUS MODULE). I cataloghi industriali pubblici indicano CCPU 8/8/4-CSC-1131 come modulo CPU Berghof. Invii il numero completo dal pezzo o dalla distinta, inclusa la marcatura TS (SL).</p>",
+        "bx_products_title": "Ricambi BERGHOF richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Moduli bus CAN e moduli CPU compatti (es. CCPU8/8/4-CSC-1131 TS (SL) CAN BUS MODULE)</li><li>Altri pezzi di controllo, I/O e fieldbus con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta BERGHOF",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. CCPU8/8/4-CSC-1131 TS (SL)).</li><li><strong>Apparecchio:</strong> modulo CAN, CPU compatta o controllore, se noto.</li><li><strong>Bus:</strong> CAN o CANopen come indicato.</li><li><strong>Foto:</strong> marcatura del pezzo e, se presente, su connettore o involucro.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Automazione di macchine e impianti</li><li>PLC CODESYS in esecuzione compatta e modulare</li><li>Reti CAN e CANopen</li><li>Manutenzione di moduli CPU e bus</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di apparecchio se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi BERGHOF ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi BERGHOF in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice BERGHOF CCPU8/8/4-CSC-1131 TS (SL)?",
+        "brand_faq_a3": "Nelle richieste elencate CCPU8/8/4-CSC-1131 TS (SL) figura come CAN BUS MODULE. I cataloghi pubblici indicano CCPU 8/8/4-CSC-1131 come modulo CPU Berghof. L’esecuzione esatta segue il numero completo incluso TS (SL), non una disposizione I/O o bus ipotizzata.",
+        "brand_faq_q4": "Quali ricambi BERGHOF vengono chiesti di frequente?",
+        "brand_faq_a4": "Moduli bus CAN e moduli CPU compatti e altri pezzi di controllo e I/O. Indichi il numero completo, non solo «modulo CAN» o «CCPU».",
+        "brand_faq_q5": "Basta il tipo di apparecchio senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché moduli CPU e bus differiscono per denominazione di tipo (es. CCPU8/8/4-CSC-1131) e marcatura TS (SL). Indichi il numero del pezzo fisico. Questa pagina riguarda l’automazione, non prodotti in PTFE, membrane o da laboratorio.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, la marcatura su connettore o involucro. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "BERGHOF è un nome del gruppo tedesco Berghof per la tecnica di automazione (PLC CODESYS); il gruppo copre anche fluoroplastici, membrane e tecnica da laboratorio, citato solo per identificare i prodotti. Informazioni da fonti pubbliche. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "BERGHOF Recambios | ABCspareparts",
+        "meta_description": "BERGHOF recambios para PLC CODESYS y módulos CAN, p. ej. CCPU8/8/4-CSC-1131 TS (SL). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "BERGHOF – recambios para PLC CODESYS, CPU compactas y módulos CAN",
+        "brand_intro": "BERGHOF es un grupo industrial alemán. Berghof Automation fabrica controladores sobre la plataforma abierta CODESYS, incluidos PLC compactos y modulares, módulos de bus CAN y CANopen e I/O, y controladores de display. Las fuentes públicas citan también sistemas de ensayo e inspección; otras unidades del grupo cubren fluoroplásticos (PTFE), tecnología de membranas y equipos de laboratorio. El recambio listado CCPU8/8/4-CSC-1131 TS (SL) es un CAN BUS MODULE. Esta página cubre piezas de automatización, no productos de PTFE, membranas o laboratorio.",
+        "brand_intro_p2": "Solicite módulos CAN y componentes de control a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre BERGHOF",
+        "bx_about_text": "<p>BERGHOF es un grupo industrial alemán. Berghof Automation fabrica controladores para automatización industrial. Las fuentes públicas citan la plataforma abierta CODESYS (IEC 61131-3), controladores compactos (Compact Controller, CC) con I/O integradas, controladores modulares (MC), controladores de display (DC) y terminales Ethernet, además de conexiones CAN, CANopen y EtherCAT; Berghof Automation fabrica también sistemas de ensayo e inspección. Otras sociedades del grupo trabajan con fluoroplásticos PTFE, membranas tubulares de ultrafiltración y técnica de laboratorio. El recambio exacto se identifica por el número de pieza, no por una configuración de control supuesta. Esta página cubre componentes de automatización, no productos de PTFE, membranas o laboratorio.</p><p>Las solicitudes listadas cubren CCPU8/8/4-CSC-1131 TS (SL) (CAN BUS MODULE). Los catálogos industriales públicos indican CCPU 8/8/4-CSC-1131 como módulo CPU Berghof. Envíe el número completo de la pieza o de la lista de materiales, incluida la marcación TS (SL).</p>",
+        "bx_products_title": "Recambios BERGHOF solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Módulos de bus CAN y módulos CPU compactos (p. ej. CCPU8/8/4-CSC-1131 TS (SL) CAN BUS MODULE)</li><li>Otras piezas de control, I/O y fieldbus con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud BERGHOF",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. CCPU8/8/4-CSC-1131 TS (SL)).</li><li><strong>Equipo:</strong> módulo CAN, CPU compacta o controlador, si se conoce.</li><li><strong>Bus:</strong> CAN o CANopen según el marcado.</li><li><strong>Foto:</strong> marcado de la pieza y, si existe, en el conector o la carcasa.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Automatización de máquinas e instalaciones</li><li>PLC CODESYS en diseño compacto y modular</li><li>Redes CAN y CANopen</li><li>Mantenimiento de módulos CPU y de bus</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de equipo si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios BERGHOF a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas BERGHOF en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código BERGHOF CCPU8/8/4-CSC-1131 TS (SL)?",
+        "brand_faq_a3": "En las solicitudes listadas, CCPU8/8/4-CSC-1131 TS (SL) figura como CAN BUS MODULE. Los catálogos públicos indican CCPU 8/8/4-CSC-1131 como módulo CPU Berghof. El diseño exacto sigue el número completo incluido TS (SL), no una disposición I/O o de bus supuesta.",
+        "brand_faq_q4": "¿Qué recambios BERGHOF se solicitan con frecuencia?",
+        "brand_faq_a4": "Módulos de bus CAN y módulos CPU compactos y otras piezas de control e I/O. Indique el número completo, no solo «módulo CAN» o «CCPU».",
+        "brand_faq_q5": "¿Basta el tipo de equipo sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque los módulos CPU y de bus varían según la denominación de tipo (p. ej. CCPU8/8/4-CSC-1131) y la marcación TS (SL). Indique el número de la pieza física. Esta página cubre automatización, no productos de PTFE, membranas o laboratorio.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, el marcado en el conector o la carcasa. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "BERGHOF es un nombre del grupo alemán Berghof para técnica de automatización (PLC CODESYS); el grupo cubre también fluoroplásticos, membranas y técnica de laboratorio, mencionado solo para identificar los productos. Información de fuentes públicas. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "BERGHOF Pièces | ABCspareparts",
+        "meta_description": "BERGHOF pièces pour automates CODESYS et modules CAN, dont CCPU8/8/4-CSC-1131 TS (SL). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "BERGHOF – pièces pour automates CODESYS, CPU compactes et modules CAN",
+        "brand_intro": "BERGHOF est un groupe industriel allemand. Berghof Automation fabrique des automates sur la plateforme ouverte CODESYS, notamment des automates compacts et modulaires, des modules bus CAN et CANopen et E/S, et des contrôleurs d’affichage. Les sources publiques citent aussi des systèmes d’essai et d’inspection ; d’autres unités du groupe couvrent les fluoroplastiques (PTFE), la technique membranaire et le matériel de laboratoire. La pièce listée CCPU8/8/4-CSC-1131 TS (SL) est un CAN BUS MODULE. Cette page concerne les pièces d’automatisation, non les produits PTFE, membranes ou de laboratoire.",
+        "brand_intro_p2": "Demandez modules CAN et composants de commande via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de BERGHOF",
+        "bx_about_text": "<p>BERGHOF est un groupe industriel allemand. Berghof Automation fabrique des automates pour l’automatisation industrielle. Les sources publiques citent la plateforme ouverte CODESYS (IEC 61131-3), des automates compacts (Compact Controller, CC) avec E/S intégrées, des automates modulaires (MC), des contrôleurs d’affichage (DC) et des terminaux Ethernet, ainsi que des liaisons CAN, CANopen et EtherCAT ; Berghof Automation fabrique aussi des systèmes d’essai et d’inspection. D’autres sociétés du groupe travaillent les fluoroplastiques PTFE, les membranes tubulaires d’ultrafiltration et la technique de laboratoire. La pièce exacte s’identifie par son numéro, non par une configuration de commande supposée. Cette page concerne les composants d’automatisation, non les produits PTFE, membranes ou de laboratoire.</p><p>Les demandes listées concernent CCPU8/8/4-CSC-1131 TS (SL) (CAN BUS MODULE). Les catalogues industriels publics indiquent CCPU 8/8/4-CSC-1131 comme module CPU Berghof. Envoyez le numéro complet de la pièce ou de la nomenclature, y compris le marquage TS (SL).</p>",
+        "bx_products_title": "Pièces BERGHOF souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Modules bus CAN et modules CPU compacts (p. ex. CCPU8/8/4-CSC-1131 TS (SL) CAN BUS MODULE)</li><li>Autres pièces de commande, E/S et fieldbus avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande BERGHOF",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. CCPU8/8/4-CSC-1131 TS (SL)).</li><li><strong>Appareil :</strong> module CAN, CPU compacte ou automate, si connu.</li><li><strong>Bus :</strong> CAN ou CANopen tel que marqué.</li><li><strong>Photo :</strong> marquage de la pièce et, s’il existe, sur le connecteur ou le boîtier.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Automatisation de machines et d’installations</li><li>Automates CODESYS en conception compacte et modulaire</li><li>Réseaux CAN et CANopen</li><li>Maintenance des modules CPU et bus</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type d’appareil si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces BERGHOF à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces BERGHOF en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne la référence BERGHOF CCPU8/8/4-CSC-1131 TS (SL) ?",
+        "brand_faq_a3": "Dans les demandes listées, CCPU8/8/4-CSC-1131 TS (SL) figure comme CAN BUS MODULE. Les catalogues publics indiquent CCPU 8/8/4-CSC-1131 comme module CPU Berghof. La conception exacte suit le numéro complet y compris TS (SL), non une disposition I/O ou bus supposée.",
+        "brand_faq_q4": "Quelles pièces BERGHOF sont souvent demandées ?",
+        "brand_faq_a4": "Modules bus CAN, modules CPU et autres pièces de commande et E/S. Indiquez le numéro complet, pas seulement «module CAN» ou «CCPU».",
+        "brand_faq_q5": "Le type d’appareil suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car modules CPU et bus diffèrent selon la désignation de type (p. ex. CCPU8/8/4-CSC-1131) et le marquage TS (SL). Indiquez le numéro de la pièce physique. Cette page concerne l’automatisation, non les produits PTFE, membranes ou de laboratoire.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, le marquage sur le connecteur ou le boîtier. Des photos floues sans numéros aident peu.",
+        "bx_note": "BERGHOF est un nom du groupe allemand Berghof pour la technique d’automatisation (automates CODESYS) ; le groupe couvre aussi fluoroplastiques, membranes et technique de laboratoire, cité uniquement pour identifier les produits. Informations de sources publiques. Mise à jour : décembre 2026."
+      }
+    }
   }
 }
