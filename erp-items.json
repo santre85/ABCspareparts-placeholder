@@ -1,6 +1,6 @@
 {
-  "source": "erp-priced-items.tsv + erp-nightly-2026-12-02.tsv",
-  "imported": "2026-12-02",
+  "source": "erp-priced-items.tsv",
+  "imported": "2026-12-03",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -789,6 +789,22 @@
       "brand": "HANDTMANN",
       "brand_slug": "handtmann",
       "parts": [
+        {
+          "part_number": "855523",
+          "description": "Vanes for the rotors"
+        },
+        {
+          "part_number": "855542",
+          "description": "Rotor"
+        },
+        {
+          "part_number": "863120",
+          "description": "Meat pump"
+        },
+        {
+          "part_number": "899031",
+          "description": "Plate"
+        },
         {
           "part_number": "9003727",
           "description": "SERVICE-KIT 2000h, VF620-634, WITH 40m³/WITHOUT GD93-3"
@@ -3012,6 +3028,10 @@
         {
           "part_number": "7MH7114-1AA10",
           "description": "Sensing Plate"
+        },
+        {
+          "part_number": "S54310-F18-A1",
+          "description": "Smoke Detector"
         }
       ]
     },
