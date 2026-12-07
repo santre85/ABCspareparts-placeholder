@@ -1,6 +1,6 @@
 {
   "source": "erp-priced-items.tsv",
-  "imported": "2026-12-03",
+  "imported": "2026-12-07",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -2772,6 +2772,28 @@
         {
           "part_number": "103006652",
           "description": "PS116-T11-ST-S200 Positionsschalter"
+        }
+      ]
+    },
+    {
+      "brand": "Schneider Electric",
+      "brand_slug": "schneider-electric",
+      "parts": [
+        {
+          "part_number": "SYBTU2-PLP",
+          "description": "battery module"
+        },
+        {
+          "part_number": "SYPM10K16H",
+          "description": "Symmetra PX2 UPS Power Module"
+        },
+        {
+          "part_number": "WSY2CSPS",
+          "description": "UPS power supply Symmetra PX2"
+        },
+        {
+          "part_number": "WSYMIM16",
+          "description": "Symmetra PX2 Intelligent UPS Module"
         }
       ]
     },

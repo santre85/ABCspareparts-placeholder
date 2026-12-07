@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-174 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302287 part references.
+174 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302291 part references.
 
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
@@ -1922,6 +1922,10 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Schneider Electric ZB5AA0TQ](https://abcspareparts.eu/marche/schneider-electric.html#quote=ZB5AA0TQ) — sample code from manufacturer list (request quote, no price shown)
 - [Schneider Electric ZB4BA1](https://abcspareparts.eu/marche/schneider-electric.html#quote=ZB4BA1) — sample code from manufacturer list (request quote, no price shown)
 - [Schneider Electric KTA2000CP32](https://abcspareparts.eu/marche/schneider-electric.html#quote=KTA2000CP32) — sample code from manufacturer list (request quote, no price shown)
+- [Schneider Electric SYBTU2-PLP](https://abcspareparts.eu/marche/schneider-electric.html#quote=SYBTU2-PLP) — battery module
+- [Schneider Electric SYPM10K16H](https://abcspareparts.eu/marche/schneider-electric.html#quote=SYPM10K16H) — Symmetra PX2 UPS Power Module
+- [Schneider Electric WSY2CSPS](https://abcspareparts.eu/marche/schneider-electric.html#quote=WSY2CSPS) — UPS power supply Symmetra PX2
+- [Schneider Electric WSYMIM16](https://abcspareparts.eu/marche/schneider-electric.html#quote=WSYMIM16) — Symmetra PX2 Intelligent UPS Module
 - [Schunk LM 100-H125 / 314065](https://abcspareparts.eu/parts/schunk/lm-100-h125-314065.html) — Universal Linear Axis
 - [Schunk LM 100-H175 / 314067](https://abcspareparts.eu/parts/schunk/lm-100-h175-314067.html) — Universal Linear Axis
 - [Schunk LM 50-H75 / 314058](https://abcspareparts.eu/parts/schunk/lm-50-h75-314058.html) — Universal Linear Axis
