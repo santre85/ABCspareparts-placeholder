@@ -290,6 +290,7 @@ item_code	brand	description
 466255	Rickmeier	Set of gearshafts R65/500 ZNet weight: 13,10 kg / pc.customs tariff code: 84139100
 47423	Deutz	COOLING WATER LINE
 49944	MST	SEAL KIT
+5054400244422044	NDW	Motorrolle (Typenschild: 24 V, 36 W, 400 U/min, IP54, 44/2022)
 5056817	FLEXLINK	Ersatzteil-Kit für Rutschkupplung
 5111584	FLEXLINK	Ersatzteil-Kit Einlaufgleitstück XL
 5111590	FLEXLINK	Antriebsrad XL
@@ -445,11 +446,15 @@ item_code	brand	description
 8440-2088 (EX. 8440-1407 )	Woodward	Control - Easygen-3500XT-P2 Genset Controller../1-5A 24VDC
 8445-1046 (ex. 5448-902 )	Woodward	Esepro Profibus Gateway for Canopen Controllers
 85365019	Wenglor	SENSORE DISTANZA LASER TOF WENGLOR P1PY131
+855523	Handtmann	Vanes for the rotors
+855542	Handtmann	Rotor
 8591840006	Mtu	Lube Oil Filter Element
+863120	Handtmann	Meat pump
 8670455	SEW Eurodrive	BOBINA FRENO SEW BMG2 380V MONOFASE
 8692030121	Mtu	ACTUATOR
 8714260000	Weidmüller	FBCON SS DP PCG 1WAY
 8752370	SEW Eurodrive	Bobina freno SEW BMG8 380V monofase
+899031	Handtmann	Plate
 9003727	Handtmann	SERVICE-KIT 2000h, VF620-634, WITH 40m³/WITHOUT GD93-3
 901-ADP-BWU3290	NDW	Adapterkabel für BWU3290
 902254	Tokheim	WWC LON-IFSF/COM ECHELON
@@ -497,6 +502,7 @@ BG 75x50	DUNKERMOTOREN	DC-Motor 40V 3500rpm 12A
 BNAC3EA01	Pizzato	3-button IO-Link control station
 Best.-Nr. D-VENTIL	Baelz	Ventil, komplett montiert ohne Druckluft Weg A-AB geschlossen
 C7-20/174642	MULAG	MULAG C7-20/174642
+CCPU8/8/4-CSC-1131 TS (SL)	BERGHOF	CAN BUS MODULE
 CK 82/098/102/25		PEVOLON Laufrolle mit Kugellager.Technische Eigenschaften Außen-Ø : 82,0 mm Breite : 98,0 mm Nabenlänge : 98,0 mmEinspannlänge : 102,0 mmLagerart : Ri
 CS ME-03XU24	Pizzato	Expansion module
 CSV4780060	BIESSE	Gewindestange
@@ -603,16 +609,20 @@ RM.03.2D.00	HERBORNER PUMPEN	Impeller nut H50/131S-GD-M12Item 922
 RM/55451/M/125	IMI NORGREN	RM/55451/M/125 Norgren Rundzylinder, doppeltwirkend Durchmesser 50 mm, Hub 125 mm
 Repair kit for DOM pressure regulator Type:  D166- L- G- 43- NNL2000	GHR	Repair kit for DOM pressure regulator Type: D166- L- G- 43- NNL2000 (new version)
 Repair kit for DOM pressure regulator Type:  D166/L/21	GHR	Repair kit for DOM pressure regulatorType: D166/L/21 (old version)
+S54310-F18-A1	Siemens	Smoke Detector
 SEV.65.65.40.2.51D	Grundfos	GRUNDFOS AbwasserpumpeFreistromlaufradSEV.65.65.40.2.51D 10m KabelNachfolgemodell zu 96047733Typ: SEV.65.65.40.2.51DTechnische Daten:Laufradtyp: SUPER
 SK 3305500	Rittal	TopTherm wall-mounted cooling unit Blue e 0.3 - 4 kW
 SKF_W_6204-2RS1_UP311	SKF	Kugellager
 SN02R08-552-M (C082R-C-V)	Euchner	Limit switch, 2 plungers, 8 mm spacing
 SOFT PART SET	Gorter	For REGULATING VALVE ASSY: MODEL: R100S SIZE: 8" / 600#S/No: 2008025922,DESIGN PR: 70 BAR,For HRSG SF FUEL GAS PRESSURE REGULATING VALVE ASSY
+SP7810027	Schleuniger	Valve
 SPC/141548	IMI NORGREN	Entkuppelzylinder 50/Hub=80mm EW P-Zyli*
 SPC/171502	IMI NORGREN	Zylinder SPC/171502
 SR-X100	Keyence	AI-Powered 1D/2D Code Reader – Standard Model (1.4 MP)
 STS7041	ICE	Check Synchronising Protective Relay Référence n° : LDR STS7041 Indice : D
 SW10108-LN5/LN8/L05	Westlock	XT-90 Rhodium Magnum Switch Hermetically Sealed SPDT
+SYBTU2-PLP	Schneider Electric	battery module
+SYPM10K16H	Schneider Electric	Symmetra PX2 UPS Power Module
 SZ-VH1X	Keyence	TESTA SCANNER KEYENCE SZ-VH1X PER MODELLI CON TELECAMERA
 Sechskantmutter MM-SW19/M16x1,5 2,8 Ms *	PMA	Size/dimension: SW19/M16X1,5 2,8 Werkstoff: Ms GalNi
 T.115.SR.7.R.L.17.501.A.16.116	MOTOR POWER COMPANY	Servomotor
@@ -633,6 +643,8 @@ VP2310BD461MB200	IMI NORGREN	Proportional pressure control valve
 WA5-220S12E2	SJL	Power supply
 WKB 3T-*/S90	Turck	Steckverbinder 1/2" 5,3MM 2000MM PUR Ar*
 WM008766	Wayne	IGEM ISFS LON Board
+WSY2CSPS	Schneider Electric	UPS power supply Symmetra PX2
+WSYMIM16	Schneider Electric	Symmetra PX2 Intelligent UPS Module
 Wellrohr XPCSG-NW17-21,2/15,2 PA XPCSG-*	PMA	Size/dimension: NW17-21,2/15,2 Werkstoff: PA
 X52404500059	Mtu	Spark plug
 X527-458	VERSALIFT	Seal kit
