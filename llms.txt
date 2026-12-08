@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-175 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302292 part references.
+176 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302299 part references.
 
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
@@ -32,7 +32,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [ASCON TECHNOLOGIC](https://abcspareparts.eu/marche/ascon-technologic.html): M100063
 - [ATLAS COPCO](https://abcspareparts.eu/marche/atlas-copco.html): 2906 0565 00, 80701.000507
 - [Atlas Filtri](https://abcspareparts.eu/marche/atlas-filtri.html): 17473, 976554
-- [ATR](https://abcspareparts.eu/marche/atr.html): VM321-10 (EX. VM221-10 )
+- [ATR](https://abcspareparts.eu/marche/atr.html): DT1-5, DT11-5, VM321-10 (EX. VM221-10 )
 - [AUO](https://abcspareparts.eu/marche/auo.html): G121SN01 V.4
 - [Autronica](https://abcspareparts.eu/marche/autronica.html): V-430/BH200, V-530/BH500
 - [Aventics](https://abcspareparts.eu/marche/aventics.html): V581-5/2AR-I2-2CNA-AA-A-C
@@ -90,6 +90,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [INGETEAM](https://abcspareparts.eu/marche/ingeteam.html): AAX0052
 - [Intercable tools](https://abcspareparts.eu/marche/intercable-tools.html): Presskopf PP520
 - [Ixys](https://abcspareparts.eu/marche/ixys.html): VHF28-12IO5
+- [Kennametal](https://abcspareparts.eu/marche/kennametal.html): B15159101, B1515971, B1515981
 - [KEPCO](https://abcspareparts.eu/marche/kepco.html): 127-0354
 - [Keyence](https://abcspareparts.eu/marche/keyence.html): GL-R80H, HR-B1, IV3-G120, IV3-G600CA (+7 more)
 - [Keystone](https://abcspareparts.eu/marche/keystone.html): OPTI-0050L0PB0016-D5S00S0E600IB
@@ -126,7 +127,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [NEWHAVEN DISPLAY](https://abcspareparts.eu/marche/newhaven-display.html): NHD-0220JZ-FL-GBW
 - [NINGBO HONGBO WEITE MOTOR CO.,LTD](https://abcspareparts.eu/marche/ningbo-hongbo-weite-motor-co-ltd.html): HB18065HA2B
 - [NIVUS](https://abcspareparts.eu/marche/nivus.html): NF7-5S1E1A001, OCF-02W0ACE, ZUB0NFW0IP68
-- [Norgren](https://abcspareparts.eu/marche/norgren.html): 8020865
+- [Norgren](https://abcspareparts.eu/marche/norgren.html): 8020865, DUSB-100/100
 - [NOVEXX](https://abcspareparts.eu/marche/novexx.html): A101972, A101974, A4895, A9029
 - [Omec](https://abcspareparts.eu/marche/omec.html): AA34222022T001-C, AA34222051T001-C
 - [PALAZZANI](https://abcspareparts.eu/marche/palazzani.html): 0014140082, 0014140085, 0050120247, 0053070049 (+1 more)
@@ -139,7 +140,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [PMA](https://abcspareparts.eu/marche/pma.html): Sechskantmutter MM-SW19/M16x1,5 2,8 Ms *, Wellrohr XPCSG-NW17-21,2/15,2 PA XPCSG-*
 - [Powasert](https://abcspareparts.eu/marche/powasert.html): ., AC0502-0108, AC0502-0155, AC4110-0621-90 (+2 more)
 - [PRONOMIC](https://abcspareparts.eu/marche/pronomic.html): 220390, Prog. 1211 Controller – Typ 20001A-70E R
-- [Qualitrol](https://abcspareparts.eu/marche/qualitrol.html): AKM345-00430540, AKM345-00430857
+- [Qualitrol](https://abcspareparts.eu/marche/qualitrol.html): AKM345-00430540, AKM345-00430857, DEN9723701
 - [Radio Energie](https://abcspareparts.eu/marche/radio-energie.html): TTN0507, TTN0507RE.0
 - [RAEL](https://abcspareparts.eu/marche/rael.html): RAEL-MIA-71A-0.37kW-Ex-B3, RAEL-MIA-90L4-1.1kW-Ex-B3
 - [Rafi](https://abcspareparts.eu/marche/rafi.html): 1.69507.105/1502
@@ -1368,6 +1369,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [ATLAS COPCO 80701.000507](https://abcspareparts.eu/parts/atlas-copco/80701.000507.html) — BALL JOINT ASSEMBLY
 - [Atlas Filtri 17473](https://abcspareparts.eu/marche/atlas-filtri.html#quote=17473) — ATLAS Filtergehäuse 10" mit 1/2" Anschluss "DP 10 Mono 1/2 OT TS"
 - [Atlas Filtri 976554](https://abcspareparts.eu/marche/atlas-filtri.html#quote=976554) — FA 10 BX - Sediment Wickelfilter 100mcr * Sonderbestellung, keine Rückgabe möglich *
+- [ATR DT1-5](https://abcspareparts.eu/marche/atr.html#quote=DT1-5) — Frequency splitter
+- [ATR DT11-5](https://abcspareparts.eu/marche/atr.html#quote=DT11-5) — Frequency splitter
 - [ATR VM321-10 (EX. VM221-10 )](https://abcspareparts.eu/marche/atr.html#quote=VM321-10%20(EX.%20VM221-10%20)) — Effektivwert-Messverstärker (rms/DC-Wandler)
 - [AUO G121SN01 V.4](https://abcspareparts.eu/marche/auo.html#quote=G121SN01%20V.4) — LCD MATRIX
 - [Autronica V-430/BH200](https://abcspareparts.eu/parts/autronica/v-430-bh200.html) — Smoke Detector** Replacement for 116-BHH-200** Please check that the socket installed on board have been produced after…
@@ -1575,6 +1578,9 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [INGETEAM AAX0052](https://abcspareparts.eu/marche/ingeteam.html#quote=AAX0052) — RS485 communication board
 - [Intercable tools Presskopf PP520](https://abcspareparts.eu/marche/intercable-tools.html#quote=Presskopf%20PP520)
 - [Ixys VHF28-12IO5](https://abcspareparts.eu/marche/ixys.html#quote=VHF28-12IO5) — Bridge rectifier: half-controlled
+- [Kennametal B15159101](https://abcspareparts.eu/marche/kennametal.html#quote=B15159101) — B159-850 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 1/2" Bore, 1-1/4" Entry, 50mm Thread
+- [Kennametal B1515971](https://abcspareparts.eu/marche/kennametal.html#quote=B1515971) — B159-650 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 3/8" Bore, 1-1/4" Entry, 50mm Thread
+- [Kennametal B1515981](https://abcspareparts.eu/marche/kennametal.html#quote=B1515981) — B159-750 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 7/16" Bore, 1-1/4" Entry, 50mm Thread
 - [KEPCO 127-0354](https://abcspareparts.eu/marche/kepco.html#quote=127-0354) — Circuit Breaker
 - [Keyence GL-R80H](https://abcspareparts.eu/marche/keyence.html#quote=GL-R80H) — Safety Light Curtain (Set: transmitter and receiver)
 - [Keyence HR-B1](https://abcspareparts.eu/marche/keyence.html#quote=HR-B1) — BATTERY MODEL HR-B1 FOR BARCODE READER KEYENCE HR-100B
@@ -1729,6 +1735,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [NIVUS OCF-02W0ACE](https://abcspareparts.eu/marche/nivus.html#quote=OCF-02W0ACE) — NIVUS OCF-02W0ACENIVUS OCM F Transmitter – ultrasonic doppler
 - [NIVUS ZUB0NFW0IP68](https://abcspareparts.eu/marche/nivus.html#quote=ZUB0NFW0IP68) — NIVUS ZUB0NFW0IP68NIVUS protective housing for transmitters, type NFxx
 - [Norgren 8020865](https://abcspareparts.eu/marche/norgren.html#quote=8020865) — SOLENOID VALVE 3/2-WAY-600PSI
+- [Norgren DUSB-100/100](https://abcspareparts.eu/marche/norgren.html#quote=DUSB-100%2F100) — Cylinder
 - [NOVEXX A101972](https://abcspareparts.eu/marche/novexx.html#quote=A101972) — Label Sensor without Cable
 - [NOVEXX A101974](https://abcspareparts.eu/marche/novexx.html#quote=A101974) — Label Sensor (with Cable)
 - [NOVEXX A4895](https://abcspareparts.eu/marche/novexx.html#quote=A4895) — NOVEXX A4895Ersatzteil Stativ H+V Spindel-,verstellung L = 390/1500 mm
@@ -1814,6 +1821,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [PRONOMIC Prog. 1211 Controller – Typ 20001A-70E R](https://abcspareparts.eu/marche/pronomic.html#quote=Prog.%201211%20Controller%20%E2%80%93%20Typ%2020001A-70E%20R)
 - [Qualitrol AKM345-00430540](https://abcspareparts.eu/marche/qualitrol.html#quote=AKM345-00430540) — (Replace: AKM345-00230846)Oil Temperature / Winding Temperature Indicator AKM345Oil sump temperature indicator, Gen3, s…
 - [Qualitrol AKM345-00430857](https://abcspareparts.eu/marche/qualitrol.html#quote=AKM345-00430857) — AKM345-00230847 Obsolete/replaced by: AKM345-00430857Oil Temperature / Winding Temperature Indicator AKM345Winding temp…
+- [Qualitrol DEN9723701](https://abcspareparts.eu/marche/qualitrol.html#quote=DEN9723701)
 - [Radio Energie TTN0507](https://abcspareparts.eu/marche/radio-energie.html#quote=TTN0507) — RE.0 110 Gleichstrom-Tachogenerator/en, RE.O110 1CB 0.007 CA, 7V/1000 Umin, Flansch B14, Welle 4,75x14mm, Klemmen, temp…
 - [Radio Energie TTN0507RE.0](https://abcspareparts.eu/parts/radio-energie/ttn0507re.0.html) — RE.O110 1CB 0.007 CA
 - [RAEL RAEL-MIA-71A-0.37kW-Ex-B3](https://abcspareparts.eu/marche/rael.html#quote=RAEL-MIA-71A-0.37kW-Ex-B3) — Three-phase asynchronous motor - Exe - RAEL IE2Type MIA 71 A2, Size 710.37 kW, 230/400 V, 50 Hz, Insulated Class F3000…
@@ -2136,7 +2144,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 Indexable URLs only (no `?part=` / `?lang=` variants — those are client-side UX):
 
 - [Sitemap index](https://abcspareparts.eu/sitemap-index.xml)
-- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 175 high-priority brand URLs
+- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 176 high-priority brand URLs
 - [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11800 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
 - [Success stories](https://abcspareparts.eu/sitemap-cases.xml)
 - [MVP part pages](https://abcspareparts.eu/sitemap-parts.xml) — dedicated `/parts/{brand}/{code}` URLs
