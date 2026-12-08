@@ -2884,6 +2884,24 @@ layout: none
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://abcspareparts.eu/parts/kennametal/b15159101.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/parts/kennametal/b1515971.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/parts/kennametal/b1515981.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://abcspareparts.eu/parts/smc/ba7-040.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -2968,6 +2986,12 @@ layout: none
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://abcspareparts.eu/parts/qualitrol/den9723701.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://abcspareparts.eu/parts/dnh/dh30.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
@@ -2987,6 +3011,24 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/parts/dnh/dst100.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/parts/atr/dt1-5.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/parts/atr/dt11-5.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/parts/norgren/dusb-100-100.html</loc>
     <lastmod>2026-12-08</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

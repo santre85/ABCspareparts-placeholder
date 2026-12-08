@@ -497,6 +497,9 @@ AX09 165/10	ALFAMATIC	PNEUMO-HYDRAULIC CYLINDER
 AZPF-11-008RCB20MB	BOSCH REXROTH	PumpRefurbished12 months warranty
 Arbeitszeit		Arbeitszeit
 B-SC9291	MADATEC	RED PTFE/WHITE SILICONE SEPTA, 9*1MM, 9MM BLUESHORT SCREW PP CAP, BONDED 6MM CENTRE HOLE(100PCS/PACK) - EQUIV.AGILENT 5190-7021
+B15159101	Kennametal	B159-850 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 1/2" Bore, 1-1/4" Entry, 50mm Thread
+B1515971	Kennametal	B159-650 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 3/8" Bore, 1-1/4" Entry, 50mm Thread
+B1515981	Kennametal	B159-750 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 7/16" Bore, 1-1/4" Entry, 50mm Thread
 BA7-040	SMC	Auto‑switch mounting bracket, tie‑rod mounting, for CA2‑Z / MB‑Z cylinders, suitable for D‑A9 and D‑M9 auto switches, size 40 mm
 BG 75x50	DUNKERMOTOREN	DC-Motor 40V 3500rpm 12A
 BNAC3EA01	Pizzato	3-button IO-Link control station
@@ -515,10 +518,14 @@ D201138L	valmet	CARD/MODULE BUS CONTROLLER METSO
 D201379L	valmet	BOARD MBB-IBC/IPS MOUNTING APPLICATION DCS SYSTEM FLASH FURNACE MODEL
 D201832L	valmet	POWER SUPPLY CONDITION FIX INPUT VOLTAGE 21...32 VDC OUTPUT VOLTAGE 5.3/24 VDC OUTPUT CURRENT 8/2 A
 D2171B6012W-2 ( EX. D2171B6012)	Ross	G1PL 2/2-WAY VALVE N.G.SOLENOID-OPERATED 24 VDCPart Number: 84812090Country of Origin: US
+DEN9723701	Qualitrol	DEN9723701
 DH30	AMPLIDAN - DNH	DNH Horn without driver 345mm for DST100 RAL7035
 DMR-363X-1000	Cognex	DataMatrix reader, fixed mount with PowerGrid
 DSM-32-270-P-FW-A-B	Festo	Schwenkantrieb
 DST100	AMPLIDAN - DNH	DNH Driver unit ALU 100W 100V IP67 RAL7035
+DT1-5	ATR	Frequency splitter
+DT11-5	ATR	Frequency splitter
+DUSB-100/100	NORGREN	Cylinder
 DataMan 300 – 10.3mm Liquid Lens Kit	Cognex	Liquid lens kit
 ELR.SO.SK70200-20X23E3 (ex: SK70220-20X21A3)	Rotork	Endlagenrückmeldung wie folgt: / Limit switch box as follows: SK = Gehäuse aus Aluminiumdruckguss / Die-cast aluminium enclosure 70 = Induktiver NAMUR
 EM1-1-1	Leg	Effektivwertmesser mit Grenzwertschalter 1w,Versorgung 24VDCEingang: 0...10VACAusgang: 0...10VDCStat. commodity no.: 85389091Origin: Germany, Weight: 

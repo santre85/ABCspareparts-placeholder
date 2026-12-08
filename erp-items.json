@@ -140,6 +140,14 @@
       "brand_slug": "atr",
       "parts": [
         {
+          "part_number": "DT1-5",
+          "description": "Frequency splitter"
+        },
+        {
+          "part_number": "DT11-5",
+          "description": "Frequency splitter"
+        },
+        {
           "part_number": "VM321-10 (EX. VM221-10 )",
           "description": "Effektivwert-Messverstärker (rms/DC-Wandler)"
         }
@@ -1212,6 +1220,24 @@
       ]
     },
     {
+      "brand": "Kennametal",
+      "brand_slug": "kennametal",
+      "parts": [
+        {
+          "part_number": "B15159101",
+          "description": "B159-850 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 1/2\" Bore, 1-1/4\" Entry, 50mm Thread"
+        },
+        {
+          "part_number": "B1515971",
+          "description": "B159-650 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 3/8\" Bore, 1-1/4\" Entry, 50mm Thread"
+        },
+        {
+          "part_number": "B1515981",
+          "description": "B159-750 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 7/16\" Bore, 1-1/4\" Entry, 50mm Thread"
+        }
+      ]
+    },
+    {
       "brand": "KEPCO",
       "brand_slug": "kepco",
       "parts": [
@@ -2032,6 +2058,10 @@
         {
           "part_number": "8020865",
           "description": "SOLENOID VALVE 3/2-WAY-600PSI"
+        },
+        {
+          "part_number": "DUSB-100/100",
+          "description": "Cylinder"
         }
       ]
     },
@@ -2450,6 +2480,10 @@
         {
           "part_number": "AKM345-00430857",
           "description": "AKM345-00230847 Obsolete/replaced by: AKM345-00430857Oil Temperature / Winding Temperature Indicator AKM345Winding temp…"
+        },
+        {
+          "part_number": "DEN9723701",
+          "description": "DEN9723701"
         }
       ]
     },
