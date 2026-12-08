@@ -26157,6 +26157,242 @@
       }
     }
   },
+  "schleuniger": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [],
+    "related_labels": {},
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "schleuniger_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "schleuniger-about",
+        "className": "brand-info",
+        "titleKey": "schleuniger_about_title",
+        "bodyKey": "schleuniger_about_text"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "schleuniger-products",
+            "className": "brand-info",
+            "titleKey": "schleuniger_products_title",
+            "listKey": "schleuniger_products_list",
+            "listClass": "brand-list"
+          },
+          {
+            "type": "info",
+            "id": "schleuniger-apps",
+            "className": "brand-info",
+            "titleKey": "schleuniger_apps_title",
+            "listKey": "schleuniger_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          }
+        ]
+      },
+      {
+        "type": "info",
+        "id": "schleuniger-parts-id",
+        "className": "brand-info brand-info-accent",
+        "titleKey": "schleuniger_parts_id_title",
+        "introKey": "schleuniger_parts_id_intro",
+        "listKey": "schleuniger_parts_id_list",
+        "listClass": "brand-list brand-list-check"
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@type": "Brand",
+        "name": "Schleuniger"
+      },
+      "mentions": [
+        {
+          "@type": "Product",
+          "name": "Schleuniger Schneid- und Abisoliermaschinen",
+          "category": "Kabelbearbeitung"
+        },
+        {
+          "@type": "Product",
+          "name": "Schleuniger Crimptechnik",
+          "category": "Kabelbearbeitung"
+        },
+        {
+          "@type": "Product",
+          "name": "Schleuniger Prüfgeräte",
+          "category": "Kabelprüfung"
+        }
+      ],
+      "extra": []
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Schleuniger Ersatzteile | ABCspareparts",
+        "meta_description": "Schleuniger Ersatzteile für Draht- und Kabelbearbeitung: Schneiden, Abisolieren, Crimpen, Prüfen. Teilenummer senden – Angebot oft in 24 Stunden.",
+        "brand_h1": "Schleuniger – Ersatzteile für Draht- und Kabelbearbeitung",
+        "brand_intro": "ABCspareparts beschafft Schleuniger Ersatzteile für Draht- und Kabelbearbeitungsmaschinen – Schneiden, Abisolieren, Crimpen und Prüfen. Senden Sie die Teilenummer – wir melden uns in der Regel innerhalb von 24 Stunden.",
+        "brand_intro_p2": "Wir prüfen die Verfügbarkeit und, wo technisch sinnvoll, kompatible Alternativen oder Nachfolgemodelle. Diese Seite ersetzt keine Live-Bestandsliste: Nutzen Sie bitte die unverbindliche <a href=\"#contact\">Anfrage</a>.",
+        "schleuniger_about_title": "Über Schleuniger",
+        "schleuniger_about_text": "<p>Schleuniger ist ein Schweizer Hersteller von Maschinen zur Draht- und Kabelbearbeitung. Zum öffentlichen Sortiment gehören Geräte zum Schneiden, Abisolieren und Crimpen sowie Prüftechnik. Schleuniger gehört zur Komax-Gruppe. Diese Seite dient der Ersatzteilbeschaffung auf Anfrage; die genaue Ausführung ergibt sich aus der Teilenummer.</p><p>Gelistete Anfragen betreffen SP7810027 (Valve). Die ERP-Beschreibung nennt nur „Valve“ – ohne weitere Bauart. Senden Sie die vollständige Nummer vom Teil oder aus der Stückliste.</p>",
+        "schleuniger_products_title": "Typische Schleuniger Produktfamilien",
+        "schleuniger_products_list": "<li>Schneid- und Abisoliermaschinen für Drähte und Kabel</li><li>Crimpmaschinen und Cut-Strip-Terminate-Anlagen</li><li>Prüfgeräte für bearbeitete Leitungen</li><li>Ersatzteile für diese Maschinen, soweit die Teilenummer bekannt ist (gelistet: SP7810027 Valve)</li>",
+        "schleuniger_apps_title": "Typische Einsatzbereiche",
+        "schleuniger_apps_list": "<li>Industrielle Draht- und Kabelbearbeitung</li><li>Fertigung von Leitungssätzen</li><li>Qualitätsprüfung geschnittener, abisolierter oder gecrimpter Leitungen</li>",
+        "schleuniger_parts_id_title": "So identifizieren Sie die richtige Teilenummer",
+        "schleuniger_parts_id_intro": "Für ein schnelles Angebot senden Sie uns:",
+        "schleuniger_parts_id_list": "<li>Teilenummer vom Typenschild, Bauteil oder aus der Dokumentation</li><li>Foto des Typenschilds und der Komponente</li><li>Maschinentyp, soweit bekannt (Schneiden, Abisolieren, Crimpen, Prüfen)</li><li>Kurzbeschreibung: Was wird benötigt?</li><li>Menge und gewünschter Liefertermin</li>",
+        "brand_faq_q1": "Wie frage ich Schleuniger-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Maschinenkontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Schleuniger-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Gibt es neben dem angefragten Schleuniger-Teil auch Alternativen?",
+        "brand_faq_a3": "Wo technisch sinnvoll und geprüft, sind kompatible Alternativen oder Nachfolgemodelle möglich. Teilen Sie im Formular Ihre Präferenz und den technischen Kontext mit.",
+        "brand_faq_q4": "Wie identifiziere ich die richtige Teilenummer für meine Schleuniger-Maschine?",
+        "brand_faq_a4": "Die Teilenummer steht meist auf dem Typenschild der Maschine, auf dem Bauteil oder in der technischen Dokumentation. Ein Foto des Schildes und der Komponente hilft uns, die Nummer zuzuordnen und die Verfügbarkeit zu prüfen.",
+        "brand_faq_q5": "Beschafft ABCspareparts auch Ersatzteile für ältere oder nicht mehr gelistete Schleuniger-Maschinen?",
+        "brand_faq_a5": "Ja. Wir suchen europaweit nach verfügbaren Beständen. Ist das angefragte Teil nicht mehr erhältlich, schlagen wir nach Rücksprache kompatible Alternativen oder Nachfolgelösungen vor.",
+        "brand_faq_q6": "Was ist die Schleuniger-Nummer SP7810027?",
+        "brand_faq_a6": "In den gelisteten Anfragen ist SP7810027 als Valve geführt. Weitere Bauartangaben liegen in den Stammdaten nicht vor. Senden Sie die volle Nummer vom physischen Teil.",
+        "schleuniger_note": "Schleuniger ist eine Marke eines Schweizer Herstellers von Draht- und Kabelbearbeitungsmaschinen und gehört zur Komax-Gruppe. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben zu Produktfamilien und Einsatzbereichen basieren auf öffentlich zugänglichen Informationen und auf der vorliegenden Artikelbeschreibung. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Schleuniger spare parts | ABCspareparts",
+        "meta_description": "Schleuniger spare parts for wire and cable processing: cutting, stripping, crimping, testing. Send a part number – quote often within 24 hours.",
+        "brand_h1": "Schleuniger – spare parts for wire and cable processing",
+        "brand_intro": "ABCspareparts sources Schleuniger spare parts for wire and cable processing machines – cutting, stripping, crimping and testing. Send the part number – we usually reply within 24 hours.",
+        "brand_intro_p2": "We check availability and, where technically appropriate, compatible alternatives or successor models. This page is not a live stock list: please use the non-binding <a href=\"#contact\">request</a>.",
+        "schleuniger_about_title": "About Schleuniger",
+        "schleuniger_about_text": "<p>Schleuniger is a Swiss manufacturer of wire and cable processing machines. The public range covers cutting, stripping and crimping equipment as well as testing technology. Schleuniger is part of the Komax Group. This page is for spare-parts procurement on request; the exact item follows from the part number.</p><p>Listed enquiries include SP7810027 (Valve). The ERP description states only “Valve”, with no further type. Send the full number from the part or the bill of materials.</p>",
+        "schleuniger_products_title": "Typical Schleuniger product families",
+        "schleuniger_products_list": "<li>Cut and strip machines for wire and cable</li><li>Crimping machines and cut-strip-terminate equipment</li><li>Testing equipment for processed wires</li><li>Spare parts for these machines when the part number is known (listed: SP7810027 Valve)</li>",
+        "schleuniger_apps_title": "Typical applications",
+        "schleuniger_apps_list": "<li>Industrial wire and cable processing</li><li>Cable harness production</li><li>Quality testing of cut, stripped or crimped wires</li>",
+        "schleuniger_parts_id_title": "How to identify the correct part number",
+        "schleuniger_parts_id_intro": "For a fast quote, send us:",
+        "schleuniger_parts_id_list": "<li>Part number from the nameplate, component or documentation</li><li>Photo of the nameplate and the component</li><li>Machine type if known (cutting, stripping, crimping, testing)</li><li>Brief description of what is needed</li><li>Quantity and required delivery date</li>",
+        "brand_faq_q1": "How do I request Schleuniger spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and machine context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Schleuniger parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "Are alternatives available besides the requested Schleuniger part?",
+        "brand_faq_a3": "Where technically suitable and verified, compatible alternatives or successor models may be available. State your preference and the technical context in the form.",
+        "brand_faq_q4": "How do I identify the correct part number for my Schleuniger machine?",
+        "brand_faq_a4": "The part number is usually on the machine nameplate, on the component, or in the technical documentation. A photo of the nameplate and component helps us match the number and check availability.",
+        "brand_faq_q5": "Does ABCspareparts also source spare parts for older or no longer listed Schleuniger machines?",
+        "brand_faq_a5": "Yes. We search across Europe for remaining stock. If the requested part is no longer available, we propose – after consultation – compatible alternatives or successor solutions.",
+        "brand_faq_q6": "What is Schleuniger part SP7810027?",
+        "brand_faq_a6": "Listed enquiries record SP7810027 as Valve. No further type is given in the master data. Send the full number from the physical part.",
+        "schleuniger_note": "Schleuniger is a trademark of a Swiss manufacturer of wire and cable processing machines and is part of the Komax Group. Mentioned solely to identify the products. Product family and application information is based on publicly available sources and on the item description on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Schleuniger Ricambi | ABCspareparts",
+        "meta_description": "Schleuniger ricambi per lavorazione di fili e cavi: taglio, spelatura, crimpatura, prova. Invii il codice – preventivo spesso entro 24 ore.",
+        "brand_h1": "Schleuniger – ricambi per la lavorazione di fili e cavi",
+        "brand_intro": "ABCspareparts fornisce ricambi Schleuniger per macchine di lavorazione di fili e cavi – taglio, spelatura, crimpatura e prova. Inviate il numero di parte – di solito rispondiamo entro 24 ore.",
+        "brand_intro_p2": "Verifichiamo la disponibilità e, se tecnicamente adatto, alternative compatibili o modelli successori. Questa pagina non sostituisce un elenco live: usate la <a href=\"#contact\">richiesta senza impegno</a>.",
+        "schleuniger_about_title": "Su Schleuniger",
+        "schleuniger_about_text": "<p>Schleuniger è un produttore svizzero di macchine per la lavorazione di fili e cavi. La gamma pubblica comprende attrezzature per taglio, spelatura e crimpatura nonché tecnica di prova. Schleuniger fa parte del gruppo Komax. Questa pagina serve all’approvvigionamento di ricambi su richiesta; l’esecuzione esatta segue dal numero di parte.</p><p>Le richieste elencate riguardano SP7810027 (Valve). La descrizione ERP indica solo «Valve», senza ulteriore tipo. Inviate il numero completo dal pezzo o dalla distinta.</p>",
+        "schleuniger_products_title": "Famiglie di prodotti Schleuniger tipici",
+        "schleuniger_products_list": "<li>Macchine di taglio e spelatura per fili e cavi</li><li>Macchine di crimpatura e impianti cut-strip-terminate</li><li>Attrezzature di prova per conduttori lavorati</li><li>Ricambi per queste macchine quando il numero di parte è noto (elencato: SP7810027 Valve)</li>",
+        "schleuniger_apps_title": "Applicazioni tipiche",
+        "schleuniger_apps_list": "<li>Lavorazione industriale di fili e cavi</li><li>Produzione di cablaggi</li><li>Controllo qualità di conduttori tagliati, spelati o crimpati</li>",
+        "schleuniger_parts_id_title": "Come identificare il numero di parte corretto",
+        "schleuniger_parts_id_intro": "Per un preventivo rapido, inviateci:",
+        "schleuniger_parts_id_list": "<li>Numero di parte dalla targhetta, dal componente o dalla documentazione</li><li>Foto della targhetta e del componente</li><li>Tipo di macchina, se noto (taglio, spelatura, crimpatura, prova)</li><li>Breve descrizione di ciò che serve</li><li>Quantità e data di consegna richiesta</li>",
+        "brand_faq_q1": "Come richiedo ricambi Schleuniger ad ABCspareparts?",
+        "brand_faq_a1": "Inviate numero di parte, quantità e contesto macchina con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Schleuniger in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Oltre al ricambio Schleuniger richiesto, ci sono alternative?",
+        "brand_faq_a3": "Se tecnicamente adatte e verificate, sono possibili alternative compatibili o modelli successori. Indicate nel modulo la preferenza e il contesto tecnico.",
+        "brand_faq_q4": "Come identifico il numero di parte corretto per la mia macchina Schleuniger?",
+        "brand_faq_a4": "Il numero di parte si trova solitamente sulla targhetta della macchina, sul componente o nella documentazione tecnica. Una foto della targhetta e del componente ci aiuta ad associare il numero e verificare la disponibilità.",
+        "brand_faq_q5": "ABCspareparts fornisce anche ricambi per macchine Schleuniger più vecchie o non più in listino?",
+        "brand_faq_a5": "Sì. Cerchiamo scorte disponibili in tutta Europa. Se il ricambio richiesto non è più ottenibile, proponiamo – dopo consultazione – alternative compatibili o soluzioni successive.",
+        "brand_faq_q6": "Che cos’è il codice Schleuniger SP7810027?",
+        "brand_faq_a6": "Nelle richieste elencate SP7810027 figura come Valve. Ulteriori dati di tipo non sono presenti nelle anagrafiche. Inviate il numero completo dal pezzo fisico.",
+        "schleuniger_note": "Schleuniger è un marchio di un produttore svizzero di macchine per la lavorazione di fili e cavi e fa parte del gruppo Komax. Citato esclusivamente per identificare i prodotti. Informazioni su famiglie di prodotti e applicazioni basate su fonti pubbliche e sulla descrizione dell’articolo in archivio. Aggiornamento: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Schleuniger Recambios | ABCspareparts",
+        "meta_description": "Schleuniger recambios para procesado de hilos y cables: corte, pelado, engaste, ensayo. Envíe la referencia – presupuesto a menudo en 24 horas.",
+        "brand_h1": "Schleuniger – recambios para el procesado de hilos y cables",
+        "brand_intro": "ABCspareparts suministra recambios Schleuniger para máquinas de procesado de hilos y cables – corte, pelado, engaste y ensayo. Envíe el número de pieza – solemos responder en 24 horas.",
+        "brand_intro_p2": "Comprobamos la disponibilidad y, cuando es técnicamente adecuado, alternativas compatibles o modelos sucesores. Esta página no es un listado en tiempo real: utilice la <a href=\"#contact\">solicitud sin compromiso</a>.",
+        "schleuniger_about_title": "Sobre Schleuniger",
+        "schleuniger_about_text": "<p>Schleuniger es un fabricante suizo de máquinas para el procesado de hilos y cables. La gama pública cubre equipos de corte, pelado y engaste, así como técnica de ensayo. Schleuniger forma parte del grupo Komax. Esta página sirve para la obtención de recambios bajo petición; la ejecución exacta se deduce del número de pieza.</p><p>Las solicitudes listadas cubren SP7810027 (Valve). La descripción ERP indica solo «Valve», sin tipo adicional. Envíe el número completo de la pieza o de la lista de materiales.</p>",
+        "schleuniger_products_title": "Familias de productos Schleuniger típicos",
+        "schleuniger_products_list": "<li>Máquinas de corte y pelado para hilos y cables</li><li>Máquinas de engaste y equipos cut-strip-terminate</li><li>Equipos de ensayo para conductores procesados</li><li>Recambios para estas máquinas cuando se conoce el número de pieza (listado: SP7810027 Valve)</li>",
+        "schleuniger_apps_title": "Aplicaciones típicas",
+        "schleuniger_apps_list": "<li>Procesado industrial de hilos y cables</li><li>Producción de mazos de cables</li><li>Ensayo de calidad de conductores cortados, pelados o engastados</li>",
+        "schleuniger_parts_id_title": "Cómo identificar el número de pieza correcto",
+        "schleuniger_parts_id_intro": "Para un presupuesto rápido, envíenos:",
+        "schleuniger_parts_id_list": "<li>Número de pieza de la placa, del componente o de la documentación</li><li>Foto de la placa y del componente</li><li>Tipo de máquina, si se conoce (corte, pelado, engaste, ensayo)</li><li>Breve descripción de lo que se necesita</li><li>Cantidad y fecha de entrega requerida</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Schleuniger a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de máquina con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Schleuniger en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Hay alternativas además de la pieza Schleuniger solicitada?",
+        "brand_faq_a3": "Cuando es técnicamente adecuado y está verificado, puede haber alternativas compatibles o modelos sucesores. Indique en el formulario su preferencia y el contexto técnico.",
+        "brand_faq_q4": "¿Cómo identifico el número de pieza correcto para mi máquina Schleuniger?",
+        "brand_faq_a4": "El número de pieza suele estar en la placa de la máquina, en el componente o en la documentación técnica. Una foto de la placa y del componente nos ayuda a asociar el número y comprobar la disponibilidad.",
+        "brand_faq_q5": "¿ABCspareparts también suministra recambios para máquinas Schleuniger antiguas o que ya no figuran en lista?",
+        "brand_faq_a5": "Sí. Buscamos existencias disponibles en toda Europa. Si la pieza solicitada ya no se obtiene, proponemos – tras consulta – alternativas compatibles o soluciones sucesoras.",
+        "brand_faq_q6": "¿Qué es el código Schleuniger SP7810027?",
+        "brand_faq_a6": "En las solicitudes listadas, SP7810027 figura como Valve. No hay más datos de tipo en los datos maestros. Envíe el número completo de la pieza física.",
+        "schleuniger_note": "Schleuniger es una marca de un fabricante suizo de máquinas para el procesado de hilos y cables y forma parte del grupo Komax. Mencionada únicamente para identificar los productos. Información sobre familias de productos y aplicaciones basada en fuentes públicas y en la descripción del artículo en archivo. Actualización: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Schleuniger Pièces | ABCspareparts",
+        "meta_description": "Schleuniger pièces pour le traitement des fils et câbles : coupe, dénudage, sertissage, essai. Indiquez la référence – devis souvent sous 24 h.",
+        "brand_h1": "Schleuniger – pièces pour le traitement des fils et câbles",
+        "brand_intro": "ABCspareparts fournit des pièces Schleuniger pour machines de traitement des fils et câbles – coupe, dénudage, sertissage et essai. Envoyez le numéro de pièce – réponse en général sous 24 h.",
+        "brand_intro_p2": "Nous vérifions la disponibilité et, lorsque c’est techniquement adapté, des alternatives compatibles ou des modèles successeurs. Cette page n’est pas un stock en temps réel : utilisez la <a href=\"#contact\">demande sans engagement</a>.",
+        "schleuniger_about_title": "À propos de Schleuniger",
+        "schleuniger_about_text": "<p>Schleuniger est un fabricant suisse de machines de traitement des fils et câbles. La gamme publique couvre les équipements de coupe, de dénudage et de sertissage ainsi que la technique d’essai. Schleuniger fait partie du groupe Komax. Cette page sert à l’approvisionnement de pièces sur demande ; l’exécution exacte découle du numéro de pièce.</p><p>Les demandes listées concernent SP7810027 (Valve). La description ERP indique seulement « Valve », sans type supplémentaire. Envoyez le numéro complet de la pièce ou de la nomenclature.</p>",
+        "schleuniger_products_title": "Familles de produits Schleuniger typiques",
+        "schleuniger_products_list": "<li>Machines de coupe et de dénudage pour fils et câbles</li><li>Machines de sertissage et équipements cut-strip-terminate</li><li>Équipements d’essai pour conducteurs traités</li><li>Pièces pour ces machines lorsque le numéro de pièce est connu (listé : SP7810027 Valve)</li>",
+        "schleuniger_apps_title": "Applications typiques",
+        "schleuniger_apps_list": "<li>Traitement industriel des fils et câbles</li><li>Fabrication de faisceaux de câbles</li><li>Contrôle qualité de conducteurs coupés, dénudés ou sertis</li>",
+        "schleuniger_parts_id_title": "Comment identifier le bon numéro de pièce",
+        "schleuniger_parts_id_intro": "Pour un devis rapide, envoyez-nous :",
+        "schleuniger_parts_id_list": "<li>Numéro de pièce de la plaque, du composant ou de la documentation</li><li>Photo de la plaque et du composant</li><li>Type de machine, si connu (coupe, dénudage, sertissage, essai)</li><li>Brève description de ce qui est nécessaire</li><li>Quantité et date de livraison souhaitée</li>",
+        "brand_faq_q1": "Comment demander des pièces Schleuniger à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez le numéro de pièce, la quantité et le contexte machine via le formulaire. Nous examinons la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Schleuniger en Europe ?",
+        "brand_faq_a2": "Oui. Parcours et délai dépendent de la pièce et de la destination. Les détails se confirment après votre demande.",
+        "brand_faq_q3": "Y a-t-il des alternatives à la pièce Schleuniger demandée ?",
+        "brand_faq_a3": "Lorsque c’est techniquement adapté et vérifié, des alternatives compatibles ou des modèles successeurs peuvent être proposés. Indiquez dans le formulaire votre préférence et le contexte technique.",
+        "brand_faq_q4": "Comment identifier le bon numéro de pièce pour ma machine Schleuniger ?",
+        "brand_faq_a4": "Le numéro de pièce se trouve généralement sur la plaque de la machine, sur le composant ou dans la documentation technique. Une photo de la plaque et du composant nous aide à associer le numéro et vérifier la disponibilité.",
+        "brand_faq_q5": "ABCspareparts fournit-il aussi des pièces pour des machines Schleuniger anciennes ou plus listées ?",
+        "brand_faq_a5": "Oui. Nous recherchons des stocks disponibles dans toute l’Europe. Si la pièce demandée n’est plus obtenable, nous proposons – après consultation – des alternatives compatibles ou des solutions successeurs.",
+        "brand_faq_q6": "Qu’est-ce que la référence Schleuniger SP7810027 ?",
+        "brand_faq_a6": "Dans les demandes listées, SP7810027 figure comme Valve. Aucun type supplémentaire n’est indiqué dans les données de base. Envoyez le numéro complet de la pièce physique.",
+        "schleuniger_note": "Schleuniger est une marque d’un fabricant suisse de machines de traitement des fils et câbles et fait partie du groupe Komax. Citée uniquement pour identifier les produits. Informations sur les familles de produits et applications basées sur des sources publiques et sur la description de l’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
   "schmersal": {
     "intro": "",
     "products": [],

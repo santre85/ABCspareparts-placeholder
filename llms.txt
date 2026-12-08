@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-174 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302291 part references.
+175 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302292 part references.
 
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
@@ -154,6 +154,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Rotork](https://abcspareparts.eu/marche/rotork.html): ELR.SO.SK70200-20X23E3 (ex: SK70220-20X21A3)
 - [Sauro](https://abcspareparts.eu/marche/sauro.html): CTM039M8
 - [Scheuerle](https://abcspareparts.eu/marche/scheuerle.html): 60112067, 60112071, 60112075, 60112076 (+2 more)
+- [Schleuniger](https://abcspareparts.eu/marche/schleuniger.html): SP7810027
 - [Schmersal](https://abcspareparts.eu/marche/schmersal.html): 101208523, 103006652
 - [SCHNEIDER](https://abcspareparts.eu/marche/schneider.html): 9001A9, 9007AA1, 9422A1, 9070FB2B (+737 listino codes, search on page)
 - [Schneider Electric](https://abcspareparts.eu/marche/schneider-electric.html): LC1D066M7, NSYS04, LVS01005, LV841940 (+60738 listino codes, search on page)
@@ -1870,6 +1871,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Scheuerle 60112076](https://abcspareparts.eu/marche/scheuerle.html#quote=60112076) — HIGH PRESSURE HOSE
 - [Scheuerle 60112081](https://abcspareparts.eu/marche/scheuerle.html#quote=60112081) — HIGH PRESSURE HOSE
 - [Scheuerle 60112084](https://abcspareparts.eu/marche/scheuerle.html#quote=60112084) — HIGH PRESSURE HOSE
+- [Schleuniger SP7810027](https://abcspareparts.eu/marche/schleuniger.html#quote=SP7810027) — Valve
 - [Schmersal 101208523](https://abcspareparts.eu/marche/schmersal.html#quote=101208523) — A-K4P-M12-S-G-5M-BK-1-X-A-1 Steckverbinder (ersetzt Teile-Nr. 1148412 ) Zolltarif-Nr. / Ursprungsland: 85444290 / Deuts…
 - [Schmersal 103006652](https://abcspareparts.eu/marche/schmersal.html#quote=103006652) — PS116-T11-ST-S200 Positionsschalter
 - [SCHNEIDER listino](https://abcspareparts.eu/marche/schneider.html) — 737 codes searchable on page (no prices); try searching prefixes like 9001, 9007, 9422, 9070, 9080, 9012
@@ -2134,8 +2136,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 Indexable URLs only (no `?part=` / `?lang=` variants — those are client-side UX):
 
 - [Sitemap index](https://abcspareparts.eu/sitemap-index.xml)
-- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 174 high-priority brand URLs
-- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11801 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
+- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 175 high-priority brand URLs
+- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11800 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
 - [Success stories](https://abcspareparts.eu/sitemap-cases.xml)
 - [MVP part pages](https://abcspareparts.eu/sitemap-parts.xml) — dedicated `/parts/{brand}/{code}` URLs
 - [Core pages](https://abcspareparts.eu/sitemap.xml)

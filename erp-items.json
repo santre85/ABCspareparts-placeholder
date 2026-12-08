@@ -1,6 +1,6 @@
 {
   "source": "erp-priced-items.tsv",
-  "imported": "2026-12-07",
+  "imported": "2026-12-08",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -2758,6 +2758,16 @@
         {
           "part_number": "60112084",
           "description": "HIGH PRESSURE HOSE"
+        }
+      ]
+    },
+    {
+      "brand": "Schleuniger",
+      "brand_slug": "schleuniger",
+      "parts": [
+        {
+          "part_number": "SP7810027",
+          "description": "Valve"
         }
       ]
     },
