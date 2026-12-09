@@ -1,6 +1,6 @@
 {
-  "source": "ORDINI_ARTICOLI_MARCHE.txt + OFFERTE_ARTICOLI_MARCHE.txt + listini/ + erp-items.json (hydac) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (hydac) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (radio-energie) + erp-items.json (kolbus) + erp-items.json (mulag) + erp-items.json (tld) + erp-items.json (sigloch) + erp-items.json (mst) + erp-items.json (fisher) + erp-items.json (phoenix-contact) + erp-items.json (siemens) + erp-items.json (tld) + erp-items.json (mulag) + erp-items.json (omec) + erp-items.json (siemens) + erp-items.json (phoenix-contact) + erp-items.json (viqua) + erp-items.json (pitco) + erp-items.json (m-and-s-armaturen) + erp-items.json (measurex) + erp-items.json (powasert) + erp-items.json (zetkama) + erp-items.json (parker) + erp-items.json (keystone) + erp-items.json (bosch-rexroth) + erp-items.json (woodward) + erp-items.json (kfm) + erp-items.json (caterpillar) + erp-items.json (nivus) + erp-items.json (siemens) + erp-items.json (woodward) + erp-items.json (novexx) + erp-items.json (fasco) + erp-items.json (smc) + erp-items.json (ascon-technologic) + erp-items.json (rickmeier) + erp-items.json (novexx) + erp-items.json (imi-norgren) + erp-items.json (biesse) + erp-items.json (powasert) + erp-items.json (meteor) + erp-items.json (sulzer) + erp-items.json (kockum-sonics) + erp-items.json (ebro) + erp-items.json (sauro) + erp-items.json (ice) + erp-items.json (zanardo) + erp-items.json (manitou) + erp-items.json (siemens) + erp-items.json (benz-hilgers) + erp-items.json (mac) + erp-items.json (versalift) + erp-items.json (m-and-s-armaturen) + erp-items.json (elumatec) + erp-items.json (imi-norgren) + erp-items.json (rinaldi) + erp-items.json (imi-norgren) + erp-items.json (siemens) + erp-items.json (deutz) + erp-items.json (atlas-filtri) + erp-items.json (sick) + erp-items.json (baumer) + erp-items.json (telemecanique) + erp-items.json (schmersal) + erp-items.json (handtmann) + erp-items.json (haberle) + erp-items.json (woodward) + erp-items.json (mtu) + erp-items.json (imi-norgren) + erp-items.json (westlock) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (deckel-maho) + erp-items.json (minimax) + erp-items.json (mtu) + erp-items.json (ter) + erp-items.json (viqua) + erp-items.json (ndw) + erp-items.json (ndw) + erp-items.json (berghof) + erp-items.json (handtmann) + erp-items.json (siemens) + erp-items.json (schneider-electric) + erp-items.json (schleuniger) + erp-items.json (kennametal) + erp-items.json (qualitrol) + erp-items.json (atr) + erp-items.json (norgren)",
-  "generated": "2026-12-08",
+  "source": "ORDINI_ARTICOLI_MARCHE.txt + OFFERTE_ARTICOLI_MARCHE.txt + listini/ + erp-items.json (hydac) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (hydac) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (radio-energie) + erp-items.json (kolbus) + erp-items.json (mulag) + erp-items.json (tld) + erp-items.json (sigloch) + erp-items.json (mst) + erp-items.json (fisher) + erp-items.json (phoenix-contact) + erp-items.json (siemens) + erp-items.json (tld) + erp-items.json (mulag) + erp-items.json (omec) + erp-items.json (siemens) + erp-items.json (phoenix-contact) + erp-items.json (viqua) + erp-items.json (pitco) + erp-items.json (m-and-s-armaturen) + erp-items.json (measurex) + erp-items.json (powasert) + erp-items.json (zetkama) + erp-items.json (parker) + erp-items.json (keystone) + erp-items.json (bosch-rexroth) + erp-items.json (woodward) + erp-items.json (kfm) + erp-items.json (caterpillar) + erp-items.json (nivus) + erp-items.json (siemens) + erp-items.json (woodward) + erp-items.json (novexx) + erp-items.json (fasco) + erp-items.json (smc) + erp-items.json (ascon-technologic) + erp-items.json (rickmeier) + erp-items.json (novexx) + erp-items.json (imi-norgren) + erp-items.json (biesse) + erp-items.json (powasert) + erp-items.json (meteor) + erp-items.json (sulzer) + erp-items.json (kockum-sonics) + erp-items.json (ebro) + erp-items.json (sauro) + erp-items.json (ice) + erp-items.json (zanardo) + erp-items.json (manitou) + erp-items.json (siemens) + erp-items.json (benz-hilgers) + erp-items.json (mac) + erp-items.json (versalift) + erp-items.json (m-and-s-armaturen) + erp-items.json (elumatec) + erp-items.json (imi-norgren) + erp-items.json (rinaldi) + erp-items.json (imi-norgren) + erp-items.json (siemens) + erp-items.json (deutz) + erp-items.json (atlas-filtri) + erp-items.json (sick) + erp-items.json (baumer) + erp-items.json (telemecanique) + erp-items.json (schmersal) + erp-items.json (handtmann) + erp-items.json (haberle) + erp-items.json (woodward) + erp-items.json (mtu) + erp-items.json (imi-norgren) + erp-items.json (westlock) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (deckel-maho) + erp-items.json (minimax) + erp-items.json (mtu) + erp-items.json (ter) + erp-items.json (viqua) + erp-items.json (ndw) + erp-items.json (ndw) + erp-items.json (berghof) + erp-items.json (handtmann) + erp-items.json (siemens) + erp-items.json (schneider-electric) + erp-items.json (schleuniger) + erp-items.json (kennametal) + erp-items.json (qualitrol) + erp-items.json (atr) + erp-items.json (norgren) + erp-items.json (dungs) + erp-items.json (kacon)",
+  "generated": "2026-12-09",
   "listini_files": 301648,
   "brands": [
     {
@@ -605,6 +605,16 @@
         {
           "part_number": "DST100",
           "description": "DNH Driver unit ALU 100W 100V IP67 RAL7035"
+        }
+      ]
+    },
+    {
+      "brand": "DUNGS",
+      "brand_slug": "dungs",
+      "parts": [
+        {
+          "part_number": "224925",
+          "description": "Double solenoid valve DUNGS DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in"
         }
       ]
     },
@@ -1297,6 +1307,16 @@
         {
           "part_number": "VHF28-12IO5",
           "description": "Bridge rectifier: half-controlled"
+        }
+      ]
+    },
+    {
+      "brand": "Kacon",
+      "brand_slug": "kacon",
+      "parts": [
+        {
+          "part_number": "ZXL-726",
+          "description": "Limit switch"
         }
       ]
     },

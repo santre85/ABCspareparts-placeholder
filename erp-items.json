@@ -1,6 +1,6 @@
 {
   "source": "erp-priced-items.tsv",
-  "imported": "2026-12-08",
+  "imported": "2026-12-09",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -564,6 +564,16 @@
         {
           "part_number": "DST100",
           "description": "DNH Driver unit ALU 100W 100V IP67 RAL7035"
+        }
+      ]
+    },
+    {
+      "brand": "DUNGS",
+      "brand_slug": "dungs",
+      "parts": [
+        {
+          "part_number": "224925",
+          "description": "Double solenoid valve DUNGS DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in"
         }
       ]
     },
@@ -1216,6 +1226,16 @@
         {
           "part_number": "VHF28-12IO5",
           "description": "Bridge rectifier: half-controlled"
+        }
+      ]
+    },
+    {
+      "brand": "Kacon",
+      "brand_slug": "kacon",
+      "parts": [
+        {
+          "part_number": "ZXL-726",
+          "description": "Limit switch"
         }
       ]
     },
