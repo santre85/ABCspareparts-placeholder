@@ -64,6 +64,9 @@ item_code	brand	description
 1104562		TLD 1104562
 11079112	Baumer	FS_A-Kabel sw10 K21BG8/C 50-SL NIo-00200
 1108388		TLD 1108388
+1110.00119	ARIS	Pneumatischer Stellantrieb PE 50-08, einfach wirkend, mit Federrückstellung, stromlos/drucklos ????????? einstellbare Endlagen +/-10° Schwenkbereich :
+1110.00218	ARIS	Endschaltermodul BE45, Schutzart IP 67, für 230V AC, bestehend aus 2 mechanischen Schaltern, eingebaut in Aluminium Gehäuse, mit Stellungsanzeige "Auf
+1110.00308	ARIS	3/2-Wege NAMUR Magnetventil EV61, 24V DC, direkt angeflanscht, elektromagnetisch, mit Luftfeder, Anschluss: G 1/4, Druckbereich: 2...8bar, Umgebungste
 1128899	TLD	TLD 1128899
 1137870		TLD 1137870
 1188542	STEUTE	Ex solenoid interlockEx STM 295 1Ö1S/1Ö1S-A/90°Article no.: 1188542 (old article no.: 95353310)
@@ -164,6 +167,7 @@ item_code	brand	description
 21504	Deutz	TOOTHED GEAR
 21768049	Kockum Sonics	Packing 170/72 X 385319000 - PH
 220390	PRONOMIC	Charger LiftDrive
+224925	DUNGS	Double solenoid valve DUNGS DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in
 2295554	Phoenix contact	PLC-V8/FLK14/OUT
 2296058	Phoenix contact	PLC-V8/D15S/OUT
 22B-D012N104	Rockwell	AC DRIVE
@@ -227,6 +231,7 @@ item_code	brand	description
 292876-1	Ebro	Hauptbremszylinder
 2938581	Phoenix contact	Phoenix Contact 2938581QUINT-PS-100-240AC/24DC/5 (2938581)PHOENIX CONTACT · POWER SUPPLY UNIT,PHOE-CON,2938581,24VDC · QUINT-PS-100-240AC/24DC/5 (2938
 2938879	Phoenix contact	Phoenix Contact 2938879QUINT-PS-100-240AC/24DC/40 (2938879)PHOENIX CONTACT · POWER SUPPLY,PHOE-CON,QUINTPS100240AC24+ · QUINT-PS-100-240AC/24DC/40 (29
+29566403	AMMANN	Hydraulic filter
 2961105	Phoenix contact	REL-MR- 24DC/21
 2962599	Phoenix contact	Phoenix Contact 2962599PHOENIX CONTACT · TERMINAL BOARD,PHOE-CON,UM 45-FLK34 · UM 45-FLK34 (2962599)
 2962793	Phoenix contact	Phoenix Contact 2962793UM 45-D25SUB/S (2962793)PHOENIX CONTACT · TERMINAL BOARD,PHOE-CON,UM 45-D25SUB/S · UM 45-D25SUB/S (2962793)
@@ -664,3 +669,4 @@ XPCSG-17BG	ABB	Wellrohr
 XY2CE1A250	Telemecanique	XY2CE1A250
 ZSM1-121L	SMC	Diaphragm type vacuum switch, ZSM1‑121 series, reed contact type, connection R 1/8, max. operating pressure 0.5 MPa, regulating range −27 to −80 kPa, 
 ZUB0NFW0IP68	Nivus	NIVUS ZUB0NFW0IP68NIVUS protective housing for transmitters, type NFxx
+ZXL-726	KACON	Limit switch

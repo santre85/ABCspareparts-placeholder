@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-176 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302299 part references.
+178 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302301 part references.
 
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
@@ -54,6 +54,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [DESOUTTER](https://abcspareparts.eu/marche/desoutter.html): 6155680335
 - [Deutz](https://abcspareparts.eu/marche/deutz.html): 13194, 14772, 15269, 16501 (+6 more)
 - [DNH](https://abcspareparts.eu/marche/dnh.html): DH30, DST100
+- [DUNGS](https://abcspareparts.eu/marche/dungs.html): 224925
 - [DUNKERMOTOREN](https://abcspareparts.eu/marche/dunkermotoren.html): BG 75x50
 - [Ebro](https://abcspareparts.eu/marche/ebro.html): 292876-1
 - [ELUMATEC](https://abcspareparts.eu/marche/elumatec.html): GXM7W.Z15
@@ -90,6 +91,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [INGETEAM](https://abcspareparts.eu/marche/ingeteam.html): AAX0052
 - [Intercable tools](https://abcspareparts.eu/marche/intercable-tools.html): Presskopf PP520
 - [Ixys](https://abcspareparts.eu/marche/ixys.html): VHF28-12IO5
+- [Kacon](https://abcspareparts.eu/marche/kacon.html): ZXL-726
 - [Kennametal](https://abcspareparts.eu/marche/kennametal.html): B15159101, B1515971, B1515981
 - [KEPCO](https://abcspareparts.eu/marche/kepco.html): 127-0354
 - [Keyence](https://abcspareparts.eu/marche/keyence.html): GL-R80H, HR-B1, IV3-G120, IV3-G600CA (+7 more)
@@ -1444,6 +1446,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Deutz 47423](https://abcspareparts.eu/marche/deutz.html#quote=47423) — COOLING WATER LINE
 - [DNH DH30](https://abcspareparts.eu/marche/dnh.html#quote=DH30) — DNH Horn without driver 345mm for DST100 RAL7035
 - [DNH DST100](https://abcspareparts.eu/marche/dnh.html#quote=DST100) — DNH Driver unit ALU 100W 100V IP67 RAL7035
+- [DUNGS 224925](https://abcspareparts.eu/marche/dungs.html#quote=224925) — Double solenoid valve DUNGS DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in
 - [DUNKERMOTOREN BG 75x50](https://abcspareparts.eu/marche/dunkermotoren.html#quote=BG%2075x50) — DC-Motor 40V 3500rpm 12A
 - [Ebro 292876-1](https://abcspareparts.eu/marche/ebro.html#quote=292876-1) — Hauptbremszylinder
 - [ELUMATEC GXM7W.Z15](https://abcspareparts.eu/marche/elumatec.html#quote=GXM7W.Z15) — Encoder Abs. EMAX 8192x1024GXM7W.Z15
@@ -1578,6 +1581,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [INGETEAM AAX0052](https://abcspareparts.eu/marche/ingeteam.html#quote=AAX0052) — RS485 communication board
 - [Intercable tools Presskopf PP520](https://abcspareparts.eu/marche/intercable-tools.html#quote=Presskopf%20PP520)
 - [Ixys VHF28-12IO5](https://abcspareparts.eu/marche/ixys.html#quote=VHF28-12IO5) — Bridge rectifier: half-controlled
+- [Kacon ZXL-726](https://abcspareparts.eu/marche/kacon.html#quote=ZXL-726) — Limit switch
 - [Kennametal B15159101](https://abcspareparts.eu/marche/kennametal.html#quote=B15159101) — B159-850 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 1/2" Bore, 1-1/4" Entry, 50mm Thread
 - [Kennametal B1515971](https://abcspareparts.eu/marche/kennametal.html#quote=B1515971) — B159-650 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 3/8" Bore, 1-1/4" Entry, 50mm Thread
 - [Kennametal B1515981](https://abcspareparts.eu/marche/kennametal.html#quote=B1515981) — B159-750 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 7/16" Bore, 1-1/4" Entry, 50mm Thread
@@ -2144,8 +2148,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 Indexable URLs only (no `?part=` / `?lang=` variants — those are client-side UX):
 
 - [Sitemap index](https://abcspareparts.eu/sitemap-index.xml)
-- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 176 high-priority brand URLs
-- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11800 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
+- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 178 high-priority brand URLs
+- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11798 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
 - [Success stories](https://abcspareparts.eu/sitemap-cases.xml)
 - [MVP part pages](https://abcspareparts.eu/sitemap-parts.xml) — dedicated `/parts/{brand}/{code}` URLs
 - [Core pages](https://abcspareparts.eu/sitemap.xml)
