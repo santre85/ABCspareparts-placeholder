@@ -40927,5 +40927,1149 @@
         "bx_note": "BERGHOF est un nom du groupe allemand Berghof pour la technique d’automatisation (automates CODESYS) ; le groupe couvre aussi fluoroplastiques, membranes et technique de laboratoire, cité uniquement pour identifier les produits. Informations de sources publiques. Mise à jour : décembre 2026."
       }
     }
+  },
+"kennametal": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "sandvik",
+      "atlas-copco",
+      "bosch",
+      "wagner"
+    ],
+    "related_labels": {
+      "sandvik": "Sandvik",
+      "atlas-copco": "Atlas Copco",
+      "bosch": "Bosch",
+      "wagner": "Wagner"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/kennametal.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/kennametal.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/kennametal.html#brand",
+          "name": "Kennametal"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/kennametal.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/kennametal.html#brand"
+          },
+          "name": "Kennametal"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/kennametal.html#service",
+          "name": "Beschaffung von Kennametal Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/kennametal.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Kennametal Ersatzteile | ABCspareparts",
+        "meta_description": "Kennametal Ersatzteile für Borcarbid-Strahldüsen der Serie B159, u. a. B15159101, B1515971, B1515981. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Kennametal – Ersatzteile für Hartmetall-Strahldüsen und Verschleißteile",
+        "brand_intro": "Kennametal ist ein US-amerikanischer Hersteller von Zerspanungswerkzeugen und verschleißfesten Werkstoffen, darunter Hartmetall und Strahldüsen. Öffentliche Angaben nennen abrasive Strahldüsen aus Wolframcarbid, Borcarbid und weiteren Hartstoffen für Auftragssandstrahlen und Strahlkabinen. Die gelisteten Teile B15159101, B1515971 und B1515981 sind als B159-Strahldüsen aus Borcarbid (Conventional Long Venturi) geführt. Diese Seite betrifft Verschleiß- und Strahlteile, nicht eine vollständige Zerspanungsliste.",
+        "brand_intro_p2": "Strahldüsen und Verschleißteile über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über Kennametal",
+        "bx_about_text": "<p>Kennametal ist ein US-amerikanischer Hersteller. Öffentliche Quellen nennen Zerspanungswerkzeuge, Hartmetall und verschleißfeste Bauteile, darunter abrasive Strahldüsen (Venturi, Geradeausbohrung und weitere Bauformen) aus Wolframcarbid, Borcarbid und verwandten Hartstoffen. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Düsenbohrung oder Gewindeart. Diese Seite betrifft Strahl- und Verschleißteile, nicht das gesamte Zerspanungssortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen B15159101, B1515971 und B1515981 als B159 Conventional Long Venturi Boron Carbide Blast Nozzle, jeweils mit 50-mm-Gewinde und 1-1/4-Zoll-Eintritt. Die ERP-Beschreibungen ordnen den Nummern die Modelle B159-850 (1/2-Zoll-Bohrung), B159-650 (3/8 Zoll) und B159-750 (7/16 Zoll) zu. Öffentliche Kennametal-Kataloge ordnen dieselben Katalognummern teilweise anderen B159-Bohrungen zu. Die genaue Ausführung folgt der vollen Nummer vom Teil, nicht einer angenommenen Bohrung.</p>",
+        "bx_products_title": "Kennametal-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>B159-Strahldüsen aus Borcarbid, Conventional Long Venturi, 50-mm-Gewinde (z. B. B15159101, B1515971, B1515981)</li><li>Weitere Strahl- und Verschleißteile mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei Kennametal-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. B15159101, B1515971, B1515981).</li><li><strong>Modell:</strong> B159 so wie gekennzeichnet, inklusive Bohrung und Gewinde.</li><li><strong>Werkstoff:</strong> Borcarbid oder anderes Hartmaterial so wie am Teil angegeben.</li><li><strong>Foto:</strong> Schild am Teil und, falls vorhanden, Bohrung und Gewinde.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Abrasives Strahlen in der Instandhaltung</li><li>Strahlkabinen in der Fertigung</li><li>Oberflächenvorbereitung</li><li>Austausch verschlissener Hartstoffdüsen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Düsentyp oder Anlage, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Kennametal-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Kennametal-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür stehen B15159101, B1515971 und B1515981?",
+        "brand_faq_a3": "In den gelisteten Anfragen sind die drei Nummern als B159-Strahldüsen aus Borcarbid (Conventional Long Venturi, 50-mm-Gewinde, 1-1/4-Zoll-Eintritt) geführt. Die ERP-Texte nennen B159-850 / 1/2 Zoll, B159-650 / 3/8 Zoll und B159-750 / 7/16 Zoll. Öffentliche Kataloge ordnen B1515971, B1515981 und B15159101 teilweise anderen B159-Bohrungen zu. Die genaue Ausführung folgt der vollen Nummer, nicht einer angenommenen Bohrung.",
+        "brand_faq_q4": "Welche Kennametal-Teile werden häufig angefragt?",
+        "brand_faq_a4": "B159-Strahldüsen aus Borcarbid sowie weitere Strahl- und Verschleißteile. Nennen Sie die volle Nummer, nicht nur „Strahldüse“ oder „B159“.",
+        "brand_faq_q5": "Reicht der Düsentyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Bohrung, Gewinde und Werkstoff je nach Katalognummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Strahl- und Verschleißteile, nicht eine vollständige Zerspanungsliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, Bohrung, Gewinde und Werkstoffkennzeichnung. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Kennametal ist eine Marke für Zerspanungswerkzeuge und verschleißfeste Werkstoffe, darunter Hartmetall und Strahldüsen. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Kennametal spare parts | ABCspareparts",
+        "meta_description": "Kennametal spare parts for B159 boron carbide blast nozzles, including B15159101, B1515971 and B1515981. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Kennametal – spare parts for carbide blast nozzles and wear parts",
+        "brand_intro": "Kennametal is a US manufacturer of metal-cutting tools and wear-resistant materials, including carbide and blast nozzles. Public sources cite abrasive blast nozzles in tungsten carbide, boron carbide and related hard materials for contractor blasting and blast cabinets. Listed parts B15159101, B1515971 and B1515981 are recorded as B159 boron carbide blast nozzles (conventional long venturi). This page covers wear and blast parts, not a full cutting-tool catalogue.",
+        "brand_intro_p2": "Request blast nozzles and wear parts through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About Kennametal",
+        "bx_about_text": "<p>Kennametal is a US manufacturer. Public sources cite metal-cutting tools, carbide and wear-resistant components, including abrasive blast nozzles (venturi, straight-bore and other designs) in tungsten carbide, boron carbide and related hard materials. The exact spare part is identified by its part number, not by an assumed bore or thread. This page covers blast and wear parts, not a full cutting-tool stock list.</p><p>Listed enquiries include B15159101, B1515971 and B1515981 as B159 conventional long venturi boron carbide blast nozzles, each with 50 mm thread and 1-1/4 in entry. ERP descriptions assign models B159-850 (1/2 in bore), B159-650 (3/8 in) and B159-750 (7/16 in). Public Kennametal catalogues map the same catalogue numbers to partly different B159 bores. The exact design follows the full number on the part, not an assumed bore.</p>",
+        "bx_products_title": "Kennametal parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>B159 boron carbide blast nozzles, conventional long venturi, 50 mm thread (e.g. B15159101, B1515971, B1515981)</li><li>Other blast and wear parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a Kennametal enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. B15159101, B1515971, B1515981).</li><li><strong>Model:</strong> B159 as marked, including bore and thread.</li><li><strong>Material:</strong> boron carbide or other hard material as marked on the part.</li><li><strong>Photo:</strong> marking on the part and, if present, bore and thread.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Abrasive blasting in maintenance</li><li>Blast cabinets in manufacturing</li><li>Surface preparation</li><li>Replacement of worn hard-material nozzles</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Nozzle type or equipment if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Kennametal spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Kennametal parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What are B15159101, B1515971 and B1515981?",
+        "brand_faq_a3": "Listed enquiries record the three numbers as B159 boron carbide blast nozzles (conventional long venturi, 50 mm thread, 1-1/4 in entry). ERP texts name B159-850 / 1/2 in, B159-650 / 3/8 in and B159-750 / 7/16 in. Public catalogues map B1515971, B1515981 and B15159101 to partly different B159 bores. The exact design follows the full number, not an assumed bore.",
+        "brand_faq_q4": "Which Kennametal parts are often requested?",
+        "brand_faq_a4": "B159 boron carbide blast nozzles and other blast and wear parts. Give the full number, not only “blast nozzle” or “B159”.",
+        "brand_faq_q5": "Is the nozzle type enough without a part number?",
+        "brand_faq_a5": "Usually not, because bore, thread and material differ by catalogue number. State the number from the physical part. This page covers blast and wear parts, not a full cutting-tool list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, bore, thread and material marking. Blurry photos without numbers help little.",
+        "bx_note": "Kennametal is a name for metal-cutting tools and wear-resistant materials, including carbide and blast nozzles, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Kennametal Ricambi | ABCspareparts",
+        "meta_description": "Kennametal ricambi per ugelli di sabbiatura B159 in carburo di boro, tra cui B15159101, B1515971, B1515981. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Kennametal – ricambi per ugelli di sabbiatura in metallo duro e parti di usura",
+        "brand_intro": "Kennametal è un produttore statunitense di utensili per asportazione di truciolo e materiali resistenti all’usura, tra cui metallo duro e ugelli di sabbiatura. Le fonti pubbliche citano ugelli abrasivi in carburo di tungsteno, carburo di boro e altri materiali duri per sabbiatura in cantiere e cabine. I ricambi elencati B15159101, B1515971 e B1515981 figurano come ugelli B159 in carburo di boro (Conventional Long Venturi). Questa pagina riguarda pezzi di usura e sabbiatura, non un catalogo completo di utensili.",
+        "brand_intro_p2": "Richieda ugelli di sabbiatura e pezzi di usura tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è Kennametal",
+        "bx_about_text": "<p>Kennametal è un produttore statunitense. Le fonti pubbliche citano utensili per asportazione di truciolo, metallo duro e componenti resistenti all’usura, tra cui ugelli abrasivi (venturi, foro dritto e altre esecuzioni) in carburo di tungsteno, carburo di boro e materiali duri affini. Il ricambio esatto si identifica con il numero di parte, non con un foro o una filettatura ipotizzati. Questa pagina riguarda pezzi di sabbiatura e usura, non un elenco completo di utensili.</p><p>Le richieste elencate riguardano B15159101, B1515971 e B1515981 come ugelli B159 Conventional Long Venturi in carburo di boro, ciascuno con filetto 50 mm e ingresso 1-1/4 pollici. Le descrizioni ERP assegnano i modelli B159-850 (foro 1/2 pollice), B159-650 (3/8) e B159-750 (7/16). I cataloghi Kennametal pubblici associano gli stessi numeri di catalogo in parte ad altri fori B159. L’esecuzione esatta segue il numero completo sul pezzo, non un foro ipotizzato.</p>",
+        "bx_products_title": "Ricambi Kennametal richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Ugelli B159 in carburo di boro, Conventional Long Venturi, filetto 50 mm (es. B15159101, B1515971, B1515981)</li><li>Altri pezzi di sabbiatura e usura con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Kennametal",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. B15159101, B1515971, B1515981).</li><li><strong>Modello:</strong> B159 come indicato, compresi foro e filetto.</li><li><strong>Materiale:</strong> carburo di boro o altro materiale duro come sul pezzo.</li><li><strong>Foto:</strong> marcatura del pezzo e, se presente, foro e filetto.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Sabbiatura abrasiva in manutenzione</li><li>Cabine di sabbiatura in produzione</li><li>Preparazione delle superfici</li><li>Sostituzione di ugelli in materiale duro usurati</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di ugello o impianto se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Kennametal ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Kennametal in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cosa sono B15159101, B1515971 e B1515981?",
+        "brand_faq_a3": "Nelle richieste elencate i tre numeri figurano come ugelli B159 in carburo di boro (Conventional Long Venturi, filetto 50 mm, ingresso 1-1/4 pollici). I testi ERP indicano B159-850 / 1/2 pollice, B159-650 / 3/8 e B159-750 / 7/16. I cataloghi pubblici associano B1515971, B1515981 e B15159101 in parte ad altri fori B159. L’esecuzione esatta segue il numero completo, non un foro ipotizzato.",
+        "brand_faq_q4": "Quali ricambi Kennametal vengono chiesti di frequente?",
+        "brand_faq_a4": "Ugelli B159 in carburo di boro e altri pezzi di sabbiatura e usura. Indichi il numero completo, non solo «ugello» o «B159».",
+        "brand_faq_q5": "Basta il tipo di ugello senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché foro, filetto e materiale differiscono per numero di catalogo. Indichi il numero del pezzo fisico. Questa pagina riguarda pezzi di sabbiatura e usura, non un elenco completo di utensili.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, foro, filetto e marcatura del materiale. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Kennametal è un nome di utensili per asportazione di truciolo e materiali resistenti all’usura, tra cui metallo duro e ugelli di sabbiatura, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Kennametal Recambios | ABCspareparts",
+        "meta_description": "Kennametal recambios de toberas de chorro B159 de carburo de boro, p. ej. B15159101, B1515971, B1515981. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Kennametal – recambios de toberas de chorro de metal duro y piezas de desgaste",
+        "brand_intro": "Kennametal es un fabricante estadounidense de herramientas de corte y materiales resistentes al desgaste, incluidos metal duro y toberas de chorro. Las fuentes públicas citan toberas abrasivas de carburo de tungsteno, carburo de boro y otros materiales duros para chorreado de obra y cabinas. Los recambios listados B15159101, B1515971 y B1515981 figuran como toberas B159 de carburo de boro (Conventional Long Venturi). Esta página cubre piezas de desgaste y chorro, no un catálogo completo de corte.",
+        "brand_intro_p2": "Solicite toberas de chorro y piezas de desgaste a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre Kennametal",
+        "bx_about_text": "<p>Kennametal es un fabricante estadounidense. Las fuentes públicas citan herramientas de corte, metal duro y componentes resistentes al desgaste, incluidas toberas abrasivas (venturi, orificio recto y otros diseños) de carburo de tungsteno, carburo de boro y materiales duros afines. El recambio exacto se identifica por el número de pieza, no por un orificio o rosca supuestos. Esta página cubre piezas de chorro y desgaste, no un listado completo de corte.</p><p>Las solicitudes listadas cubren B15159101, B1515971 y B1515981 como toberas B159 Conventional Long Venturi de carburo de boro, cada una con rosca de 50 mm y entrada de 1-1/4 pulgadas. Las descripciones ERP asignan los modelos B159-850 (orificio 1/2 pulgada), B159-650 (3/8) y B159-750 (7/16). Los catálogos Kennametal públicos asignan los mismos números de catálogo en parte a otros orificios B159. El diseño exacto sigue el número completo de la pieza, no un orificio supuesto.</p>",
+        "bx_products_title": "Recambios Kennametal solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Toberas B159 de carburo de boro, Conventional Long Venturi, rosca 50 mm (p. ej. B15159101, B1515971, B1515981)</li><li>Otras piezas de chorro y desgaste con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud Kennametal",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. B15159101, B1515971, B1515981).</li><li><strong>Modelo:</strong> B159 según el marcado, incluidos orificio y rosca.</li><li><strong>Material:</strong> carburo de boro u otro material duro según la pieza.</li><li><strong>Foto:</strong> marcado de la pieza y, si existe, orificio y rosca.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Chorreado abrasivo en mantenimiento</li><li>Cabinas de chorro en fabricación</li><li>Preparación de superficies</li><li>Sustitución de toberas de material duro desgastadas</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de tobera o equipo si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Kennametal a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Kennametal en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué son B15159101, B1515971 y B1515981?",
+        "brand_faq_a3": "En las solicitudes listadas, los tres números figuran como toberas B159 de carburo de boro (Conventional Long Venturi, rosca 50 mm, entrada 1-1/4 pulgadas). Los textos ERP indican B159-850 / 1/2 pulgada, B159-650 / 3/8 y B159-750 / 7/16. Los catálogos públicos asignan B1515971, B1515981 y B15159101 en parte a otros orificios B159. El diseño exacto sigue el número completo, no un orificio supuesto.",
+        "brand_faq_q4": "¿Qué recambios Kennametal se solicitan con frecuencia?",
+        "brand_faq_a4": "Toberas B159 de carburo de boro y otras piezas de chorro y desgaste. Indique el número completo, no solo «tobera» o «B159».",
+        "brand_faq_q5": "¿Basta el tipo de tobera sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque orificio, rosca y material varían según el número de catálogo. Indique el número de la pieza física. Esta página cubre piezas de chorro y desgaste, no un listado completo de corte.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, orificio, rosca y marcado del material. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Kennametal es un nombre de herramientas de corte y materiales resistentes al desgaste, incluidos metal duro y toberas de chorro, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Kennametal Pièces | ABCspareparts",
+        "meta_description": "Kennametal pièces pour buses de sablage B159 en carbure de bore, dont B15159101, B1515971, B1515981. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Kennametal – pièces pour buses de sablage en carbure et pièces d’usure",
+        "brand_intro": "Kennametal est un fabricant américain d’outils de coupe et de matériaux résistants à l’usure, dont le carbure et les buses de sablage. Les sources publiques citent des buses abrasives en carbure de tungstène, carbure de bore et autres matériaux durs pour le sablage de chantier et les cabines. Les pièces listées B15159101, B1515971 et B1515981 figurent comme buses B159 en carbure de bore (Conventional Long Venturi). Cette page concerne les pièces d’usure et de sablage, non un catalogue complet d’outils de coupe.",
+        "brand_intro_p2": "Demandez buses de sablage et pièces d’usure via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de Kennametal",
+        "bx_about_text": "<p>Kennametal est un fabricant américain. Les sources publiques citent outils de coupe, carbure et composants résistants à l’usure, dont des buses abrasives (venturi, alésage droit et autres exécutions) en carbure de tungstène, carbure de bore et matériaux durs apparentés. La pièce exacte s’identifie par son numéro, non par un alésage ou un filetage supposés. Cette page concerne les pièces de sablage et d’usure, non une liste complète d’outils de coupe.</p><p>Les demandes listées concernent B15159101, B1515971 et B1515981 comme buses B159 Conventional Long Venturi en carbure de bore, chacune avec filetage 50 mm et entrée 1-1/4 pouce. Les descriptions ERP attribuent les modèles B159-850 (alésage 1/2 pouce), B159-650 (3/8) et B159-750 (7/16). Les catalogues Kennametal publics associent les mêmes numéros de catalogue en partie à d’autres alésages B159. L’exécution exacte suit le numéro complet sur la pièce, non un alésage supposé.</p>",
+        "bx_products_title": "Pièces Kennametal souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Buses B159 en carbure de bore, Conventional Long Venturi, filetage 50 mm (p. ex. B15159101, B1515971, B1515981)</li><li>Autres pièces de sablage et d’usure avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Kennametal",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. B15159101, B1515971, B1515981).</li><li><strong>Modèle :</strong> B159 tel que marqué, y compris alésage et filetage.</li><li><strong>Matière :</strong> carbure de bore ou autre matériau dur tel que marqué.</li><li><strong>Photo :</strong> marquage de la pièce et, s’il existe, alésage et filetage.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Sablage abrasif en maintenance</li><li>Cabines de sablage en fabrication</li><li>Préparation de surfaces</li><li>Remplacement de buses en matériau dur usées</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type de buse ou installation si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Kennametal à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Kennametal en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désignent B15159101, B1515971 et B1515981 ?",
+        "brand_faq_a3": "Dans les demandes listées, les trois numéros figurent comme buses B159 en carbure de bore (Conventional Long Venturi, filetage 50 mm, entrée 1-1/4 pouce). Les textes ERP indiquent B159-850 / 1/2 pouce, B159-650 / 3/8 et B159-750 / 7/16. Les catalogues publics associent B1515971, B1515981 et B15159101 en partie à d’autres alésages B159. L’exécution exacte suit le numéro complet, non un alésage supposé.",
+        "brand_faq_q4": "Quelles pièces Kennametal sont souvent demandées ?",
+        "brand_faq_a4": "Buses B159 en carbure de bore et autres pièces de sablage et d’usure. Indiquez le numéro complet, pas seulement « buse » ou « B159 ».",
+        "brand_faq_q5": "Le type de buse suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car alésage, filetage et matière diffèrent selon le numéro de catalogue. Indiquez le numéro de la pièce physique. Cette page concerne les pièces de sablage et d’usure, non une liste complète d’outils de coupe.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, alésage, filetage et marquage matière. Des photos floues sans numéros aident peu.",
+        "bx_note": "Kennametal est un nom d’outils de coupe et de matériaux résistants à l’usure, dont le carbure et les buses de sablage, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "qualitrol": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "abb",
+      "siemens",
+      "schneider-electric",
+      "areva",
+      "alstom",
+      "ge"
+    ],
+    "related_labels": {
+      "abb": "ABB",
+      "siemens": "Siemens",
+      "schneider-electric": "Schneider Electric",
+      "areva": "Areva",
+      "alstom": "Alstom",
+      "ge": "GE"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/qualitrol.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/qualitrol.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/qualitrol.html#brand",
+          "name": "Qualitrol"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/qualitrol.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/qualitrol.html#brand"
+          },
+          "name": "Qualitrol"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/qualitrol.html#service",
+          "name": "Beschaffung von Qualitrol Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/qualitrol.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Qualitrol Ersatzteile | ABCspareparts",
+        "meta_description": "Qualitrol Ersatzteile für Transformator-Überwachung, u. a. AKM345-Temperaturanzeiger und DEN9723701. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Qualitrol – Ersatzteile für Transformator- und Netz-Asset-Monitoring",
+        "brand_intro": "Qualitrol ist ein US-amerikanischer Hersteller für die Überwachung von Transformatoren und Netzbetriebsmitteln. Öffentliche Angaben nennen Öl- und Wicklungstemperaturanzeiger, Druckentlastung, Buchsenüberwachung und weitere Zustandsüberwachung für Erzeugung, Übertragung und Verteilung. Gelistete Teile sind AKM345-Öl-/Wicklungstemperaturanzeiger (Gen3) sowie DEN9723701 ohne weitere Typangabe in den Stammdaten. Diese Seite betrifft Monitoring-Komponenten, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Temperaturanzeiger und Monitoring-Teile über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über Qualitrol",
+        "bx_about_text": "<p>Qualitrol ist ein US-amerikanischer Hersteller. Öffentliche Quellen nennen Geräte zur Überwachung und zum Schutz von Transformatoren und anderen Netzbetriebsmitteln, darunter Temperaturanzeiger für Öl und Wicklung, Druckentlastung und Buchsenüberwachung. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Transformatorausrüstung. Diese Seite betrifft Monitoring-Komponenten, nicht eine vollständige Lagerliste.</p><p>Gelistete Anfragen betreffen AKM345-00430540 (Ölsumpftemperaturanzeiger AKM345 Gen3, Ersatz für AKM345-00230846), AKM345-00430857 (Wicklungstemperaturanzeiger AKM345, Ersatz für AKM345-00230847) und DEN9723701. Für DEN9723701 liegt in den Stammdaten keine Gerätebeschreibung vor. Senden Sie die vollständige Nummer vom Teil oder aus der Stückliste.</p>",
+        "bx_products_title": "Qualitrol-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>AKM345 Öl- und Wicklungstemperaturanzeiger Gen3 (z. B. AKM345-00430540, AKM345-00430857)</li><li>Weitere Monitoring-Teile mit vollständiger Nummer aus der Dokumentation (gelistet ohne Typangabe: DEN9723701)</li>",
+        "bx_tech_title": "Worauf es bei Qualitrol-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. AKM345-00430540, DEN9723701).</li><li><strong>Gerät:</strong> Öl- oder Wicklungstemperaturanzeiger, soweit bekannt.</li><li><strong>Bezug:</strong> ersetzte Vorgängernummer so wie in der Dokumentation (z. B. AKM345-00230846).</li><li><strong>Foto:</strong> Schild am Teil und, falls vorhanden, am Transformator.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Überwachung von Leistungstransformatoren</li><li>Öl- und Wicklungstemperatur</li><li>Netzbetriebsmittel in Erzeugung, Übertragung und Verteilung</li><li>Instandhaltung von Monitoring-Geräten</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Gerätetyp, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Qualitrol-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Qualitrol-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür stehen AKM345-00430540, AKM345-00430857 und DEN9723701?",
+        "brand_faq_a3": "In den gelisteten Anfragen sind AKM345-00430540 und AKM345-00430857 als AKM345 Öl- bzw. Wicklungstemperaturanzeiger (Gen3) geführt, mit Vorgängerbezug AKM345-00230846 bzw. AKM345-00230847. DEN9723701 ist in den Stammdaten nur als Nummer geführt, ohne Gerätebeschreibung. Die genaue Ausführung folgt der vollen Nummer, nicht einer angenommenen Messaufgabe.",
+        "brand_faq_q4": "Welche Qualitrol-Teile werden häufig angefragt?",
+        "brand_faq_a4": "AKM345-Temperaturanzeiger und weitere Monitoring-Teile. Nennen Sie die volle Nummer, nicht nur „Temperaturanzeiger“ oder „AKM345“.",
+        "brand_faq_q5": "Reicht der Gerätetyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil AKM345-Ausführungen und Nachfolgezahlen differieren. Geben Sie die Nummer vom physischen Teil an. Für DEN9723701 liegt keine Typbeschreibung vor.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, das Geräteschild am Transformator. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Qualitrol ist eine Marke für die Überwachung von Transformatoren und Netzbetriebsmitteln. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Qualitrol spare parts | ABCspareparts",
+        "meta_description": "Qualitrol spare parts for transformer monitoring, including AKM345 temperature indicators and DEN9723701. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Qualitrol – spare parts for transformer and utility asset monitoring",
+        "brand_intro": "Qualitrol is a US manufacturer of transformer and utility asset monitoring. Public sources cite oil and winding temperature indicators, pressure relief, bushing monitoring and other condition monitoring for generation, transmission and distribution. Listed parts are AKM345 oil/winding temperature indicators (Gen3) and DEN9723701 with no further type in the master data. This page covers monitoring components, not a full product list.",
+        "brand_intro_p2": "Request temperature indicators and monitoring parts through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About Qualitrol",
+        "bx_about_text": "<p>Qualitrol is a US manufacturer. Public sources cite equipment for monitoring and protecting transformers and other utility assets, including oil and winding temperature indicators, pressure relief and bushing monitoring. The exact spare part is identified by its part number, not by an assumed transformer fit-out. This page covers monitoring components, not a full stock list.</p><p>Listed enquiries include AKM345-00430540 (AKM345 Gen3 oil sump temperature indicator, replacement for AKM345-00230846), AKM345-00430857 (AKM345 winding temperature indicator, replacement for AKM345-00230847) and DEN9723701. DEN9723701 has no device description in the master data. Send the full number from the part or the bill of materials.</p>",
+        "bx_products_title": "Qualitrol parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>AKM345 Gen3 oil and winding temperature indicators (e.g. AKM345-00430540, AKM345-00430857)</li><li>Other monitoring parts with a full number from the documentation (listed without type: DEN9723701)</li>",
+        "bx_tech_title": "What matters in a Qualitrol enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. AKM345-00430540, DEN9723701).</li><li><strong>Device:</strong> oil or winding temperature indicator if known.</li><li><strong>Reference:</strong> superseded number as in the documentation (e.g. AKM345-00230846).</li><li><strong>Photo:</strong> marking on the part and, if present, on the transformer.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Monitoring of power transformers</li><li>Oil and winding temperature</li><li>Utility assets in generation, transmission and distribution</li><li>Maintenance of monitoring devices</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Device type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Qualitrol spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and device context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Qualitrol parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What are AKM345-00430540, AKM345-00430857 and DEN9723701?",
+        "brand_faq_a3": "Listed enquiries record AKM345-00430540 and AKM345-00430857 as AKM345 oil or winding temperature indicators (Gen3), with predecessor references AKM345-00230846 and AKM345-00230847. DEN9723701 is recorded only as a number, with no device description. The exact design follows the full number, not an assumed measuring task.",
+        "brand_faq_q4": "Which Qualitrol parts are often requested?",
+        "brand_faq_a4": "AKM345 temperature indicators and other monitoring parts. Give the full number, not only “temperature indicator” or “AKM345”.",
+        "brand_faq_q5": "Is the device type enough without a part number?",
+        "brand_faq_a5": "Usually not, because AKM345 variants and successor numbers differ. State the number from the physical part. DEN9723701 has no type description on file.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the device plate on the transformer. Blurry photos without numbers help little.",
+        "bx_note": "Qualitrol is a name for transformer and utility asset monitoring, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Qualitrol Ricambi | ABCspareparts",
+        "meta_description": "Qualitrol ricambi per monitoraggio trasformatori, tra cui indicatori di temperatura AKM345 e DEN9723701. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Qualitrol – ricambi per il monitoraggio di trasformatori e asset di rete",
+        "brand_intro": "Qualitrol è un produttore statunitense di monitoraggio per trasformatori e asset di rete. Le fonti pubbliche citano indicatori di temperatura olio e avvolgimento, scarico di pressione, monitoraggio isolatori e altra diagnostica per generazione, trasmissione e distribuzione. I ricambi elencati sono indicatori di temperatura olio/avvolgimento AKM345 (Gen3) e DEN9723701 senza ulteriore tipo nei dati anagrafici. Questa pagina riguarda i componenti di monitoraggio, non un elenco prodotti completo.",
+        "brand_intro_p2": "Richieda indicatori di temperatura e pezzi di monitoraggio tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è Qualitrol",
+        "bx_about_text": "<p>Qualitrol è un produttore statunitense. Le fonti pubbliche citano apparecchi per il monitoraggio e la protezione di trasformatori e altri asset di rete, tra cui indicatori di temperatura olio e avvolgimento, scarico di pressione e monitoraggio isolatori. Il ricambio esatto si identifica con il numero di parte, non con un allestimento trasformatore ipotizzato. Questa pagina riguarda i componenti di monitoraggio, non un elenco di magazzino completo.</p><p>Le richieste elencate riguardano AKM345-00430540 (indicatore temperatura olio AKM345 Gen3, sostituto di AKM345-00230846), AKM345-00430857 (indicatore temperatura avvolgimento AKM345, sostituto di AKM345-00230847) e DEN9723701. Per DEN9723701 non è presente una descrizione di tipo nei dati anagrafici. Invii il numero completo dal pezzo o dalla distinta.</p>",
+        "bx_products_title": "Ricambi Qualitrol richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Indicatori di temperatura olio e avvolgimento AKM345 Gen3 (es. AKM345-00430540, AKM345-00430857)</li><li>Altri pezzi di monitoraggio con numero completo dalla documentazione (elencato senza tipo: DEN9723701)</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Qualitrol",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. AKM345-00430540, DEN9723701).</li><li><strong>Apparecchio:</strong> indicatore temperatura olio o avvolgimento, se noto.</li><li><strong>Riferimento:</strong> numero predecessore come in documentazione (es. AKM345-00230846).</li><li><strong>Foto:</strong> marcatura del pezzo e, se presente, sul trasformatore.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Monitoraggio di trasformatori di potenza</li><li>Temperatura olio e avvolgimento</li><li>Asset di rete in generazione, trasmissione e distribuzione</li><li>Manutenzione di dispositivi di monitoraggio</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di apparecchio se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Qualitrol ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Qualitrol in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cosa sono AKM345-00430540, AKM345-00430857 e DEN9723701?",
+        "brand_faq_a3": "Nelle richieste elencate AKM345-00430540 e AKM345-00430857 figurano come indicatori di temperatura olio o avvolgimento AKM345 (Gen3), con riferimenti predecessore AKM345-00230846 e AKM345-00230847. DEN9723701 figura solo come numero, senza descrizione di tipo. L’esecuzione esatta segue il numero completo, non un compito di misura ipotizzato.",
+        "brand_faq_q4": "Quali ricambi Qualitrol vengono chiesti di frequente?",
+        "brand_faq_a4": "Indicatori di temperatura AKM345 e altri pezzi di monitoraggio. Indichi il numero completo, non solo «indicatore di temperatura» o «AKM345».",
+        "brand_faq_q5": "Basta il tipo di apparecchio senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché le esecuzioni AKM345 e i numeri successori differiscono. Indichi il numero del pezzo fisico. Per DEN9723701 non è presente una descrizione di tipo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, la targhetta sul trasformatore. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Qualitrol è un nome di monitoraggio per trasformatori e asset di rete, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Qualitrol Recambios | ABCspareparts",
+        "meta_description": "Qualitrol recambios de supervisión de transformadores, p. ej. indicadores AKM345 y DEN9723701. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Qualitrol – recambios de supervisión de transformadores y activos de red",
+        "brand_intro": "Qualitrol es un fabricante estadounidense de supervisión de transformadores y activos de red. Las fuentes públicas citan indicadores de temperatura de aceite y devanado, alivio de presión, supervisión de bornas y otra monitorización de estado para generación, transporte y distribución. Los recambios listados son indicadores de temperatura de aceite/devanado AKM345 (Gen3) y DEN9723701 sin tipo adicional en los datos maestros. Esta página cubre componentes de supervisión, no un listado de producto completo.",
+        "brand_intro_p2": "Solicite indicadores de temperatura y piezas de supervisión a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre Qualitrol",
+        "bx_about_text": "<p>Qualitrol es un fabricante estadounidense. Las fuentes públicas citan equipos para supervisar y proteger transformadores y otros activos de red, incluidos indicadores de temperatura de aceite y devanado, alivio de presión y supervisión de bornas. El recambio exacto se identifica por el número de pieza, no por un equipamiento de transformador supuesto. Esta página cubre componentes de supervisión, no un listado de existencias completo.</p><p>Las solicitudes listadas cubren AKM345-00430540 (indicador de temperatura de cárter de aceite AKM345 Gen3, sustituto de AKM345-00230846), AKM345-00430857 (indicador de temperatura de devanado AKM345, sustituto de AKM345-00230847) y DEN9723701. DEN9723701 no tiene descripción de tipo en los datos maestros. Envíe el número completo de la pieza o de la lista de materiales.</p>",
+        "bx_products_title": "Recambios Qualitrol solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Indicadores de temperatura de aceite y devanado AKM345 Gen3 (p. ej. AKM345-00430540, AKM345-00430857)</li><li>Otras piezas de supervisión con número completo de la documentación (listado sin tipo: DEN9723701)</li>",
+        "bx_tech_title": "Qué importa en una solicitud Qualitrol",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. AKM345-00430540, DEN9723701).</li><li><strong>Equipo:</strong> indicador de temperatura de aceite o de devanado, si se conoce.</li><li><strong>Referencia:</strong> número sustituido según la documentación (p. ej. AKM345-00230846).</li><li><strong>Foto:</strong> marcado de la pieza y, si existe, en el transformador.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Supervisión de transformadores de potencia</li><li>Temperatura de aceite y de devanado</li><li>Activos de red en generación, transporte y distribución</li><li>Mantenimiento de dispositivos de supervisión</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de equipo si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Qualitrol a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Qualitrol en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué son AKM345-00430540, AKM345-00430857 y DEN9723701?",
+        "brand_faq_a3": "En las solicitudes listadas, AKM345-00430540 y AKM345-00430857 figuran como indicadores de temperatura de aceite o de devanado AKM345 (Gen3), con referencias predecesoras AKM345-00230846 y AKM345-00230847. DEN9723701 figura solo como número, sin descripción de tipo. El diseño exacto sigue el número completo, no una tarea de medida supuesta.",
+        "brand_faq_q4": "¿Qué recambios Qualitrol se solicitan con frecuencia?",
+        "brand_faq_a4": "Indicadores de temperatura AKM345 y otras piezas de supervisión. Indique el número completo, no solo «indicador de temperatura» o «AKM345».",
+        "brand_faq_q5": "¿Basta el tipo de equipo sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque las ejecuciones AKM345 y los números sucesores difieren. Indique el número de la pieza física. DEN9723701 no tiene descripción de tipo en archivo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, la placa del transformador. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Qualitrol es un nombre de supervisión de transformadores y activos de red, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Qualitrol Pièces | ABCspareparts",
+        "meta_description": "Qualitrol pièces pour la surveillance de transformateurs, dont indicateurs AKM345 et DEN9723701. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Qualitrol – pièces pour la surveillance de transformateurs et d’actifs de réseau",
+        "brand_intro": "Qualitrol est un fabricant américain de surveillance des transformateurs et des actifs de réseau. Les sources publiques citent indicateurs de température d’huile et d’enroulement, décharge de pression, surveillance des traversées et autre suivi d’état pour production, transport et distribution. Les pièces listées sont des indicateurs de température huile/enroulement AKM345 (Gen3) et DEN9723701 sans type supplémentaire dans les données de base. Cette page concerne les composants de surveillance, non une liste produits complète.",
+        "brand_intro_p2": "Demandez indicateurs de température et pièces de surveillance via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de Qualitrol",
+        "bx_about_text": "<p>Qualitrol est un fabricant américain. Les sources publiques citent des équipements de surveillance et de protection des transformateurs et autres actifs de réseau, dont indicateurs de température d’huile et d’enroulement, décharge de pression et surveillance des traversées. La pièce exacte s’identifie par son numéro, non par un équipement de transformateur supposé. Cette page concerne les composants de surveillance, non une liste de stock complète.</p><p>Les demandes listées concernent AKM345-00430540 (indicateur de température de cuve d’huile AKM345 Gen3, remplacement de AKM345-00230846), AKM345-00430857 (indicateur de température d’enroulement AKM345, remplacement de AKM345-00230847) et DEN9723701. DEN9723701 n’a pas de description de type dans les données de base. Envoyez le numéro complet de la pièce ou de la nomenclature.</p>",
+        "bx_products_title": "Pièces Qualitrol souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Indicateurs de température d’huile et d’enroulement AKM345 Gen3 (p. ex. AKM345-00430540, AKM345-00430857)</li><li>Autres pièces de surveillance avec numéro complet de la documentation (listé sans type : DEN9723701)</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Qualitrol",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. AKM345-00430540, DEN9723701).</li><li><strong>Appareil :</strong> indicateur de température d’huile ou d’enroulement, si connu.</li><li><strong>Référence :</strong> numéro remplacé tel que dans la documentation (p. ex. AKM345-00230846).</li><li><strong>Photo :</strong> marquage de la pièce et, s’il existe, sur le transformateur.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Surveillance des transformateurs de puissance</li><li>Température d’huile et d’enroulement</li><li>Actifs de réseau en production, transport et distribution</li><li>Maintenance des dispositifs de surveillance</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type d’appareil si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Qualitrol à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Qualitrol en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désignent AKM345-00430540, AKM345-00430857 et DEN9723701 ?",
+        "brand_faq_a3": "Dans les demandes listées, AKM345-00430540 et AKM345-00430857 figurent comme indicateurs de température d’huile ou d’enroulement AKM345 (Gen3), avec références prédécesseurs AKM345-00230846 et AKM345-00230847. DEN9723701 figure seulement comme numéro, sans description de type. L’exécution exacte suit le numéro complet, non une tâche de mesure supposée.",
+        "brand_faq_q4": "Quelles pièces Qualitrol sont souvent demandées ?",
+        "brand_faq_a4": "Indicateurs de température AKM345 et autres pièces de surveillance. Indiquez le numéro complet, pas seulement « indicateur de température » ou « AKM345 ».",
+        "brand_faq_q5": "Le type d’appareil suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car les exécutions AKM345 et les numéros successeurs diffèrent. Indiquez le numéro de la pièce physique. DEN9723701 n’a pas de description de type en fichier.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, la plaque sur le transformateur. Des photos floues sans numéros aident peu.",
+        "bx_note": "Qualitrol est un nom de surveillance de transformateurs et d’actifs de réseau, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "atr": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "knick",
+      "phoenix-contact",
+      "siemens",
+      "wago",
+      "beckhoff",
+      "ifm"
+    ],
+    "related_labels": {
+      "knick": "Knick",
+      "phoenix-contact": "Phoenix Contact",
+      "siemens": "Siemens",
+      "wago": "Wago",
+      "beckhoff": "Beckhoff",
+      "ifm": "ifm"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/atr.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/atr.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/atr.html#brand",
+          "name": "ATR"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/atr.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/atr.html#brand"
+          },
+          "name": "ATR"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/atr.html#service",
+          "name": "Beschaffung von ATR Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/atr.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "ATR Ersatzteile | ABCspareparts",
+        "meta_description": "ATR Ersatzteile für Frequenzteiler und Messverstärker, u. a. DT1-5, DT11-5 und VM321-10. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "ATR – Ersatzteile für Frequenzteiler und Industrieelektronik",
+        "brand_intro": "ATR ist mehrdeutig. Die gelisteten Codes DT1-5 und DT11-5 (Frequency splitter) sowie VM321-10 (Effektivwert-Messverstärker) entsprechen öffentlich der deutschen ATR Industrie-Elektronik. Öffentliche Quellen beschreiben DT1 und DT11 als Frequenzteiler und VM321 als rms/DC-Messverstärker; die Marke wird der Siempelkamp Automation zugeordnet. Diese Seite betrifft diese Industrieelektronik, nicht andere Organisationen derselben Abkürzung.",
+        "brand_intro_p2": "Frequenzteiler und Messverstärker über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über ATR",
+        "bx_about_text": "<p>Die Abkürzung ATR wird von mehreren Organisationen genutzt. Nach den gelisteten Teilenummern und öffentlichen Datenblättern betrifft diese Seite die deutsche ATR Industrie-Elektronik. Öffentliche Quellen nennen Frequenzteiler (Impulsteiler) der Reihen DT1 und DT11, Impulsverarbeitung und Messverstärker; die Marke wird der Siempelkamp Automation zugeordnet. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Signalbeschaltung. Diese Seite betrifft diese Industrieelektronik, nicht andere Organisationen derselben Abkürzung.</p><p>Gelistete Anfragen betreffen DT1-5 und DT11-5 (in den Stammdaten als Frequency splitter) sowie VM321-10 (EX. VM221-10), Effektivwert-Messverstärker (rms/DC-Wandler). Öffentliche Typenlisten führen DT1-5 und DT11-5 als Frequenzteiler mit 5-V-Eingang und DT11 als Nachfolger von DT1; VM321-10 ist ein Effektivwert-Messverstärker. Senden Sie die vollständige Nummer vom Teil oder aus der Stückliste.</p>",
+        "bx_products_title": "ATR-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Frequenzteiler DT1-5 und DT11-5 (in den Listen als Frequency splitter)</li><li>Effektivwert-Messverstärker VM321-10 (in den Listen als Nachfolger von VM221-10)</li><li>Weitere Signal- und Messteile mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei ATR-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. DT1-5, DT11-5, VM321-10).</li><li><strong>Gerät:</strong> Frequenzteiler oder Messverstärker, soweit bekannt.</li><li><strong>Pegel:</strong> Eingangsvariante so wie gekennzeichnet (z. B. DT1-5 / DT11-5).</li><li><strong>Foto:</strong> Schild am Teil und, falls vorhanden, an Klemmen oder Gehäuse.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Industrieelektronik und Signalverarbeitung</li><li>Frequenz- und Impulsaufbereitung</li><li>Effektivwertmessung an Wechselgrößen</li><li>Instandhaltung von Hutschienenmodulen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Gerätetyp, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich ATR-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts ATR-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür stehen DT1-5, DT11-5 und VM321-10?",
+        "brand_faq_a3": "In den gelisteten Anfragen sind DT1-5 und DT11-5 als Frequency splitter geführt; öffentliche Datenblätter der deutschen ATR Industrie-Elektronik beschreiben sie als Frequenzteiler mit 5-V-Eingang, DT11 als Nachfolger von DT1. VM321-10 ist als Effektivwert-Messverstärker (rms/DC-Wandler) und Nachfolger von VM221-10 geführt. Die genaue Ausführung folgt der vollen Nummer, nicht einer angenommenen Frequenz- oder Pegelvariante.",
+        "brand_faq_q4": "Welche ATR-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Frequenzteiler DT1/DT11 und Messverstärker VM321 sowie weitere Signalteile. Nennen Sie die volle Nummer, nicht nur „Frequenzteiler“ oder „DT11“.",
+        "brand_faq_q5": "Reicht der Gerätetyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Eingangspegel und Nachfolgetypen (z. B. DT1-5 gegenüber DT11-5) differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft die deutsche Industrieelektronik ATR, nicht andere Organisationen derselben Abkürzung.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, die Kennzeichnung an Klemmen oder Gehäuse. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "ATR ist hier die deutsche ATR Industrie-Elektronik für Frequenzteiler und Messverstärker; die Abkürzung wird auch von anderen Organisationen genutzt. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "ATR spare parts | ABCspareparts",
+        "meta_description": "ATR spare parts for frequency dividers and measuring amplifiers, including DT1-5, DT11-5 and VM321-10. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "ATR – spare parts for frequency dividers and industrial electronics",
+        "brand_intro": "ATR is an ambiguous name. Listed codes DT1-5 and DT11-5 (frequency splitter) and VM321-10 (true-RMS measuring amplifier) match public data from German ATR Industrie-Elektronik. Public sources describe DT1 and DT11 as frequency dividers and VM321 as an rms-to-DC measuring amplifier; the brand is associated with Siempelkamp Automation. This page covers that industrial electronics maker, not other organisations of the same abbreviation.",
+        "brand_intro_p2": "Request frequency dividers and measuring amplifiers through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About ATR",
+        "bx_about_text": "<p>The abbreviation ATR is used by several organisations. Based on the listed part numbers and public datasheets, this page covers German ATR Industrie-Elektronik. Public sources cite frequency dividers (pulse dividers) in the DT1 and DT11 series, pulse processing and measuring amplifiers; the brand is associated with Siempelkamp Automation. The exact spare part is identified by its part number, not by an assumed signal layout. This page covers that industrial electronics maker, not other organisations of the same abbreviation.</p><p>Listed enquiries include DT1-5 and DT11-5 (recorded as frequency splitter) and VM321-10 (EX. VM221-10), a true-RMS measuring amplifier (rms/DC converter). Public type lists record DT1-5 and DT11-5 as frequency dividers with 5 V input, and DT11 as successor to DT1; VM321-10 is a true-RMS measuring amplifier. Send the full number from the part or the bill of materials.</p>",
+        "bx_products_title": "ATR parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Frequency dividers DT1-5 and DT11-5 (listed as frequency splitter)</li><li>True-RMS measuring amplifier VM321-10 (listed as successor to VM221-10)</li><li>Other signal and measurement parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in an ATR enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. DT1-5, DT11-5, VM321-10).</li><li><strong>Device:</strong> frequency divider or measuring amplifier if known.</li><li><strong>Level:</strong> input variant as marked (e.g. DT1-5 / DT11-5).</li><li><strong>Photo:</strong> marking on the part and, if present, on terminals or housing.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Industrial electronics and signal processing</li><li>Frequency and pulse conditioning</li><li>True-RMS measurement of AC quantities</li><li>Maintenance of DIN-rail modules</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Device type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request ATR spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and device context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship ATR parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What are DT1-5, DT11-5 and VM321-10?",
+        "brand_faq_a3": "Listed enquiries record DT1-5 and DT11-5 as frequency splitter; public datasheets of German ATR Industrie-Elektronik describe them as frequency dividers with 5 V input, DT11 as successor to DT1. VM321-10 is recorded as a true-RMS measuring amplifier (rms/DC converter) and successor to VM221-10. The exact design follows the full number, not an assumed frequency or level variant.",
+        "brand_faq_q4": "Which ATR parts are often requested?",
+        "brand_faq_a4": "DT1/DT11 frequency dividers and VM321 measuring amplifiers plus other signal parts. Give the full number, not only “frequency divider” or “DT11”.",
+        "brand_faq_q5": "Is the device type enough without a part number?",
+        "brand_faq_a5": "Usually not, because input levels and successor types (e.g. DT1-5 versus DT11-5) differ. State the number from the physical part. This page covers German industrial electronics ATR, not other organisations of the same abbreviation.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the marking on terminals or housing. Blurry photos without numbers help little.",
+        "bx_note": "ATR here means German ATR Industrie-Elektronik for frequency dividers and measuring amplifiers; the abbreviation is also used by other organisations. Mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "ATR Ricambi | ABCspareparts",
+        "meta_description": "ATR ricambi per divisori di frequenza e amplificatori di misura, tra cui DT1-5, DT11-5 e VM321-10. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "ATR – ricambi per divisori di frequenza ed elettronica industriale",
+        "brand_intro": "ATR è un nome ambiguo. I codici elencati DT1-5 e DT11-5 (Frequency splitter) e VM321-10 (amplificatore di valore efficace) corrispondono pubblicamente alla tedesca ATR Industrie-Elektronik. Le fonti pubbliche descrivono DT1 e DT11 come divisori di frequenza e VM321 come amplificatore rms/DC; il marchio è associato a Siempelkamp Automation. Questa pagina riguarda questa elettronica industriale, non altre organizzazioni con la stessa sigla.",
+        "brand_intro_p2": "Richieda divisori di frequenza e amplificatori di misura tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è ATR",
+        "bx_about_text": "<p>La sigla ATR è usata da più organizzazioni. In base ai numeri di parte elencati e alle schede pubbliche, questa pagina riguarda la tedesca ATR Industrie-Elektronik. Le fonti pubbliche citano divisori di frequenza (divisori di impulsi) delle serie DT1 e DT11, elaborazione impulsi e amplificatori di misura; il marchio è associato a Siempelkamp Automation. Il ricambio esatto si identifica con il numero di parte, non con uno schema di segnale ipotizzato. Questa pagina riguarda questa elettronica industriale, non altre organizzazioni con la stessa sigla.</p><p>Le richieste elencate riguardano DT1-5 e DT11-5 (nei dati anagrafici come Frequency splitter) e VM321-10 (EX. VM221-10), amplificatore di valore efficace (convertitore rms/DC). Le liste tipo pubbliche indicano DT1-5 e DT11-5 come divisori di frequenza con ingresso 5 V e DT11 come successore di DT1; VM321-10 è un amplificatore di valore efficace. Invii il numero completo dal pezzo o dalla distinta.</p>",
+        "bx_products_title": "Ricambi ATR richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Divisori di frequenza DT1-5 e DT11-5 (elencati come Frequency splitter)</li><li>Amplificatore di valore efficace VM321-10 (elencato come successore di VM221-10)</li><li>Altri pezzi di segnale e misura con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta ATR",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. DT1-5, DT11-5, VM321-10).</li><li><strong>Apparecchio:</strong> divisore di frequenza o amplificatore di misura, se noto.</li><li><strong>Livello:</strong> variante di ingresso come indicata (es. DT1-5 / DT11-5).</li><li><strong>Foto:</strong> marcatura del pezzo e, se presente, su morsetti o involucro.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Elettronica industriale ed elaborazione segnali</li><li>Condizionamento di frequenza e impulsi</li><li>Misura di valore efficace di grandezze alternate</li><li>Manutenzione di moduli su guida DIN</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di apparecchio se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi ATR ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi ATR in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cosa sono DT1-5, DT11-5 e VM321-10?",
+        "brand_faq_a3": "Nelle richieste elencate DT1-5 e DT11-5 figurano come Frequency splitter; le schede pubbliche della tedesca ATR Industrie-Elektronik li descrivono come divisori di frequenza con ingresso 5 V, DT11 come successore di DT1. VM321-10 figura come amplificatore di valore efficace (convertitore rms/DC) e successore di VM221-10. L’esecuzione esatta segue il numero completo, non una variante di frequenza o livello ipotizzata.",
+        "brand_faq_q4": "Quali ricambi ATR vengono chiesti di frequente?",
+        "brand_faq_a4": "Divisori di frequenza DT1/DT11 e amplificatori VM321 e altri pezzi di segnale. Indichi il numero completo, non solo «divisore di frequenza» o «DT11».",
+        "brand_faq_q5": "Basta il tipo di apparecchio senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché livelli di ingresso e tipi successori (es. DT1-5 rispetto a DT11-5) differiscono. Indichi il numero del pezzo fisico. Questa pagina riguarda l’elettronica industriale tedesca ATR, non altre organizzazioni con la stessa sigla.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, la marcatura su morsetti o involucro. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "ATR indica qui la tedesca ATR Industrie-Elektronik per divisori di frequenza e amplificatori di misura; la sigla è usata anche da altre organizzazioni. Citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "ATR Recambios | ABCspareparts",
+        "meta_description": "ATR recambios de divisores de frecuencia y amplificadores de medida, p. ej. DT1-5, DT11-5 y VM321-10. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "ATR – recambios de divisores de frecuencia y electrónica industrial",
+        "brand_intro": "ATR es un nombre ambiguo. Los códigos listados DT1-5 y DT11-5 (Frequency splitter) y VM321-10 (amplificador de valor eficaz) coinciden públicamente con la alemana ATR Industrie-Elektronik. Las fuentes públicas describen DT1 y DT11 como divisores de frecuencia y VM321 como amplificador rms/DC; la marca se asocia a Siempelkamp Automation. Esta página cubre esa electrónica industrial, no otras organizaciones de la misma abreviatura.",
+        "brand_intro_p2": "Solicite divisores de frecuencia y amplificadores de medida a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre ATR",
+        "bx_about_text": "<p>La abreviatura ATR la usan varias organizaciones. Según los números de pieza listados y las fichas públicas, esta página cubre la alemana ATR Industrie-Elektronik. Las fuentes públicas citan divisores de frecuencia (divisores de impulsos) de las series DT1 y DT11, tratamiento de impulsos y amplificadores de medida; la marca se asocia a Siempelkamp Automation. El recambio exacto se identifica por el número de pieza, no por un esquema de señal supuesto. Esta página cubre esa electrónica industrial, no otras organizaciones de la misma abreviatura.</p><p>Las solicitudes listadas cubren DT1-5 y DT11-5 (en los datos maestros como Frequency splitter) y VM321-10 (EX. VM221-10), amplificador de valor eficaz (convertidor rms/DC). Las listas de tipos públicas indican DT1-5 y DT11-5 como divisores de frecuencia con entrada 5 V y DT11 como sucesor de DT1; VM321-10 es un amplificador de valor eficaz. Envíe el número completo de la pieza o de la lista de materiales.</p>",
+        "bx_products_title": "Recambios ATR solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Divisores de frecuencia DT1-5 y DT11-5 (listados como Frequency splitter)</li><li>Amplificador de valor eficaz VM321-10 (listado como sucesor de VM221-10)</li><li>Otras piezas de señal y medida con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud ATR",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. DT1-5, DT11-5, VM321-10).</li><li><strong>Equipo:</strong> divisor de frecuencia o amplificador de medida, si se conoce.</li><li><strong>Nivel:</strong> variante de entrada según el marcado (p. ej. DT1-5 / DT11-5).</li><li><strong>Foto:</strong> marcado de la pieza y, si existe, en bornes o carcasa.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Electrónica industrial y tratamiento de señales</li><li>Acondicionamiento de frecuencia e impulsos</li><li>Medida de valor eficaz de magnitudes alternas</li><li>Mantenimiento de módulos para carril DIN</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de equipo si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios ATR a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas ATR en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué son DT1-5, DT11-5 y VM321-10?",
+        "brand_faq_a3": "En las solicitudes listadas, DT1-5 y DT11-5 figuran como Frequency splitter; las fichas públicas de la alemana ATR Industrie-Elektronik los describen como divisores de frecuencia con entrada 5 V, DT11 como sucesor de DT1. VM321-10 figura como amplificador de valor eficaz (convertidor rms/DC) y sucesor de VM221-10. El diseño exacto sigue el número completo, no una variante de frecuencia o nivel supuesta.",
+        "brand_faq_q4": "¿Qué recambios ATR se solicitan con frecuencia?",
+        "brand_faq_a4": "Divisores de frecuencia DT1/DT11 y amplificadores VM321 y otras piezas de señal. Indique el número completo, no solo «divisor de frecuencia» o «DT11».",
+        "brand_faq_q5": "¿Basta el tipo de equipo sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque los niveles de entrada y los tipos sucesores (p. ej. DT1-5 frente a DT11-5) difieren. Indique el número de la pieza física. Esta página cubre la electrónica industrial alemana ATR, no otras organizaciones de la misma abreviatura.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, el marcado en bornes o carcasa. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "ATR designa aquí a la alemana ATR Industrie-Elektronik de divisores de frecuencia y amplificadores de medida; la abreviatura también la usan otras organizaciones. Mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "ATR Pièces | ABCspareparts",
+        "meta_description": "ATR pièces pour diviseurs de fréquence et amplificateurs de mesure, dont DT1-5, DT11-5 et VM321-10. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "ATR – pièces pour diviseurs de fréquence et électronique industrielle",
+        "brand_intro": "ATR est un nom ambigu. Les codes listés DT1-5 et DT11-5 (Frequency splitter) et VM321-10 (amplificateur de valeur efficace) correspondent publiquement à l’allemande ATR Industrie-Elektronik. Les sources publiques décrivent DT1 et DT11 comme diviseurs de fréquence et VM321 comme amplificateur rms/DC ; la marque est associée à Siempelkamp Automation. Cette page concerne cette électronique industrielle, non d’autres organisations de la même abréviation.",
+        "brand_intro_p2": "Demandez diviseurs de fréquence et amplificateurs de mesure via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos d’ATR",
+        "bx_about_text": "<p>L’abréviation ATR est utilisée par plusieurs organisations. D’après les numéros de pièce listés et les fiches publiques, cette page concerne l’allemande ATR Industrie-Elektronik. Les sources publiques citent des diviseurs de fréquence (diviseurs d’impulsions) des séries DT1 et DT11, le traitement d’impulsions et des amplificateurs de mesure ; la marque est associée à Siempelkamp Automation. La pièce exacte s’identifie par son numéro, non par un schéma de signal supposé. Cette page concerne cette électronique industrielle, non d’autres organisations de la même abréviation.</p><p>Les demandes listées concernent DT1-5 et DT11-5 (dans les données de base comme Frequency splitter) et VM321-10 (EX. VM221-10), amplificateur de valeur efficace (convertisseur rms/DC). Les listes de types publiques indiquent DT1-5 et DT11-5 comme diviseurs de fréquence à entrée 5 V et DT11 comme successeur de DT1 ; VM321-10 est un amplificateur de valeur efficace. Envoyez le numéro complet de la pièce ou de la nomenclature.</p>",
+        "bx_products_title": "Pièces ATR souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Diviseurs de fréquence DT1-5 et DT11-5 (listés comme Frequency splitter)</li><li>Amplificateur de valeur efficace VM321-10 (listé comme successeur de VM221-10)</li><li>Autres pièces de signal et de mesure avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande ATR",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. DT1-5, DT11-5, VM321-10).</li><li><strong>Appareil :</strong> diviseur de fréquence ou amplificateur de mesure, si connu.</li><li><strong>Niveau :</strong> variante d’entrée telle que marquée (p. ex. DT1-5 / DT11-5).</li><li><strong>Photo :</strong> marquage de la pièce et, s’il existe, sur bornes ou boîtier.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Électronique industrielle et traitement du signal</li><li>Conditionnement de fréquence et d’impulsions</li><li>Mesure de valeur efficace de grandeurs alternatives</li><li>Maintenance de modules pour rail DIN</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type d’appareil si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces ATR à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces ATR en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désignent DT1-5, DT11-5 et VM321-10 ?",
+        "brand_faq_a3": "Dans les demandes listées, DT1-5 et DT11-5 figurent comme Frequency splitter ; les fiches publiques de l’allemande ATR Industrie-Elektronik les décrivent comme diviseurs de fréquence à entrée 5 V, DT11 comme successeur de DT1. VM321-10 figure comme amplificateur de valeur efficace (convertisseur rms/DC) et successeur de VM221-10. L’exécution exacte suit le numéro complet, non une variante de fréquence ou de niveau supposée.",
+        "brand_faq_q4": "Quelles pièces ATR sont souvent demandées ?",
+        "brand_faq_a4": "Diviseurs de fréquence DT1/DT11 et amplificateurs VM321 et autres pièces de signal. Indiquez le numéro complet, pas seulement « diviseur de fréquence » ou « DT11 ».",
+        "brand_faq_q5": "Le type d’appareil suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car niveaux d’entrée et types successeurs (p. ex. DT1-5 vis-à-vis de DT11-5) diffèrent. Indiquez le numéro de la pièce physique. Cette page concerne l’électronique industrielle allemande ATR, non d’autres organisations de la même abréviation.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, le marquage sur bornes ou boîtier. Des photos floues sans numéros aident peu.",
+        "bx_note": "ATR désigne ici l’allemande ATR Industrie-Elektronik pour diviseurs de fréquence et amplificateurs de mesure ; l’abréviation est aussi utilisée par d’autres organisations. Cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "norgren": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "imi-norgren",
+      "festo",
+      "smc",
+      "parker"
+    ],
+    "related_labels": {
+      "imi-norgren": "IMI Norgren",
+      "festo": "Festo",
+      "smc": "SMC",
+      "parker": "Parker"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/norgren.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/norgren.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/norgren.html#brand",
+          "name": "Norgren"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/norgren.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/norgren.html#brand"
+          },
+          "name": "Norgren"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/norgren.html#service",
+          "name": "Beschaffung von Norgren Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/norgren.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Norgren Ersatzteile | ABCspareparts",
+        "meta_description": "Norgren Ersatzteile für Pneumatik, u. a. Zylinder DUSB-100/100 und Magnetventil 8020865. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Norgren – Ersatzteile für Pneumatikzylinder und Magnetventile",
+        "brand_intro": "Norgren ist eine Marke der britischen IMI-Gruppe für Pneumatik und Bewegungssteuerung. Öffentliche Angaben nennen die Gründung 1925 sowie Zylinder, Ventile und Druckluftaufbereitung. Diese Seite listet Norgren-markierte Codes, darunter den Zylinder DUSB-100/100 und das 3/2-Wege-Magnetventil 8020865. IMI-Norgren-Teile mit anderen Nummernkreisen stehen auf einer eigenen Seite und werden hier nicht wiederholt.",
+        "brand_intro_p2": "Zylinder und Magnetventile über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über Norgren",
+        "bx_about_text": "<p>Norgren ist eine Marke der britischen IMI-Gruppe. Öffentliche Quellen nennen die Gründung 1925 und Produkte für Pneumatik und Bewegungssteuerung, darunter Zylinder und Magnetventile. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Zylinder- oder Ventilvariante. IMI-Norgren-Teile mit anderen Nummernkreisen sind auf einer eigenen Seite geführt; diese Seite wiederholt deren Listen nicht.</p><p>Gelistete Anfragen betreffen DUSB-100/100 (Cylinder) und 8020865 (SOLENOID VALVE 3/2-WAY-600PSI). Öffentliche Industriekataloge beschreiben DUSB-100/100 als doppeltwirkenden Pneumatikzylinder mit 100 mm Kolbendurchmesser und 100 mm Hub. Senden Sie die vollständige Nummer vom Teil oder aus der Stückliste.</p>",
+        "bx_products_title": "Norgren-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Pneumatikzylinder (z. B. DUSB-100/100 Cylinder)</li><li>3/2-Wege-Magnetventile (z. B. 8020865 SOLENOID VALVE 3/2-WAY-600PSI)</li><li>Weitere Pneumatikteile mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei Norgren-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. DUSB-100/100, 8020865).</li><li><strong>Gerät:</strong> Zylinder oder Magnetventil, soweit bekannt.</li><li><strong>Kennwerte:</strong> Bohrung, Hub oder Ventilfunktion so wie gekennzeichnet.</li><li><strong>Foto:</strong> Schild am Teil und, falls vorhanden, an der Anlage.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Industrieautomation</li><li>Pneumatische Linearbewegung</li><li>Ventiltechnik in Druckluftkreisen</li><li>Instandhaltung von Zylindern und Magnetventilen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Gerätetyp, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Norgren-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Norgren-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür stehen DUSB-100/100 und 8020865?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist DUSB-100/100 als Cylinder und 8020865 als 3/2-Wege-Magnetventil (600 PSI) geführt. Öffentliche Kataloge beschreiben DUSB-100/100 als doppeltwirkenden Pneumatikzylinder mit 100 mm Bohrung und 100 mm Hub. Die genaue Ausführung folgt der vollen Nummer, nicht einer angenommenen Variante. IMI-Norgren-Nummern anderer Baureihen stehen auf der IMI-Norgren-Seite.",
+        "brand_faq_q4": "Welche Norgren-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Zylinder und Magnetventile mit den gelisteten Nummern. Nennen Sie die volle Nummer, nicht nur „Zylinder“ oder „Ventil“.",
+        "brand_faq_q5": "Reicht der Gerätetyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Bohrung, Hub und Ventilfunktion differieren. Geben Sie die Nummer vom physischen Teil an. IMI-Norgren-Teile mit anderen Codes bitte über die IMI-Norgren-Seite anfragen.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, das Anlagenschild. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Norgren ist eine Marke der britischen IMI-Gruppe für Pneumatik und Bewegungssteuerung. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Norgren spare parts | ABCspareparts",
+        "meta_description": "Norgren spare parts for pneumatics, including cylinder DUSB-100/100 and solenoid valve 8020865. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Norgren – spare parts for pneumatic cylinders and solenoid valves",
+        "brand_intro": "Norgren is a brand of the British IMI group for pneumatics and motion control. Public sources cite a 1925 founding and cylinders, valves and air preparation. This page lists Norgren-marked codes, including cylinder DUSB-100/100 and 3/2-way solenoid valve 8020865. IMI Norgren parts with other number series are on a separate page and are not repeated here.",
+        "brand_intro_p2": "Request cylinders and solenoid valves through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About Norgren",
+        "bx_about_text": "<p>Norgren is a brand of the British IMI group. Public sources cite a 1925 founding and pneumatic and motion-control products, including cylinders and solenoid valves. The exact spare part is identified by its part number, not by an assumed cylinder or valve variant. IMI Norgren parts with other number series are listed on a separate page; this page does not repeat those lists.</p><p>Listed enquiries include DUSB-100/100 (Cylinder) and 8020865 (SOLENOID VALVE 3/2-WAY-600PSI). Public industrial catalogues describe DUSB-100/100 as a double-acting pneumatic cylinder with 100 mm bore and 100 mm stroke. Send the full number from the part or the bill of materials.</p>",
+        "bx_products_title": "Norgren parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Pneumatic cylinders (e.g. DUSB-100/100 Cylinder)</li><li>3/2-way solenoid valves (e.g. 8020865 SOLENOID VALVE 3/2-WAY-600PSI)</li><li>Other pneumatic parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a Norgren enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. DUSB-100/100, 8020865).</li><li><strong>Device:</strong> cylinder or solenoid valve if known.</li><li><strong>Ratings:</strong> bore, stroke or valve function as marked.</li><li><strong>Photo:</strong> marking on the part and, if present, on the equipment.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Industrial automation</li><li>Pneumatic linear motion</li><li>Valve technology in compressed-air circuits</li><li>Maintenance of cylinders and solenoid valves</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Device type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Norgren spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and device context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Norgren parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What are DUSB-100/100 and 8020865?",
+        "brand_faq_a3": "Listed enquiries record DUSB-100/100 as Cylinder and 8020865 as a 3/2-way solenoid valve (600 PSI). Public catalogues describe DUSB-100/100 as a double-acting pneumatic cylinder with 100 mm bore and 100 mm stroke. The exact design follows the full number, not an assumed variant. IMI Norgren numbers from other series are on the IMI Norgren page.",
+        "brand_faq_q4": "Which Norgren parts are often requested?",
+        "brand_faq_a4": "Cylinders and solenoid valves with the listed numbers. Give the full number, not only “cylinder” or “valve”.",
+        "brand_faq_q5": "Is the device type enough without a part number?",
+        "brand_faq_a5": "Usually not, because bore, stroke and valve function differ. State the number from the physical part. For IMI Norgren parts with other codes, use the IMI Norgren page.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the equipment nameplate. Blurry photos without numbers help little.",
+        "bx_note": "Norgren is a brand of the British IMI group for pneumatics and motion control, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Norgren Ricambi | ABCspareparts",
+        "meta_description": "Norgren ricambi per pneumatica, tra cui cilindro DUSB-100/100 e elettrovalvola 8020865. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Norgren – ricambi per cilindri pneumatici ed elettrovalvole",
+        "brand_intro": "Norgren è un marchio del gruppo britannico IMI per pneumatica e controllo del movimento. Le fonti pubbliche citano la fondazione nel 1925 e cilindri, valvole e preparazione aria. Questa pagina elenca i codici contrassegnati Norgren, tra cui il cilindro DUSB-100/100 e l’elettrovalvola 3/2 8020865. I ricambi IMI Norgren con altre serie numeriche sono su una pagina distinta e non vengono ripetuti qui.",
+        "brand_intro_p2": "Richieda cilindri ed elettrovalvole tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è Norgren",
+        "bx_about_text": "<p>Norgren è un marchio del gruppo britannico IMI. Le fonti pubbliche citano la fondazione nel 1925 e prodotti per pneumatica e controllo del movimento, tra cui cilindri ed elettrovalvole. Il ricambio esatto si identifica con il numero di parte, non con una variante di cilindro o valvola ipotizzata. I ricambi IMI Norgren con altre serie numeriche sono su una pagina distinta; questa pagina non ne ripete gli elenchi.</p><p>Le richieste elencate riguardano DUSB-100/100 (Cylinder) e 8020865 (SOLENOID VALVE 3/2-WAY-600PSI). I cataloghi industriali pubblici descrivono DUSB-100/100 come cilindro pneumatico a doppio effetto con alesaggio 100 mm e corsa 100 mm. Invii il numero completo dal pezzo o dalla distinta.</p>",
+        "bx_products_title": "Ricambi Norgren richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Cilindri pneumatici (es. DUSB-100/100 Cylinder)</li><li>Elettrovalvole 3/2 (es. 8020865 SOLENOID VALVE 3/2-WAY-600PSI)</li><li>Altri pezzi pneumatici con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Norgren",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. DUSB-100/100, 8020865).</li><li><strong>Apparecchio:</strong> cilindro o elettrovalvola, se noto.</li><li><strong>Dati:</strong> alesaggio, corsa o funzione valvola come indicati.</li><li><strong>Foto:</strong> marcatura del pezzo e, se presente, sull’impianto.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Automazione industriale</li><li>Movimento lineare pneumatico</li><li>Tecnica delle valvole nei circuiti ad aria compressa</li><li>Manutenzione di cilindri ed elettrovalvole</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di apparecchio se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Norgren ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Norgren in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cosa sono DUSB-100/100 e 8020865?",
+        "brand_faq_a3": "Nelle richieste elencate DUSB-100/100 figura come Cylinder e 8020865 come elettrovalvola 3/2 (600 PSI). I cataloghi pubblici descrivono DUSB-100/100 come cilindro pneumatico a doppio effetto con alesaggio 100 mm e corsa 100 mm. L’esecuzione esatta segue il numero completo, non una variante ipotizzata. I numeri IMI Norgren di altre serie sono sulla pagina IMI Norgren.",
+        "brand_faq_q4": "Quali ricambi Norgren vengono chiesti di frequente?",
+        "brand_faq_a4": "Cilindri ed elettrovalvole con i numeri elencati. Indichi il numero completo, non solo «cilindro» o «valvola».",
+        "brand_faq_q5": "Basta il tipo di apparecchio senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché alesaggio, corsa e funzione valvola differiscono. Indichi il numero del pezzo fisico. Per i ricambi IMI Norgren con altri codici usi la pagina IMI Norgren.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, la targhetta dell’impianto. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Norgren è un marchio del gruppo britannico IMI per pneumatica e controllo del movimento, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Norgren Recambios | ABCspareparts",
+        "meta_description": "Norgren recambios de neumática, p. ej. cilindro DUSB-100/100 y electroválvula 8020865. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Norgren – recambios de cilindros neumáticos y electroválvulas",
+        "brand_intro": "Norgren es una marca del grupo británico IMI de neumática y control de movimiento. Las fuentes públicas citan la fundación en 1925 y cilindros, válvulas y preparación de aire. Esta página lista códigos marcados Norgren, entre ellos el cilindro DUSB-100/100 y la electroválvula 3/2 8020865. Los recambios IMI Norgren con otras series numéricas están en una página aparte y no se repiten aquí.",
+        "brand_intro_p2": "Solicite cilindros y electroválvulas a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre Norgren",
+        "bx_about_text": "<p>Norgren es una marca del grupo británico IMI. Las fuentes públicas citan la fundación en 1925 y productos de neumática y control de movimiento, incluidos cilindros y electroválvulas. El recambio exacto se identifica por el número de pieza, no por una variante de cilindro o válvula supuesta. Los recambios IMI Norgren con otras series numéricas están en una página aparte; esta página no repite esas listas.</p><p>Las solicitudes listadas cubren DUSB-100/100 (Cylinder) y 8020865 (SOLENOID VALVE 3/2-WAY-600PSI). Los catálogos industriales públicos describen DUSB-100/100 como cilindro neumático de doble efecto con diámetro de émbolo 100 mm y carrera 100 mm. Envíe el número completo de la pieza o de la lista de materiales.</p>",
+        "bx_products_title": "Recambios Norgren solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Cilindros neumáticos (p. ej. DUSB-100/100 Cylinder)</li><li>Electroválvulas 3/2 (p. ej. 8020865 SOLENOID VALVE 3/2-WAY-600PSI)</li><li>Otras piezas neumáticas con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud Norgren",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. DUSB-100/100, 8020865).</li><li><strong>Equipo:</strong> cilindro o electroválvula, si se conoce.</li><li><strong>Datos:</strong> diámetro, carrera o función de válvula según el marcado.</li><li><strong>Foto:</strong> marcado de la pieza y, si existe, en el equipo.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Automatización industrial</li><li>Movimiento lineal neumático</li><li>Técnica de válvulas en circuitos de aire comprimido</li><li>Mantenimiento de cilindros y electroválvulas</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de equipo si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Norgren a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Norgren en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué son DUSB-100/100 y 8020865?",
+        "brand_faq_a3": "En las solicitudes listadas, DUSB-100/100 figura como Cylinder y 8020865 como electroválvula 3/2 (600 PSI). Los catálogos públicos describen DUSB-100/100 como cilindro neumático de doble efecto con diámetro 100 mm y carrera 100 mm. El diseño exacto sigue el número completo, no una variante supuesta. Los números IMI Norgren de otras series están en la página IMI Norgren.",
+        "brand_faq_q4": "¿Qué recambios Norgren se solicitan con frecuencia?",
+        "brand_faq_a4": "Cilindros y electroválvulas con los números listados. Indique el número completo, no solo «cilindro» o «válvula».",
+        "brand_faq_q5": "¿Basta el tipo de equipo sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque diámetro, carrera y función de válvula difieren. Indique el número de la pieza física. Para recambios IMI Norgren con otros códigos use la página IMI Norgren.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, la placa del equipo. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Norgren es una marca del grupo británico IMI de neumática y control de movimiento, mencionada solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Norgren Pièces | ABCspareparts",
+        "meta_description": "Norgren pièces pour pneumatique, dont cylindre DUSB-100/100 et électrovanne 8020865. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Norgren – pièces pour cylindres pneumatiques et électrovannes",
+        "brand_intro": "Norgren est une marque du groupe britannique IMI pour la pneumatique et la commande de mouvement. Les sources publiques citent la fondation en 1925 ainsi que cylindres, vannes et préparation d’air. Cette page liste les codes marqués Norgren, dont le cylindre DUSB-100/100 et l’électrovanne 3/2 8020865. Les pièces IMI Norgren d’autres séries numériques figurent sur une page distincte et ne sont pas répétées ici.",
+        "brand_intro_p2": "Demandez cylindres et électrovannes via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de Norgren",
+        "bx_about_text": "<p>Norgren est une marque du groupe britannique IMI. Les sources publiques citent la fondation en 1925 et des produits de pneumatique et de commande de mouvement, dont cylindres et électrovannes. La pièce exacte s’identifie par son numéro, non par une variante de cylindre ou de vanne supposée. Les pièces IMI Norgren d’autres séries numériques figurent sur une page distincte ; cette page n’en répète pas les listes.</p><p>Les demandes listées concernent DUSB-100/100 (Cylinder) et 8020865 (SOLENOID VALVE 3/2-WAY-600PSI). Les catalogues industriels publics décrivent DUSB-100/100 comme cylindre pneumatique double effet d’alésage 100 mm et de course 100 mm. Envoyez le numéro complet de la pièce ou de la nomenclature.</p>",
+        "bx_products_title": "Pièces Norgren souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Cylindres pneumatiques (p. ex. DUSB-100/100 Cylinder)</li><li>Électrovannes 3/2 (p. ex. 8020865 SOLENOID VALVE 3/2-WAY-600PSI)</li><li>Autres pièces pneumatiques avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Norgren",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. DUSB-100/100, 8020865).</li><li><strong>Appareil :</strong> cylindre ou électrovanne, si connu.</li><li><strong>Caractéristiques :</strong> alésage, course ou fonction de vanne telles que marquées.</li><li><strong>Photo :</strong> marquage de la pièce et, s’il existe, sur l’installation.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Automatisation industrielle</li><li>Mouvement linéaire pneumatique</li><li>Technique des vannes dans les circuits d’air comprimé</li><li>Maintenance des cylindres et électrovannes</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type d’appareil si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Norgren à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Norgren en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désignent DUSB-100/100 et 8020865 ?",
+        "brand_faq_a3": "Dans les demandes listées, DUSB-100/100 figure comme Cylinder et 8020865 comme électrovanne 3/2 (600 PSI). Les catalogues publics décrivent DUSB-100/100 comme cylindre pneumatique double effet d’alésage 100 mm et de course 100 mm. L’exécution exacte suit le numéro complet, non une variante supposée. Les numéros IMI Norgren d’autres séries figurent sur la page IMI Norgren.",
+        "brand_faq_q4": "Quelles pièces Norgren sont souvent demandées ?",
+        "brand_faq_a4": "Cylindres et électrovannes avec les numéros listés. Indiquez le numéro complet, pas seulement « cylindre » ou « vanne ».",
+        "brand_faq_q5": "Le type d’appareil suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car alésage, course et fonction de vanne diffèrent. Indiquez le numéro de la pièce physique. Pour les pièces IMI Norgren d’autres codes, utilisez la page IMI Norgren.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, la plaque de l’installation. Des photos floues sans numéros aident peu.",
+        "bx_note": "Norgren est une marque du groupe britannique IMI pour la pneumatique et la commande de mouvement, citée uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
   }
 }
