@@ -1,6 +1,6 @@
 {
   "source": "erp-priced-items.tsv",
-  "imported": "2026-12-09",
+  "imported": "2026-12-10",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -450,6 +450,16 @@
         {
           "part_number": "0006346470",
           "description": "Caterpillar 0006346470Abstandshalter"
+        }
+      ]
+    },
+    {
+      "brand": "CEMBRE",
+      "brand_slug": "cembre",
+      "parts": [
+        {
+          "part_number": "6003137",
+          "description": "Kolben und Zylinder Kit für CEMBRE NR-11P"
         }
       ]
     },
@@ -2104,6 +2114,16 @@
         {
           "part_number": "A9029",
           "description": "Andruckrollen-Kit 2 Fuer L-Spe ndek.100mm"
+        }
+      ]
+    },
+    {
+      "brand": "OILQUICK",
+      "brand_slug": "oilquick",
+      "parts": [
+        {
+          "part_number": "4113605F",
+          "description": "65112080 Ergänzungssatz OQ70-90 ½“ bestehend aus Schott. Stecker, Mutter und O-Ring kpl"
         }
       ]
     },

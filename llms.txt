@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-178 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302301 part references.
+180 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302303 part references.
 
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
@@ -47,6 +47,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [BÜRKERT](https://abcspareparts.eu/marche/burkert.html): 20093082, 688424, 693163, 693176 (+3 more)
 - [CAREL](https://abcspareparts.eu/marche/carel.html): IRDRV10000, UCHBP000X0200, UCHCONP010
 - [Caterpillar](https://abcspareparts.eu/marche/caterpillar.html): 0002019985, 0006191646, 0006346470
+- [CEMBRE](https://abcspareparts.eu/marche/cembre.html): 6003137
 - [CIEMME](https://abcspareparts.eu/marche/ciemme.html): 974400110000
 - [CISCO](https://abcspareparts.eu/marche/cisco.html): ABC04016
 - [Cognex](https://abcspareparts.eu/marche/cognex.html): DataMan 300 – 10.3mm Liquid Lens Kit, DMR-363X-1000
@@ -131,6 +132,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [NIVUS](https://abcspareparts.eu/marche/nivus.html): NF7-5S1E1A001, OCF-02W0ACE, ZUB0NFW0IP68
 - [Norgren](https://abcspareparts.eu/marche/norgren.html): 8020865, DUSB-100/100
 - [NOVEXX](https://abcspareparts.eu/marche/novexx.html): A101972, A101974, A4895, A9029
+- [OILQUICK](https://abcspareparts.eu/marche/oilquick.html): 4113605F
 - [Omec](https://abcspareparts.eu/marche/omec.html): AA34222022T001-C, AA34222051T001-C
 - [PALAZZANI](https://abcspareparts.eu/marche/palazzani.html): 0014140082, 0014140085, 0050120247, 0053070049 (+1 more)
 - [Parker](https://abcspareparts.eu/marche/parker.html): A36LB2126
@@ -1428,6 +1430,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Caterpillar 0002019985](https://abcspareparts.eu/marche/caterpillar.html#quote=0002019985) — Caterpillar 0002019985Außenspiegel
 - [Caterpillar 0006191646](https://abcspareparts.eu/marche/caterpillar.html#quote=0006191646) — Caterpillar 0006191646LED-Nebelschlussleuchte
 - [Caterpillar 0006346470](https://abcspareparts.eu/marche/caterpillar.html#quote=0006346470) — Caterpillar 0006346470Abstandshalter
+- [CEMBRE 6003137](https://abcspareparts.eu/marche/cembre.html#quote=6003137) — Kolben und Zylinder Kit für CEMBRE NR-11P
 - [CIEMME 974400110000](https://abcspareparts.eu/marche/ciemme.html#quote=974400110000) — Deckeldichtung für K10 - EPDM- Durchmesser - 200 mmZolltarifnummer : 40169300
 - [CISCO ABC04016](https://abcspareparts.eu/marche/cisco.html#quote=ABC04016) — Cornetta per Cisco SPA504G (Serie SPA 500)
 - [Cognex DataMan 300 – 10.3mm Liquid Lens Kit](https://abcspareparts.eu/marche/cognex.html#quote=DataMan%20300%20%E2%80%93%2010.3mm%20Liquid%20Lens%20Kit) — Liquid lens kit
@@ -1744,6 +1747,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [NOVEXX A101974](https://abcspareparts.eu/marche/novexx.html#quote=A101974) — Label Sensor (with Cable)
 - [NOVEXX A4895](https://abcspareparts.eu/marche/novexx.html#quote=A4895) — NOVEXX A4895Ersatzteil Stativ H+V Spindel-,verstellung L = 390/1500 mm
 - [NOVEXX A9029](https://abcspareparts.eu/marche/novexx.html#quote=A9029) — Andruckrollen-Kit 2 Fuer L-Spe ndek.100mm
+- [OILQUICK 4113605F](https://abcspareparts.eu/marche/oilquick.html#quote=4113605F) — 65112080 Ergänzungssatz OQ70-90 ½“ bestehend aus Schott. Stecker, Mutter und O-Ring kpl
 - [Omec AA34222022T001-C](https://abcspareparts.eu/marche/omec.html#quote=AA34222022T001-C) — OMT1-IE3 90L2 2,2kW 230/400V 50Hz V1Iso F-B / IP55 / PTC150°C / Shaft 24j6 / 165x130j6x200 / Ral 7031 / Fixed with circ…
 - [Omec AA34222051T001-C](https://abcspareparts.eu/marche/omec.html#quote=AA34222051T001-C) — OMT1-IE3 90L2 2,2kW 400/690V 50Hz B3 Iso F-B / IP55 / PTC150°C / Shaft 24j6 / Ral 7031 / Fixed with circlip
 - [PALAZZANI 0014140082](https://abcspareparts.eu/marche/palazzani.html#quote=0014140082) — AIR FILTER
@@ -2148,8 +2152,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 Indexable URLs only (no `?part=` / `?lang=` variants — those are client-side UX):
 
 - [Sitemap index](https://abcspareparts.eu/sitemap-index.xml)
-- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 178 high-priority brand URLs
-- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11798 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
+- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 180 high-priority brand URLs
+- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11796 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
 - [Success stories](https://abcspareparts.eu/sitemap-cases.xml)
 - [MVP part pages](https://abcspareparts.eu/sitemap-parts.xml) — dedicated `/parts/{brand}/{code}` URLs
 - [Core pages](https://abcspareparts.eu/sitemap.xml)
