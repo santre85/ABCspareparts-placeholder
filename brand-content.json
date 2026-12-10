@@ -42071,5 +42071,573 @@
         "bx_note": "Norgren est une marque du groupe britannique IMI pour la pneumatique et la commande de mouvement, citée uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
       }
     }
+  },
+  "dungs": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "kromschroder",
+      "honeywell",
+      "siemens",
+      "weishaupt"
+    ],
+    "related_labels": {
+      "kromschroder": "Kromschroder",
+      "honeywell": "Honeywell",
+      "siemens": "Siemens",
+      "weishaupt": "Weishaupt"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/dungs.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/dungs.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/dungs.html#brand",
+          "name": "DUNGS"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/dungs.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/dungs.html#brand"
+          },
+          "name": "DUNGS"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/dungs.html#service",
+          "name": "Beschaffung von DUNGS Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/dungs.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "DUNGS Ersatzteile | ABCspareparts",
+        "meta_description": "DUNGS Ersatzteile für Doppelmagnetventile DMV-DLE, u. a. 224925 (DMV-DLE 5065/11). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "DUNGS – Ersatzteile für Gasventile und Brennertechnik",
+        "brand_intro": "DUNGS ist ein deutscher Hersteller von Sicherheits- und Regeltechnik für Heizung und Prozesswärme. Öffentliche Angaben nennen die Gründung 1945 sowie Gasdruckregler, Magnetventile, Doppelmagnetventile, Multifunktionsarmaturen MultiBloc, Gas- und Luftdruckwächter, Dichtheitskontrollsysteme und Feuerungsautomaten. Das gelistete Teil 224925 ist als Doppelmagnetventil DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in geführt. Diese Seite betrifft Gasventile und Brennertechnik, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Gasventile und Brennerkomponenten über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über DUNGS",
+        "bx_about_text": "<p>DUNGS ist ein deutscher Hersteller. Öffentliche Quellen nennen Sicherheits- und Regeltechnik für Heizung und Prozesswärme, darunter Gasdruckregler, Magnetventile, Doppelmagnetventile, Multifunktionsarmaturen MultiBloc, Gas- und Luftdruckwächter, Dichtheitskontrollsysteme und Feuerungsautomaten. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Nennweite oder Spulenspannung. Diese Seite betrifft Gasventile und Brennertechnik, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen 224925 als Doppelmagnetventil DMV-DLE 5065/11, AC 220-240 V, IP 54, Plug-in. Öffentliche Typentabellen führen DMV-DLE 5065/11 in der Baureihe DMV-DLE/11: zwei stromlos geschlossene Magnetventile in einem Gehäuse; V1 schnell öffnend und schließend, V2 langsam öffnend und schnell schließend; Nennweite DN 65. Für die Baureihe ist ein max. Betriebsdruck von 500 mbar angegeben. Die genaue Ausführung folgt der vollen Nummer vom Teil, nicht einer angenommenen Flansch- oder Anschlussvariante.</p>",
+        "bx_products_title": "DUNGS-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Doppelmagnetventile DMV-DLE/11 (z. B. 224925 DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in)</li><li>Weitere Gasventile, Druckregler, Druckwächter und MultiBloc-Teile mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei DUNGS-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. 224925) sowie Typ DMV-DLE 5065/11, falls am Schild.</li><li><strong>Elektrik:</strong> Spulenspannung und Schutzart so wie gekennzeichnet (gelistet: AC 220-240 V, IP 54).</li><li><strong>Anschluss:</strong> Nennweite, Flansch oder Plug-in so wie am Teil angegeben.</li><li><strong>Foto:</strong> Schild am Ventil und, falls vorhanden, an der Gasstrecke.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Industrie- und Gewerbebrenner</li><li>Prozesswärme und Heizungsanlagen</li><li>Gasstrecken mit doppelter Absperrung</li><li>Instandhaltung von Gasventilen und Brennerkomponenten</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Ventiltyp oder Anlage, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich DUNGS-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts DUNGS-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die DUNGS-Nummer 224925?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 224925 als Doppelmagnetventil DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in geführt. Öffentliche Typentabellen ordnen DMV-DLE 5065/11 der Baureihe DMV-DLE/11 zu (zwei stromlos geschlossene Ventile, V2 langsam öffnend, DN 65). Die genaue Ausführung folgt der vollen Nummer, nicht einer angenommenen Flansch- oder Spulenvariante.",
+        "brand_faq_q4": "Welche DUNGS-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Doppelmagnetventile der Baureihe DMV-DLE/11 sowie weitere Gasventile und Brennerkomponenten. Nennen Sie die volle Nummer, nicht nur „Gasventil“ oder „DMV“.",
+        "brand_faq_q5": "Reicht der Ventiltyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Nennweite, Spannung und Anschluss je nach Typ (z. B. DMV-DLE 5065/11) differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Gasventile und Brennertechnik, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Ventil und, wenn vorhanden, Typ, Spannung und Schutzart. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "DUNGS ist eine Marke für Sicherheits- und Regeltechnik in Heizung und Prozesswärme (Deutschland), einschließlich Doppelmagnetventile DMV-DLE/11 und Multifunktionsarmaturen MultiBloc. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "DUNGS spare parts | ABCspareparts",
+        "meta_description": "DUNGS spare parts for DMV-DLE double solenoid valves, including 224925 (DMV-DLE 5065/11). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "DUNGS – spare parts for gas valves and burner technology",
+        "brand_intro": "DUNGS is a German manufacturer of safety and control technology for heating and process heat. Public sources cite a 1945 founding and gas pressure regulators, solenoid valves, double solenoid valves, MultiBloc multifunctional gas controls, gas and air pressure switches, valve proving systems and automatic burner controls. Listed part 224925 is recorded as double solenoid valve DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in. This page covers gas valves and burner technology, not a full product catalogue.",
+        "brand_intro_p2": "Request gas valves and burner components through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About DUNGS",
+        "bx_about_text": "<p>DUNGS is a German manufacturer. Public sources cite safety and control technology for heating and process heat, including gas pressure regulators, solenoid valves, double solenoid valves, MultiBloc multifunctional gas controls, gas and air pressure switches, valve proving systems and automatic burner controls. The exact spare part is identified by its part number, not by an assumed size or coil voltage. This page covers gas valves and burner technology, not a full stock list.</p><p>Listed enquiries include 224925 as double solenoid valve DMV-DLE 5065/11, AC 220-240 V, IP 54, Plug-in. Public type tables place DMV-DLE 5065/11 in the DMV-DLE/11 series: two normally closed solenoid valves in one housing; V1 fast opening and closing, V2 slow opening and fast closing; nominal size DN 65. The series is stated at a maximum operating pressure of 500 mbar. The exact design follows the full number on the part, not an assumed flange or connection variant.</p>",
+        "bx_products_title": "DUNGS parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>DMV-DLE/11 double solenoid valves (e.g. 224925 DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in)</li><li>Other gas valves, pressure regulators, pressure switches and MultiBloc parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a DUNGS enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. 224925) and type DMV-DLE 5065/11 if marked.</li><li><strong>Electrics:</strong> coil voltage and enclosure rating as marked (listed: AC 220-240 V, IP 54).</li><li><strong>Connection:</strong> size, flange or plug-in as marked on the part.</li><li><strong>Photo:</strong> marking on the valve and, if present, on the gas train.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Industrial and commercial burners</li><li>Process heat and heating plant</li><li>Gas trains with dual shut-off</li><li>Maintenance of gas valves and burner components</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Valve type or equipment if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request DUNGS spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship DUNGS parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is DUNGS part 224925?",
+        "brand_faq_a3": "Listed enquiries record 224925 as double solenoid valve DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in. Public type tables place DMV-DLE 5065/11 in the DMV-DLE/11 series (two normally closed valves, V2 slow opening, DN 65). The exact design follows the full number, not an assumed flange or coil variant.",
+        "brand_faq_q4": "Which DUNGS parts are often requested?",
+        "brand_faq_a4": "DMV-DLE/11 double solenoid valves and other gas-valve and burner components. Give the full number, not only “gas valve” or “DMV”.",
+        "brand_faq_q5": "Is the valve type enough without a part number?",
+        "brand_faq_a5": "Usually not, because size, voltage and connection differ by type (e.g. DMV-DLE 5065/11). State the number from the physical part. This page covers gas valves and burner technology, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the valve and, if present, type, voltage and enclosure rating. Blurry photos without numbers help little.",
+        "bx_note": "DUNGS is a name for safety and control technology in heating and process heat (Germany), including DMV-DLE/11 double solenoid valves and MultiBloc multifunctional gas controls, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "DUNGS Ricambi | ABCspareparts",
+        "meta_description": "DUNGS ricambi per elettrovalvole doppie DMV-DLE, tra cui 224925 (DMV-DLE 5065/11). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "DUNGS – ricambi per valvole gas e tecnica dei bruciatori",
+        "brand_intro": "DUNGS è un produttore tedesco di tecnica di sicurezza e regolazione per riscaldamento e calore di processo. Le fonti pubbliche citano la fondazione nel 1945 e regolatori di pressione gas, elettrovalvole, elettrovalvole doppie, comandi gas multifunzione MultiBloc, pressostati gas e aria, sistemi di controllo di tenuta e apparecchi automatici di bruciatore. Il ricambio elencato 224925 figura come elettrovalvola doppia DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in. Questa pagina riguarda valvole gas e tecnica dei bruciatori, non un catalogo completo.",
+        "brand_intro_p2": "Richieda valvole gas e componenti bruciatore tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è DUNGS",
+        "bx_about_text": "<p>DUNGS è un produttore tedesco. Le fonti pubbliche citano tecnica di sicurezza e regolazione per riscaldamento e calore di processo, tra cui regolatori di pressione gas, elettrovalvole, elettrovalvole doppie, comandi gas multifunzione MultiBloc, pressostati gas e aria, sistemi di controllo di tenuta e apparecchi automatici di bruciatore. Il ricambio esatto si identifica con il numero di parte, non con una DN o una tensione bobina ipotizzate. Questa pagina riguarda valvole gas e tecnica dei bruciatori, non un elenco completo di magazzino.</p><p>Le richieste elencate riguardano 224925 come elettrovalvola doppia DMV-DLE 5065/11, AC 220-240 V, IP 54, Plug-in. Le tabelle tipo pubbliche collocano DMV-DLE 5065/11 nella serie DMV-DLE/11: due elettrovalvole normalmente chiuse in un unico corpo; V1 ad apertura e chiusura rapide, V2 ad apertura lenta e chiusura rapida; DN 65. Per la serie è indicata una pressione di esercizio max. di 500 mbar. L’esecuzione esatta segue il numero completo sul pezzo, non una variante di flangia o di collegamento ipotizzata.</p>",
+        "bx_products_title": "Ricambi DUNGS richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Elettrovalvole doppie DMV-DLE/11 (es. 224925 DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in)</li><li>Altre valvole gas, regolatori, pressostati e pezzi MultiBloc con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta DUNGS",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. 224925) e tipo DMV-DLE 5065/11 se indicato.</li><li><strong>Elettrica:</strong> tensione bobina e grado di protezione come indicati (elenco: AC 220-240 V, IP 54).</li><li><strong>Collegamento:</strong> DN, flangia o Plug-in come sul pezzo.</li><li><strong>Foto:</strong> marcatura della valvola e, se presente, sulla rampa gas.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Bruciatori industriali e commerciali</li><li>Calore di processo e impianti di riscaldamento</li><li>Rampe gas con doppia intercettazione</li><li>Manutenzione di valvole gas e componenti bruciatore</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di valvola o impianto se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi DUNGS ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi DUNGS in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice DUNGS 224925?",
+        "brand_faq_a3": "Nelle richieste elencate 224925 figura come elettrovalvola doppia DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in. Le tabelle tipo pubbliche collocano DMV-DLE 5065/11 nella serie DMV-DLE/11 (due valvole normalmente chiuse, V2 ad apertura lenta, DN 65). L’esecuzione esatta segue il numero completo, non una variante di flangia o bobina ipotizzata.",
+        "brand_faq_q4": "Quali ricambi DUNGS vengono chiesti di frequente?",
+        "brand_faq_a4": "Elettrovalvole doppie della serie DMV-DLE/11 e altri componenti gas e bruciatore. Indichi il numero completo, non solo «valvola gas» o «DMV».",
+        "brand_faq_q5": "Basta il tipo di valvola senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché DN, tensione e collegamento differiscono per tipo (es. DMV-DLE 5065/11). Indichi il numero del pezzo fisico. Questa pagina riguarda valvole gas e tecnica dei bruciatori, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sulla valvola e, se presente, tipo, tensione e grado di protezione. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "DUNGS è un nome di tecnica di sicurezza e regolazione per riscaldamento e calore di processo (Germania), comprese le elettrovalvole doppie DMV-DLE/11 e i comandi MultiBloc, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "DUNGS Recambios | ABCspareparts",
+        "meta_description": "DUNGS recambios de electroválvulas dobles DMV-DLE, p. ej. 224925 (DMV-DLE 5065/11). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "DUNGS – recambios de válvulas de gas y técnica de quemadores",
+        "brand_intro": "DUNGS es un fabricante alemán de técnica de seguridad y regulación para calefacción y calor de proceso. Las fuentes públicas citan la fundación en 1945 y reguladores de presión de gas, electroválvulas, electroválvulas dobles, mandos de gas multifunción MultiBloc, presostatos de gas y aire, sistemas de control de estanqueidad y autómatas de quemador. El recambio listado 224925 figura como electroválvula doble DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in. Esta página cubre válvulas de gas y técnica de quemadores, no un catálogo completo.",
+        "brand_intro_p2": "Solicite válvulas de gas y componentes de quemador a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre DUNGS",
+        "bx_about_text": "<p>DUNGS es un fabricante alemán. Las fuentes públicas citan técnica de seguridad y regulación para calefacción y calor de proceso, incluidos reguladores de presión de gas, electroválvulas, electroválvulas dobles, mandos de gas multifunción MultiBloc, presostatos de gas y aire, sistemas de control de estanqueidad y autómatas de quemador. El recambio exacto se identifica por el número de pieza, no por un DN o una tensión de bobina supuestos. Esta página cubre válvulas de gas y técnica de quemadores, no un listado completo de stock.</p><p>Las solicitudes listadas cubren 224925 como electroválvula doble DMV-DLE 5065/11, AC 220-240 V, IP 54, Plug-in. Las tablas de tipo públicas sitúan DMV-DLE 5065/11 en la serie DMV-DLE/11: dos electroválvulas normalmente cerradas en un solo cuerpo; V1 de apertura y cierre rápidos, V2 de apertura lenta y cierre rápido; DN 65. Para la serie se indica una presión de servicio máx. de 500 mbar. El diseño exacto sigue el número completo de la pieza, no una variante de brida o conexión supuesta.</p>",
+        "bx_products_title": "Recambios DUNGS solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Electroválvulas dobles DMV-DLE/11 (p. ej. 224925 DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in)</li><li>Otras válvulas de gas, reguladores, presostatos y piezas MultiBloc con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud DUNGS",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. 224925) y tipo DMV-DLE 5065/11 si está marcado.</li><li><strong>Eléctrica:</strong> tensión de bobina y grado de protección según el marcado (listado: AC 220-240 V, IP 54).</li><li><strong>Conexión:</strong> DN, brida o Plug-in según la pieza.</li><li><strong>Foto:</strong> marcado de la válvula y, si existe, en la rampa de gas.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Quemadores industriales y comerciales</li><li>Calor de proceso e instalaciones de calefacción</li><li>Rampas de gas con doble cierre</li><li>Mantenimiento de válvulas de gas y componentes de quemador</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de válvula o equipo si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios DUNGS a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas DUNGS en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código DUNGS 224925?",
+        "brand_faq_a3": "En las solicitudes listadas, 224925 figura como electroválvula doble DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in. Las tablas de tipo públicas sitúan DMV-DLE 5065/11 en la serie DMV-DLE/11 (dos válvulas normalmente cerradas, V2 de apertura lenta, DN 65). El diseño exacto sigue el número completo, no una variante de brida o bobina supuesta.",
+        "brand_faq_q4": "¿Qué recambios DUNGS se solicitan con frecuencia?",
+        "brand_faq_a4": "Electroválvulas dobles de la serie DMV-DLE/11 y otros componentes de gas y quemador. Indique el número completo, no solo «válvula de gas» o «DMV».",
+        "brand_faq_q5": "¿Basta el tipo de válvula sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque DN, tensión y conexión varían según el tipo (p. ej. DMV-DLE 5065/11). Indique el número de la pieza física. Esta página cubre válvulas de gas y técnica de quemadores, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la válvula y, si existe, tipo, tensión y grado de protección. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "DUNGS es un nombre de técnica de seguridad y regulación para calefacción y calor de proceso (Alemania), incluidas las electroválvulas dobles DMV-DLE/11 y los mandos MultiBloc, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "DUNGS Pièces | ABCspareparts",
+        "meta_description": "DUNGS pièces pour électrovannes doubles DMV-DLE, dont 224925 (DMV-DLE 5065/11). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "DUNGS – pièces pour vannes gaz et technique des brûleurs",
+        "brand_intro": "DUNGS est un fabricant allemand de technique de sécurité et de régulation pour le chauffage et la chaleur de process. Les sources publiques citent la fondation en 1945 ainsi que régulateurs de pression gaz, électrovannes, électrovannes doubles, commandes gaz multifonction MultiBloc, pressostats gaz et air, systèmes de contrôle d’étanchéité et automates de brûleur. La pièce listée 224925 figure comme électrovanne double DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in. Cette page concerne les vannes gaz et la technique des brûleurs, non un catalogue complet.",
+        "brand_intro_p2": "Demandez vannes gaz et composants de brûleur via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de DUNGS",
+        "bx_about_text": "<p>DUNGS est un fabricant allemand. Les sources publiques citent la technique de sécurité et de régulation pour le chauffage et la chaleur de process, dont régulateurs de pression gaz, électrovannes, électrovannes doubles, commandes gaz multifonction MultiBloc, pressostats gaz et air, systèmes de contrôle d’étanchéité et automates de brûleur. La pièce exacte s’identifie par son numéro, non par un DN ou une tension de bobine supposés. Cette page concerne les vannes gaz et la technique des brûleurs, non une liste complète de stock.</p><p>Les demandes listées concernent 224925 comme électrovanne double DMV-DLE 5065/11, AC 220-240 V, IP 54, Plug-in. Les tableaux de types publics placent DMV-DLE 5065/11 dans la série DMV-DLE/11 : deux électrovannes normalement fermées dans un même corps ; V1 à ouverture et fermeture rapides, V2 à ouverture lente et fermeture rapide ; DN 65. Pour la série, une pression de service max. de 500 mbar est indiquée. L’exécution exacte suit le numéro complet sur la pièce, non une variante de bride ou de raccordement supposée.</p>",
+        "bx_products_title": "Pièces DUNGS souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Électrovannes doubles DMV-DLE/11 (p. ex. 224925 DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in)</li><li>Autres vannes gaz, régulateurs, pressostats et pièces MultiBloc avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande DUNGS",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. 224925) et type DMV-DLE 5065/11 s’il est marqué.</li><li><strong>Électricité :</strong> tension de bobine et indice de protection tels que marqués (listé : AC 220-240 V, IP 54).</li><li><strong>Raccordement :</strong> DN, bride ou Plug-in tels que sur la pièce.</li><li><strong>Photo :</strong> marquage de la vanne et, s’il existe, sur la rampe gaz.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Brûleurs industriels et commerciaux</li><li>Chaleur de process et installations de chauffage</li><li>Rampes gaz à double sectionnement</li><li>Maintenance des vannes gaz et composants de brûleur</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type de vanne ou installation si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces DUNGS à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces DUNGS en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne le code DUNGS 224925 ?",
+        "brand_faq_a3": "Dans les demandes listées, 224925 figure comme électrovanne double DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in. Les tableaux de types publics placent DMV-DLE 5065/11 dans la série DMV-DLE/11 (deux vannes normalement fermées, V2 à ouverture lente, DN 65). L’exécution exacte suit le numéro complet, non une variante de bride ou de bobine supposée.",
+        "brand_faq_q4": "Quelles pièces DUNGS sont souvent demandées ?",
+        "brand_faq_a4": "Électrovannes doubles de la série DMV-DLE/11 et autres composants gaz et brûleur. Indiquez le numéro complet, pas seulement « vanne gaz » ou « DMV ».",
+        "brand_faq_q5": "Le type de vanne suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car DN, tension et raccordement diffèrent selon le type (p. ex. DMV-DLE 5065/11). Indiquez le numéro de la pièce physique. Cette page concerne les vannes gaz et la technique des brûleurs, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la vanne et, s’il existe, type, tension et indice de protection. Des photos floues sans numéros aident peu.",
+        "bx_note": "DUNGS est un nom de technique de sécurité et de régulation pour le chauffage et la chaleur de process (Allemagne), dont les électrovannes doubles DMV-DLE/11 et les commandes MultiBloc, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "kacon": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "omron",
+      "schmersal",
+      "telemecanique",
+      "honeywell"
+    ],
+    "related_labels": {
+      "omron": "Omron",
+      "schmersal": "Schmersal",
+      "telemecanique": "Telemecanique",
+      "honeywell": "Honeywell"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/kacon.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/kacon.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/kacon.html#brand",
+          "name": "Kacon"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/kacon.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/kacon.html#brand"
+          },
+          "name": "Kacon"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/kacon.html#service",
+          "name": "Beschaffung von Kacon Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/kacon.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Kacon Ersatzteile | ABCspareparts",
+        "meta_description": "Kacon Ersatzteile für Endschalter, u. a. ZXL-726 mit verstellbarem Gummirollenhebel. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Kacon – Ersatzteile für Endschalter und industrielle Schaltgeräte",
+        "brand_intro": "Kacon (Korea Auto Controls) ist ein südkoreanischer Hersteller von industriellen Schalt- und Steuerkomponenten. Öffentliche Angaben nennen die Gründung 1955 sowie Endschalter, Steuerschalter, Fußschalter, Relais, Taster und Mikroschalter. Das gelistete Teil ZXL-726 ist als Limit switch (Endschalter) geführt. Diese Seite betrifft Schaltgeräte, nicht eine vollständige Katalogliste.",
+        "brand_intro_p2": "Endschalter und Schaltgeräte über ABCspareparts anfragen: Nummer vom Schild angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über Kacon",
+        "bx_about_text": "<p>Kacon (Korea Auto Controls) ist ein südkoreanischer Hersteller. Öffentliche Quellen nennen industrielle Steuerkomponenten, darunter Endschalter, Steuerschalter, Fußschalter, Relais, Taster und Mikroschalter. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Hebel- oder Kontaktvariante. Diese Seite betrifft Schaltgeräte, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen ZXL-726 als Endschalter (Limit switch). Öffentliche Industriekataloge beschreiben ZXL-726 als Endschalter mit verstellbarem Gummirollenhebel Ø 50 mm, 1 Schließer + 1 Öffner in Schnappschaltung, Druckgussgehäuse und Schutzart IP67. Einige Kataloge führen denselben Betätigertyp unter der späteren Bezeichnung KXL-726 (ZXL-726 als frühere Markierung). Die genaue Ausführung folgt der Nummer am Teil, nicht einer angenommenen KXL-Variante.</p>",
+        "bx_products_title": "Kacon-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Endschalter mit verstellbarem Gummirollenhebel (z. B. ZXL-726 Limit switch)</li><li>Weitere Endschalter, Relais, Steuerschalter und Fußschalter mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei Kacon-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. ZXL-726), auch wenn ein Katalog KXL-726 nennt.</li><li><strong>Betätiger:</strong> Hebel, Rolle oder Stößel so wie am Gerät gekennzeichnet.</li><li><strong>Kontakte:</strong> Schließer/Öffner und Schaltverhalten so wie angegeben.</li><li><strong>Foto:</strong> Schild am Schalter und, falls vorhanden, an der Maschine.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Positionserfassung an Maschinen</li><li>Industrieautomation und Steuerungen</li><li>Schaltgeräte in Schaltschränken</li><li>Instandhaltung von Endschaltern und Relais</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Gerätetyp, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Kacon-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Kacon-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die Kacon-Nummer ZXL-726?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist ZXL-726 als Limit switch (Endschalter) geführt. Öffentliche Kataloge beschreiben einen verstellbaren Gummirollenhebel Ø 50 mm, 1 Schließer + 1 Öffner (Schnappschaltung), Druckgussgehäuse und IP67. Einige Kataloge nennen denselben Betätigertyp als KXL-726 (ZXL-726 als frühere Markierung). Die genaue Ausführung folgt der Nummer am Teil, nicht einer angenommenen KXL-Variante.",
+        "brand_faq_q4": "Welche Kacon-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Endschalter mit den gelisteten Nummern sowie Relais, Steuerschalter und Fußschalter. Nennen Sie die volle Nummer, nicht nur „Endschalter“ oder „ZXL“.",
+        "brand_faq_q5": "Reicht der Schaltertyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Hebel, Kontakte und Gehäuse je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an, auch wenn ein Katalog KXL statt ZXL schreibt. Diese Seite betrifft Schaltgeräte, nicht eine vollständige Katalogliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Schalter und, wenn vorhanden, Hebeltyp und Kontaktangabe. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Kacon (Korea Auto Controls) ist eine Marke für industrielle Schalt- und Steuerkomponenten (Südkorea), einschließlich Endschalter und Relais. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Kacon spare parts | ABCspareparts",
+        "meta_description": "Kacon spare parts for limit switches, including ZXL-726 (adjustable rubber roller lever). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Kacon – spare parts for limit switches and industrial control devices",
+        "brand_intro": "Kacon (Korea Auto Controls) is a South Korean manufacturer of industrial switching and control components. Public sources cite a 1955 founding and limit switches, control switches, foot switches, relays, push buttons and micro switches. Listed part ZXL-726 is recorded as a limit switch. This page covers switching devices, not a full catalogue.",
+        "brand_intro_p2": "Request limit switches and switching devices through ABCspareparts: quote the number from the marking, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About Kacon",
+        "bx_about_text": "<p>Kacon (Korea Auto Controls) is a South Korean manufacturer. Public sources cite industrial control components, including limit switches, control switches, foot switches, relays, push buttons and micro switches. The exact spare part is identified by its part number, not by an assumed lever or contact variant. This page covers switching devices, not a full stock list.</p><p>Listed enquiries include ZXL-726 as a limit switch. Public industrial catalogues describe ZXL-726 as a limit switch with an adjustable Ø 50 mm rubber roller lever, 1 NO + 1 NC snap action, die-cast housing and IP67. Some catalogues list the same actuator type under the later designation KXL-726 (ZXL-726 as a former marking). The exact design follows the number on the part, not an assumed KXL variant.</p>",
+        "bx_products_title": "Kacon parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Limit switches with adjustable rubber roller lever (e.g. ZXL-726 Limit switch)</li><li>Other limit switches, relays, control switches and foot switches with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a Kacon enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. ZXL-726), even if a catalogue says KXL-726.</li><li><strong>Actuator:</strong> lever, roller or plunger as marked on the device.</li><li><strong>Contacts:</strong> NO/NC and switching action as stated.</li><li><strong>Photo:</strong> marking on the switch and, if present, on the machine.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Position sensing on machinery</li><li>Industrial automation and control</li><li>Switchgear in control cabinets</li><li>Maintenance of limit switches and relays</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Device type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Kacon spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Kacon parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is Kacon part ZXL-726?",
+        "brand_faq_a3": "Listed enquiries record ZXL-726 as a limit switch. Public catalogues describe an adjustable Ø 50 mm rubber roller lever, 1 NO + 1 NC snap action, die-cast housing and IP67. Some catalogues list the same actuator type as KXL-726 (ZXL-726 as a former marking). The exact design follows the number on the part, not an assumed KXL variant.",
+        "brand_faq_q4": "Which Kacon parts are often requested?",
+        "brand_faq_a4": "Limit switches with the listed numbers, plus relays, control switches and foot switches. Give the full number, not only “limit switch” or “ZXL”.",
+        "brand_faq_q5": "Is the switch type enough without a part number?",
+        "brand_faq_a5": "Usually not, because lever, contacts and housing differ by number. State the number from the physical part, even if a catalogue writes KXL instead of ZXL. This page covers switching devices, not a full catalogue.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the switch and, if present, actuator type and contact marking. Blurry photos without numbers help little.",
+        "bx_note": "Kacon (Korea Auto Controls) is a name for industrial switching and control components (South Korea), including limit switches and relays, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Kacon Ricambi | ABCspareparts",
+        "meta_description": "Kacon ricambi per finecorsa, tra cui ZXL-726 (leva a rullo in gomma regolabile). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Kacon – ricambi per finecorsa e apparecchi di comando industriali",
+        "brand_intro": "Kacon (Korea Auto Controls) è un produttore sudcoreano di componenti di comando e commutazione industriali. Le fonti pubbliche citano la fondazione nel 1955 e finecorsa, interruttori di comando, pedali, relè, pulsanti e microinterruttori. Il ricambio elencato ZXL-726 figura come Limit switch (finecorsa). Questa pagina riguarda apparecchi di comando, non un catalogo completo.",
+        "brand_intro_p2": "Richieda finecorsa e apparecchi di comando tramite ABCspareparts: indichi il numero dalla marcatura, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è Kacon",
+        "bx_about_text": "<p>Kacon (Korea Auto Controls) è un produttore sudcoreano. Le fonti pubbliche citano componenti di comando industriali, tra cui finecorsa, interruttori di comando, pedali, relè, pulsanti e microinterruttori. Il ricambio esatto si identifica con il numero di parte, non con una leva o un contatto ipotizzati. Questa pagina riguarda apparecchi di comando, non un elenco completo di magazzino.</p><p>Le richieste elencate riguardano ZXL-726 come finecorsa (Limit switch). I cataloghi industriali pubblici descrivono ZXL-726 come finecorsa con leva a rullo in gomma regolabile Ø 50 mm, 1 NA + 1 NC a scatto, corpo in pressofusione e IP67. Alcuni cataloghi indicano lo stesso tipo di attuatore con la denominazione successiva KXL-726 (ZXL-726 come marcatura precedente). L’esecuzione esatta segue il numero sul pezzo, non una variante KXL ipotizzata.</p>",
+        "bx_products_title": "Ricambi Kacon richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Finecorsa con leva a rullo in gomma regolabile (es. ZXL-726 Limit switch)</li><li>Altri finecorsa, relè, interruttori di comando e pedali con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Kacon",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. ZXL-726), anche se un catalogo cita KXL-726.</li><li><strong>Attuatore:</strong> leva, rullo o pulsante come indicato sull’apparecchio.</li><li><strong>Contatti:</strong> NA/NC e tipo di commutazione come indicati.</li><li><strong>Foto:</strong> marcatura dell’interruttore e, se presente, sulla macchina.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Rilevamento di posizione sulle macchine</li><li>Automazione industriale e comandi</li><li>Apparecchi di comando nei quadri</li><li>Manutenzione di finecorsa e relè</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di apparecchio se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Kacon ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Kacon in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice Kacon ZXL-726?",
+        "brand_faq_a3": "Nelle richieste elencate ZXL-726 figura come Limit switch (finecorsa). I cataloghi pubblici descrivono una leva a rullo in gomma regolabile Ø 50 mm, 1 NA + 1 NC a scatto, corpo in pressofusione e IP67. Alcuni cataloghi indicano lo stesso tipo di attuatore come KXL-726 (ZXL-726 come marcatura precedente). L’esecuzione esatta segue il numero sul pezzo, non una variante KXL ipotizzata.",
+        "brand_faq_q4": "Quali ricambi Kacon vengono chiesti di frequente?",
+        "brand_faq_a4": "Finecorsa con i numeri elencati, oltre a relè, interruttori di comando e pedali. Indichi il numero completo, non solo «finecorsa» o «ZXL».",
+        "brand_faq_q5": "Basta il tipo di interruttore senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché leva, contatti e corpo differiscono per numero. Indichi il numero del pezzo fisico, anche se un catalogo scrive KXL invece di ZXL. Questa pagina riguarda apparecchi di comando, non un catalogo completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sull’interruttore e, se presente, tipo di attuatore e marcatura dei contatti. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Kacon (Korea Auto Controls) è un nome di componenti di comando e commutazione industriali (Corea del Sud), compresi finecorsa e relè, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Kacon Recambios | ABCspareparts",
+        "meta_description": "Kacon recambios de finales de carrera, p. ej. ZXL-726 (palanca de rodillo de goma). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Kacon – recambios de finales de carrera y aparatos de mando industriales",
+        "brand_intro": "Kacon (Korea Auto Controls) es un fabricante surcoreano de componentes industriales de conmutación y mando. Las fuentes públicas citan la fundación en 1955 y finales de carrera, interruptores de mando, pedales, relés, pulsadores y microinterruptores. El recambio listado ZXL-726 figura como Limit switch (final de carrera). Esta página cubre aparatos de mando, no un catálogo completo.",
+        "brand_intro_p2": "Solicite finales de carrera y aparatos de mando a ABCspareparts: indique el número del marcado, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre Kacon",
+        "bx_about_text": "<p>Kacon (Korea Auto Controls) es un fabricante surcoreano. Las fuentes públicas citan componentes de mando industriales, incluidos finales de carrera, interruptores de mando, pedales, relés, pulsadores y microinterruptores. El recambio exacto se identifica por el número de pieza, no por una palanca o un contacto supuestos. Esta página cubre aparatos de mando, no un listado completo de stock.</p><p>Las solicitudes listadas cubren ZXL-726 como final de carrera (Limit switch). Los catálogos industriales públicos describen ZXL-726 como final de carrera con palanca de rodillo de goma regulable Ø 50 mm, 1 NA + 1 NC de acción rápida, cuerpo de fundición a presión e IP67. Algunos catálogos indican el mismo tipo de actuador con la denominación posterior KXL-726 (ZXL-726 como marcado anterior). El diseño exacto sigue el número de la pieza, no una variante KXL supuesta.</p>",
+        "bx_products_title": "Recambios Kacon solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Finales de carrera con palanca de rodillo de goma regulable (p. ej. ZXL-726 Limit switch)</li><li>Otros finales de carrera, relés, interruptores de mando y pedales con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud Kacon",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. ZXL-726), aunque un catálogo cite KXL-726.</li><li><strong>Accionador:</strong> palanca, rodillo o émbolo según el marcado del aparato.</li><li><strong>Contactos:</strong> NA/NC y tipo de conmutación según lo indicado.</li><li><strong>Foto:</strong> marcado del interruptor y, si existe, en la máquina.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Detección de posición en máquinas</li><li>Automatización industrial y mando</li><li>Aparatos de mando en armarios</li><li>Mantenimiento de finales de carrera y relés</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de equipo si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Kacon a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Kacon en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código Kacon ZXL-726?",
+        "brand_faq_a3": "En las solicitudes listadas, ZXL-726 figura como Limit switch (final de carrera). Los catálogos públicos describen una palanca de rodillo de goma regulable Ø 50 mm, 1 NA + 1 NC de acción rápida, cuerpo de fundición e IP67. Algunos catálogos indican el mismo tipo de actuador como KXL-726 (ZXL-726 como marcado anterior). El diseño exacto sigue el número de la pieza, no una variante KXL supuesta.",
+        "brand_faq_q4": "¿Qué recambios Kacon se solicitan con frecuencia?",
+        "brand_faq_a4": "Finales de carrera con los números listados, además de relés, interruptores de mando y pedales. Indique el número completo, no solo «final de carrera» o «ZXL».",
+        "brand_faq_q5": "¿Basta el tipo de interruptor sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque palanca, contactos y cuerpo varían según el número. Indique el número de la pieza física, aunque un catálogo escriba KXL en lugar de ZXL. Esta página cubre aparatos de mando, no un catálogo completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en el interruptor y, si existe, tipo de accionador y marcado de contactos. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Kacon (Korea Auto Controls) es un nombre de componentes industriales de conmutación y mando (Corea del Sur), incluidos finales de carrera y relés, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Kacon Pièces | ABCspareparts",
+        "meta_description": "Kacon pièces pour fins de course, dont ZXL-726 (levier à galet caoutchouc). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Kacon – pièces pour fins de course et appareils de commande industriels",
+        "brand_intro": "Kacon (Korea Auto Controls) est un fabricant sud-coréen de composants industriels de commutation et de commande. Les sources publiques citent la fondation en 1955 ainsi que fins de course, interrupteurs de commande, pédales, relais, boutons-poussoirs et micro-interrupteurs. La pièce listée ZXL-726 figure comme Limit switch (fin de course). Cette page concerne les appareils de commande, non un catalogue complet.",
+        "brand_intro_p2": "Demandez fins de course et appareils de commande via ABCspareparts : indiquez le numéro du marquage, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de Kacon",
+        "bx_about_text": "<p>Kacon (Korea Auto Controls) est un fabricant sud-coréen. Les sources publiques citent des composants de commande industriels, dont fins de course, interrupteurs de commande, pédales, relais, boutons-poussoirs et micro-interrupteurs. La pièce exacte s’identifie par son numéro, non par un levier ou un contact supposés. Cette page concerne les appareils de commande, non une liste complète de stock.</p><p>Les demandes listées concernent ZXL-726 comme fin de course (Limit switch). Les catalogues industriels publics décrivent ZXL-726 comme fin de course à levier à galet caoutchouc réglable Ø 50 mm, 1 NO + 1 NF à action brusque, boîtier moulé sous pression et IP67. Certains catalogues indiquent le même type d’actionneur sous la désignation ultérieure KXL-726 (ZXL-726 comme marquage antérieur). L’exécution exacte suit le numéro sur la pièce, non une variante KXL supposée.</p>",
+        "bx_products_title": "Pièces Kacon souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Fins de course à levier à galet caoutchouc réglable (p. ex. ZXL-726 Limit switch)</li><li>Autres fins de course, relais, interrupteurs de commande et pédales avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Kacon",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. ZXL-726), même si un catalogue cite KXL-726.</li><li><strong>Actionneur :</strong> levier, galet ou poussoir tels que marqués sur l’appareil.</li><li><strong>Contacts :</strong> NO/NF et mode de commutation tels qu’indiqués.</li><li><strong>Photo :</strong> marquage de l’interrupteur et, s’il existe, sur la machine.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Détection de position sur machines</li><li>Automatisation industrielle et commande</li><li>Appareils de commande dans les armoires</li><li>Maintenance des fins de course et relais</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type d’appareil si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Kacon à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Kacon en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne le code Kacon ZXL-726 ?",
+        "brand_faq_a3": "Dans les demandes listées, ZXL-726 figure comme Limit switch (fin de course). Les catalogues publics décrivent un levier à galet caoutchouc réglable Ø 50 mm, 1 NO + 1 NF à action brusque, boîtier moulé et IP67. Certains catalogues indiquent le même type d’actionneur comme KXL-726 (ZXL-726 comme marquage antérieur). L’exécution exacte suit le numéro sur la pièce, non une variante KXL supposée.",
+        "brand_faq_q4": "Quelles pièces Kacon sont souvent demandées ?",
+        "brand_faq_a4": "Fins de course avec les numéros listés, ainsi que relais, interrupteurs de commande et pédales. Indiquez le numéro complet, pas seulement « fin de course » ou « ZXL ».",
+        "brand_faq_q5": "Le type d’interrupteur suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car levier, contacts et boîtier diffèrent selon le numéro. Indiquez le numéro de la pièce physique, même si un catalogue écrit KXL au lieu de ZXL. Cette page concerne les appareils de commande, non un catalogue complet.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur l’interrupteur et, s’il existe, type d’actionneur et marquage des contacts. Des photos floues sans numéros aident peu.",
+        "bx_note": "Kacon (Korea Auto Controls) est un nom de composants industriels de commutation et de commande (Corée du Sud), dont fins de course et relais, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
   }
 }
