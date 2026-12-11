@@ -69,6 +69,7 @@ item_code	brand	description
 1110.00308	ARIS	3/2-Wege NAMUR Magnetventil EV61, 24V DC, direkt angeflanscht, elektromagnetisch, mit Luftfeder, Anschluss: G 1/4, Druckbereich: 2...8bar, Umgebungste
 1128899	TLD	TLD 1128899
 1137870		TLD 1137870
+115794	Pepperl+Fuchs	Retroreflective Sensor MLV12-54-G/76b/124/128
 1188542	STEUTE	Ex solenoid interlockEx STM 295 1Ö1S/1Ö1S-A/90°Article no.: 1188542 (old article no.: 95353310)
 119106	METTLER TOLEDO	Heizelement DSC
 119171	METTLER TOLEDO	PT100 Sensor DSC820/821E
@@ -107,6 +108,7 @@ item_code	brand	description
 150-F43NBD	Allen Bradley	Allen Bradley 150-F43NBDAllen Bradley · Drive SMC Flex Alen Bradley 150-F43NBD B · 150-F43NBD
 1522.3212.4	Müller Martini	Solenoid Valve
 15269	Deutz	SLOTTED PLUG
+157.879	Leister	Saum- und Kederführung für schwere Materialien
 1614A0037	BIESSE	Saugerplatte 160x80x24mm
 1614A0039	BIESSE	Saugerplatte 160x152x24mm
 16501	Deutz	O-SEAL (1164515)
@@ -250,6 +252,7 @@ item_code	brand	description
 2DEPFE000216	ALWITCO	216 PFD - FILTERNDE ELEMENT
 3 520 068	HENGSTLER	BALGKUPPLUNG 6 - 6
 300-475-0010	Benz & Hilgers GmbH	Knife
+300258	Eaton	EATON Oil Filter Element
 3017A0041	BIESSE	NUTMUTTER [M15X1]
 3018210	HYDAC	ADAPTER FPU A11-M16x2 Hydac (BAUGR)
 3019418	HYDAC	charging hose FM M30x1,5 (4,0m)
@@ -341,6 +344,7 @@ item_code	brand	description
 550 204 0080	Mtu	Gasket
 550 204 0380	Mtu	Gasket
 550 204 0780	Mtu	Gasket
+55000461	Sandvik	Centreur de tige / Centralizer
 5501425880	Mtu	GASKET
 5502035780	Mtu	GASKET
 552937	Festo	DPA-100-16-CRVZS20
@@ -354,6 +358,7 @@ item_code	brand	description
 56040-0650700	M&S Armaturen	M&S Armaturen 56040-0650700
 56040-1000700	M&S Armaturen	M&S Armaturen 56040-1000700
 560PSR00	ABB	Power Supply Unit
+56211092	Sandvik	Ressort à gaz / Gas spring
 57600-1000300	M&S Armaturen	Dichtung, Typ Classic Werkstoff: EPDMfür ScheibenventilDN100
 57680-0250300	M&S Armaturen	M&S Armaturen 57680-0250300
 57680-0650300	M&S Armaturen	M&S Armaturen 57680-0650300
@@ -417,6 +422,7 @@ item_code	brand	description
 6AV3688-3ED13-0AX0 (NEW, ORIGINAL PACKAGE)	Siemens	Pushbutton Panel
 6AV6642-0BA01-1AX0	Siemens	Simatic Panel
 6AV6642-0BA01-1AX1 (NEW)	Siemens	6AV6642-0BA01-1AX1 (NEW)
+6AV6647-0AF11-3AX0	Siemens	DISPLAY, DIGITAL, 10.4" COLOR P/N: 6AV6647-0AF11-3AX0 (Siemens SIMATIC) Supplied with programming software
 6DR5622-0EG00-0AA0	Siemens	SIPART PS2 Smart, electropneumatic positioner, FOUNDATION Fieldbus, Ex/nEx, double-acting, SST enclosure, no window, for pneumatic linear and part-tur
 6ES7318-3EL01-0AB0	Siemens	SCHEDA CPU SIEMENS 6ES7318-3EL01-0AB0 SIMATIC S7-300 CPU319 3PN/DP
 6ES7730-1AC24-0BA0	Siemens	SIMATIC IPC MD-57A

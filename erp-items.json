@@ -1,6 +1,6 @@
 {
   "source": "erp-priced-items.tsv",
-  "imported": "2026-12-10",
+  "imported": "2026-12-11",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -594,6 +594,16 @@
         {
           "part_number": "BG 75x50",
           "description": "DC-Motor 40V 3500rpm 12A"
+        }
+      ]
+    },
+    {
+      "brand": "Eaton",
+      "brand_slug": "eaton",
+      "parts": [
+        {
+          "part_number": "300258",
+          "description": "EATON Oil Filter Element"
         }
       ]
     },
@@ -1512,6 +1522,16 @@
       ]
     },
     {
+      "brand": "Leister",
+      "brand_slug": "leister",
+      "parts": [
+        {
+          "part_number": "157.879",
+          "description": "Saum- und Kederführung für schwere Materialien"
+        }
+      ]
+    },
+    {
       "brand": "Leuze",
       "brand_slug": "leuze",
       "parts": [
@@ -2182,6 +2202,10 @@
       "brand_slug": "pepperl-plus-fuchs",
       "parts": [
         {
+          "part_number": "115794",
+          "description": "Retroreflective Sensor MLV12-54-G/76b/124/128"
+        },
+        {
           "part_number": "NJ2-11-SN-G",
           "description": "NJ2-11-SN-G"
         }
@@ -2796,6 +2820,20 @@
       ]
     },
     {
+      "brand": "SANDVIK",
+      "brand_slug": "sandvik",
+      "parts": [
+        {
+          "part_number": "55000461",
+          "description": "Centreur de tige / Centralizer"
+        },
+        {
+          "part_number": "56211092",
+          "description": "Ressort à gaz / Gas spring"
+        }
+      ]
+    },
+    {
       "brand": "Sauro",
       "brand_slug": "sauro",
       "parts": [
@@ -3086,6 +3124,10 @@
         {
           "part_number": "6AV6642-0BA01-1AX1 (NEW)",
           "description": "6AV6642-0BA01-1AX1 (NEW)"
+        },
+        {
+          "part_number": "6AV6647-0AF11-3AX0",
+          "description": "DISPLAY, DIGITAL, 10.4\" COLOR P/N: 6AV6647-0AF11-3AX0 (Siemens SIMATIC) Supplied with programming software"
         },
         {
           "part_number": "6DR5622-0EG00-0AA0",
