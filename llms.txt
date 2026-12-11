@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-180 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302303 part references.
+183 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302309 part references.
 
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
@@ -57,6 +57,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [DNH](https://abcspareparts.eu/marche/dnh.html): DH30, DST100
 - [DUNGS](https://abcspareparts.eu/marche/dungs.html): 224925
 - [DUNKERMOTOREN](https://abcspareparts.eu/marche/dunkermotoren.html): BG 75x50
+- [Eaton](https://abcspareparts.eu/marche/eaton.html): 300258
 - [Ebro](https://abcspareparts.eu/marche/ebro.html): 292876-1
 - [ELUMATEC](https://abcspareparts.eu/marche/elumatec.html): GXM7W.Z15
 - [Euchner](https://abcspareparts.eu/marche/euchner.html): N01R-550-M (C081 R-C-V), SN02R08-552-M (C082R-C-V)
@@ -108,6 +109,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Kuhnke](https://abcspareparts.eu/marche/kuhnke.html): 76.147.92.00, 761479100
 - [Kunpeng](https://abcspareparts.eu/marche/kunpeng.html): KP22580HA2BL-C
 - [LEG](https://abcspareparts.eu/marche/leg.html): EM1-1-1
+- [Leister](https://abcspareparts.eu/marche/leister.html): 157.879
 - [Leuze](https://abcspareparts.eu/marche/leuze.html): 53800105, 53800117, RSL410-M
 - [M&S Armaturen](https://abcspareparts.eu/marche/m-and-s-armaturen.html): 03052-2001010, 03052-2002010, 03052-2003010, 56040-0250700 (+14 more)
 - [M+S Hydraulic](https://abcspareparts.eu/marche/m-plus-s-hydraulic.html): MMS50C
@@ -136,7 +138,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Omec](https://abcspareparts.eu/marche/omec.html): AA34222022T001-C, AA34222051T001-C
 - [PALAZZANI](https://abcspareparts.eu/marche/palazzani.html): 0014140082, 0014140085, 0050120247, 0053070049 (+1 more)
 - [Parker](https://abcspareparts.eu/marche/parker.html): A36LB2126
-- [Pepperl+Fuchs](https://abcspareparts.eu/marche/pepperl-plus-fuchs.html): NJ2-11-SN-G
+- [Pepperl+Fuchs](https://abcspareparts.eu/marche/pepperl-plus-fuchs.html): 115794, NJ2-11-SN-G
 - [Pflitsch](https://abcspareparts.eu/marche/pflitsch.html): M16x1,5/8,0-5,0
 - [Phoenix Contact](https://abcspareparts.eu/marche/phoenix-contact.html): 1046805, 1085256, 2295554, 2296058 (+51 more)
 - [PITCO](https://abcspareparts.eu/marche/pitco.html): 42000330, PT00004423
@@ -157,6 +159,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Roemheld](https://abcspareparts.eu/marche/roemheld.html): HBZ 500160/100/100
 - [ROSS](https://abcspareparts.eu/marche/ross.html): D2171B6012W-2 ( EX. D2171B6012)
 - [Rotork](https://abcspareparts.eu/marche/rotork.html): ELR.SO.SK70200-20X23E3 (ex: SK70220-20X21A3)
+- [SANDVIK](https://abcspareparts.eu/marche/sandvik.html): 55000461, 56211092
 - [Sauro](https://abcspareparts.eu/marche/sauro.html): CTM039M8
 - [Scheuerle](https://abcspareparts.eu/marche/scheuerle.html): 60112067, 60112071, 60112075, 60112076 (+2 more)
 - [Schleuniger](https://abcspareparts.eu/marche/schleuniger.html): SP7810027
@@ -1451,6 +1454,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [DNH DST100](https://abcspareparts.eu/marche/dnh.html#quote=DST100) — DNH Driver unit ALU 100W 100V IP67 RAL7035
 - [DUNGS 224925](https://abcspareparts.eu/marche/dungs.html#quote=224925) — Double solenoid valve DUNGS DMV-DLE 5065/11 AC 220-240 V IP 54 Plug-in
 - [DUNKERMOTOREN BG 75x50](https://abcspareparts.eu/marche/dunkermotoren.html#quote=BG%2075x50) — DC-Motor 40V 3500rpm 12A
+- [Eaton 300258](https://abcspareparts.eu/marche/eaton.html#quote=300258) — EATON Oil Filter Element
 - [Ebro 292876-1](https://abcspareparts.eu/marche/ebro.html#quote=292876-1) — Hauptbremszylinder
 - [ELUMATEC GXM7W.Z15](https://abcspareparts.eu/marche/elumatec.html#quote=GXM7W.Z15) — Encoder Abs. EMAX 8192x1024GXM7W.Z15
 - [Euchner N01R-550-M (C081 R-C-V)](https://abcspareparts.eu/marche/euchner.html#quote=N01R-550-M%20(C081%20R-C-V)) — Limit switch, 1 plunger
@@ -1628,6 +1632,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Kuhnke 761479100](https://abcspareparts.eu/marche/kuhnke.html#quote=761479100) — 5/2 ELECTRICAL VALVE
 - [Kunpeng KP22580HA2BL-C](https://abcspareparts.eu/marche/kunpeng.html#quote=KP22580HA2BL-C) — Hochleistungs-Axiallüfter für industrielle Anwendungen.Technische Daten:Spannung: 220V AC (50/60Hz)Leistung: 42W / 52WN…
 - [LEG EM1-1-1](https://abcspareparts.eu/marche/leg.html#quote=EM1-1-1) — Effektivwertmesser mit Grenzwertschalter 1w,Versorgung 24VDCEingang: 0...10VACAusgang: 0...10VDCStat. commodity no.: 85…
+- [Leister 157.879](https://abcspareparts.eu/marche/leister.html#quote=157.879) — Saum- und Kederführung für schwere Materialien
 - [Leuze 53800105](https://abcspareparts.eu/parts/leuze/53800105.html) — RSL410-M Laserscanner
 - [Leuze 53800117](https://abcspareparts.eu/parts/leuze/53800117.html) — Connection unit
 - [Leuze RSL410-M](https://abcspareparts.eu/parts/leuze/rsl410-m.html)
@@ -1756,6 +1761,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [PALAZZANI 0053070049](https://abcspareparts.eu/marche/palazzani.html#quote=0053070049) — FUEL FILTER CARTRIDGE
 - [PALAZZANI 0053070050](https://abcspareparts.eu/marche/palazzani.html#quote=0053070050) — ENGINE OIL FILTER
 - [Parker A36LB2126](https://abcspareparts.eu/marche/parker.html#quote=A36LB2126) — Parker A36LB2126valve
+- [Pepperl+Fuchs 115794](https://abcspareparts.eu/marche/pepperl-plus-fuchs.html#quote=115794) — Retroreflective Sensor MLV12-54-G/76b/124/128
 - [Pepperl+Fuchs NJ2-11-SN-G](https://abcspareparts.eu/marche/pepperl-plus-fuchs.html#quote=NJ2-11-SN-G)
 - [Pflitsch M16x1,5/8,0-5,0](https://abcspareparts.eu/marche/pflitsch.html#quote=M16x1%2C5%2F8%2C0-5%2C0) — Winkelkabelverschraubung M16x1,5/8,0-5,*
 - [Phoenix Contact 1046805](https://abcspareparts.eu/marche/phoenix-contact.html#quote=1046805) — Phoenix Contact 1046805QUINT4-PS/24DC/24DC/20/SC (1046805)PHOENIX CONTACT · CONVERTER,PHOE-CON,1046805,18TO32VDC · QUIN…
@@ -1880,6 +1886,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Roemheld HBZ 500160/100/100](https://abcspareparts.eu/parts/roemheld/hbz-500160-100-100.html)
 - [ROSS D2171B6012W-2 ( EX. D2171B6012)](https://abcspareparts.eu/marche/ross.html#quote=D2171B6012W-2%20(%20EX.%20D2171B6012)) — G1PL 2/2-WAY VALVE N.G.SOLENOID-OPERATED 24 VDCPart Number: 84812090Country of Origin: US
 - [Rotork ELR.SO.SK70200-20X23E3 (ex: SK70220-20X21A3)](https://abcspareparts.eu/marche/rotork.html#quote=ELR.SO.SK70200-20X23E3%20(ex%3A%20SK70220-20X21A3)) — Endlagenrückmeldung wie folgt: / Limit switch box as follows: SK = Gehäuse aus Aluminiumdruckguss / Die-cast aluminium…
+- [SANDVIK 55000461](https://abcspareparts.eu/marche/sandvik.html#quote=55000461) — Centreur de tige / Centralizer
+- [SANDVIK 56211092](https://abcspareparts.eu/marche/sandvik.html#quote=56211092) — Ressort à gaz / Gas spring
 - [Sauro CTM039M8](https://abcspareparts.eu/marche/sauro.html#quote=CTM039M8) — terminal block
 - [Scheuerle 60112067](https://abcspareparts.eu/marche/scheuerle.html#quote=60112067) — HIGH PRESSURE HOSE
 - [Scheuerle 60112071](https://abcspareparts.eu/marche/scheuerle.html#quote=60112071) — HIGH PRESSURE HOSE
@@ -2012,6 +2020,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Siemens 6AV3688-3ED13-0AX0 (NEW, ORIGINAL PACKAGE)](https://abcspareparts.eu/parts/siemens/6av3688-3ed13-0ax0-new-original-package.html) — Pushbutton Panel
 - [Siemens 6AV6642-0BA01-1AX0](https://abcspareparts.eu/parts/siemens/6av6642-0ba01-1ax0.html) — Simatic Panel
 - [Siemens 6AV6642-0BA01-1AX1 (NEW)](https://abcspareparts.eu/parts/siemens/6av6642-0ba01-1ax1-new.html)
+- [Siemens 6AV6647-0AF11-3AX0](https://abcspareparts.eu/marche/siemens.html#quote=6AV6647-0AF11-3AX0) — DISPLAY, DIGITAL, 10.4" COLOR P/N: 6AV6647-0AF11-3AX0 (Siemens SIMATIC) Supplied with programming software
 - [Siemens 6DR5622-0EG00-0AA0](https://abcspareparts.eu/marche/siemens.html#quote=6DR5622-0EG00-0AA0) — SIPART PS2 Smart, electropneumatic positioner, FOUNDATION Fieldbus, Ex/nEx, double-acting, SST enclosure, no window, fo…
 - [Siemens 6ES7318-3EL01-0AB0](https://abcspareparts.eu/parts/siemens/6es7318-3el01-0ab0.html) — SCHEDA CPU SIEMENS 6ES7318-3EL01-0AB0 SIMATIC S7-300 CPU319 3PN/DP
 - [Siemens 6ES7730-1AC24-0BA0](https://abcspareparts.eu/marche/siemens.html#quote=6ES7730-1AC24-0BA0) — SIMATIC IPC MD-57A
@@ -2152,8 +2161,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 Indexable URLs only (no `?part=` / `?lang=` variants — those are client-side UX):
 
 - [Sitemap index](https://abcspareparts.eu/sitemap-index.xml)
-- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 180 high-priority brand URLs
-- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11796 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
+- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 183 high-priority brand URLs
+- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11793 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
 - [Success stories](https://abcspareparts.eu/sitemap-cases.xml)
 - [MVP part pages](https://abcspareparts.eu/sitemap-parts.xml) — dedicated `/parts/{brand}/{code}` URLs
 - [Core pages](https://abcspareparts.eu/sitemap.xml)
