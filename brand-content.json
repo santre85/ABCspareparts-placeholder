@@ -42639,5 +42639,573 @@
         "bx_note": "Kacon (Korea Auto Controls) est un nom de composants industriels de commutation et de commande (Corée du Sud), dont fins de course et relais, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
       }
     }
+  },
+  "oilquick": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "liebherr",
+      "caterpillar",
+      "hitachi",
+      "atlas-copco"
+    ],
+    "related_labels": {
+      "liebherr": "Liebherr",
+      "caterpillar": "Caterpillar",
+      "hitachi": "Hitachi",
+      "atlas-copco": "Atlas Copco"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/oilquick.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/oilquick.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/oilquick.html#brand",
+          "name": "OILQUICK"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/oilquick.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/oilquick.html#brand"
+          },
+          "name": "OILQUICK"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/oilquick.html#service",
+          "name": "Beschaffung von OILQUICK Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/oilquick.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "OILQUICK Ersatzteile | ABCspareparts",
+        "meta_description": "OILQUICK Ersatzteile für Schnellwechsler OQ70/OQ90, u. a. 4113605F (Ergänzungssatz 1/2\"). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "OILQUICK – Ersatzteile für automatische Schnellwechsler",
+        "brand_intro": "OILQUICK ist ein schwedischer Hersteller automatischer Schnellkupplungssysteme für Werkzeugträger. Öffentliche Angaben nennen den Verkauf des ersten OQ-Schnellwechslers 1993 sowie Systeme für Bagger, Radlader, Umschlagbagger, Gabelstapler und Krane. Das gelistete Teil 4113605F ist als 65112080 Ergänzungssatz OQ70-90 1/2\" bestehend aus Schott, Stecker, Mutter und O-Ring kpl geführt. Diese Seite betrifft Schnellwechsler und Hydraulikkupplungen, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Schnellwechsler- und Kupplungsteile über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über OILQUICK",
+        "bx_about_text": "<p>OILQUICK ist ein schwedischer Hersteller. Öffentliche Quellen nennen automatische Schnellkupplungssysteme für Werkzeugträger, mit denen hydraulische Anbaugeräte vom Fahrerhaus aus gewechselt werden. Der erste OQ-Schnellwechsler wurde 1993 verkauft; die OQ-Baureihe für Bagger wird für Maschinen von 1 bis 120 t angegeben, darunter OQ70 (15–28 t) und OQ90 (40–70 t). Weitere Systeme betreffen Radlader, Umschlagbagger, Gabelstapler und Krane. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Kupplungsgröße. Diese Seite betrifft Schnellwechsler, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen 4113605F als 65112080 Ergänzungssatz OQ70-90 1/2\" aus Schott, Stecker, Mutter und O-Ring kpl. Öffentliche Ersatzteillisten führen 4113605 als Schott 1/2\" kurz und 65112080 bzw. 5112080 als kompletten kurzen Kupplungssatz 1/2\" (Schott, Stecker, Mutter, O-Ringe). Das Suffix F in 4113605F ist in den eingesehenen Listen nicht gesondert dokumentiert. Manche Kataloge ordnen den Satz OQ70, OQ70/55 und OQ80 zu, andere auch OQ90; Listen verwenden „OQ70-90“ als Größenbereich. Die genaue Ausführung folgt der Nummer am Teil, nicht einer angenommenen Baugröße.</p>",
+        "bx_products_title": "OILQUICK-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Ergänzungssätze und Schottstecker 1/2\" für OQ70–OQ90 (z. B. 4113605F / 65112080 Schott, Stecker, Mutter, O-Ring kpl)</li><li>Weitere Schnellwechsler- und Kupplungsteile mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei OILQUICK-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. 4113605F) sowie 65112080, falls angegeben.</li><li><strong>Kupplung:</strong> Nennweite (gelistet: 1/2\") und Schott/Stecker so wie am Teil gekennzeichnet.</li><li><strong>Baugröße:</strong> OQ70, OQ70/55, OQ80 oder OQ90 so wie am Wechsler angegeben; „OQ70-90“ allein reicht oft nicht.</li><li><strong>Foto:</strong> Nummer am Teil und, falls vorhanden, Typenschild des Schnellwechslers.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Bagger mit automatischem Schnellwechsler</li><li>Radlader, Umschlagbagger, Gabelstapler und Krane</li><li>Hydraulische Anbaugeräte (Hammer, Schere, Greifer u. a.)</li><li>Instandhaltung von Schnellwechslern und Hydraulikkupplungen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Schnellwechslertyp (z. B. OQ70 oder OQ90), falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich OILQUICK-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts OILQUICK-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die OILQUICK-Nummer 4113605F?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 4113605F als 65112080 Ergänzungssatz OQ70-90 1/2\" bestehend aus Schott, Stecker, Mutter und O-Ring kpl geführt. Öffentliche Listen führen 4113605 als Schott 1/2\" kurz und 65112080/5112080 als kompletten kurzen Kupplungssatz. Das Suffix F ist in den eingesehenen Listen nicht gesondert dokumentiert; die Zuordnung zu OQ70, OQ70/55, OQ80 oder OQ90 folgt der Nummer am Teil, nicht einer angenommenen Baugröße.",
+        "brand_faq_q4": "Welche OILQUICK-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Ergänzungssätze und Hydraulikkupplungen für Schnellwechsler der Baureihe OQ, darunter OQ70 und OQ90. Nennen Sie die volle Nummer, nicht nur „OQ“ oder „1/2\"-Stecker“.",
+        "brand_faq_q5": "Reicht die Baugröße OQ70 oder OQ90 ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Kupplungsgröße, Schottlänge und Kit-Inhalt je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Schnellwechsler, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, Typ des Schnellwechslers sowie die Kupplungsnennweite. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "OILQUICK ist eine Marke für automatische Schnellkupplungssysteme (Schweden), einschließlich Schnellwechsler OQ70 und OQ90. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "OILQUICK spare parts | ABCspareparts",
+        "meta_description": "OILQUICK spare parts for OQ70/OQ90 quick couplers, including 4113605F (1/2\" supplementary kit). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "OILQUICK – spare parts for automatic quick coupler systems",
+        "brand_intro": "OILQUICK is a Swedish manufacturer of automatic quick coupler systems for tool carriers. Public sources cite the first OQ quick coupler sold in 1993 and systems for excavators, wheel loaders, material handlers, forklift trucks and cranes. Listed part 4113605F is recorded as 65112080 supplementary kit OQ70-90 1/2\" consisting of bulkhead, plug, nut and O-ring complete. This page covers quick couplers and hydraulic couplings, not a full product catalogue.",
+        "brand_intro_p2": "Request quick-coupler and coupling parts through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About OILQUICK",
+        "bx_about_text": "<p>OILQUICK is a Swedish manufacturer. Public sources cite automatic quick coupler systems for tool carriers, allowing hydraulic attachments to be changed from the cab. The first OQ quick coupler was sold in 1993; the OQ excavator range is stated for machines from 1 to 120 t, including OQ70 (15–28 t) and OQ90 (40–70 t). Further systems cover wheel loaders, material handlers, forklift trucks and cranes. The exact spare part is identified by its part number, not by an assumed coupling size. This page covers quick couplers, not a full stock list.</p><p>Listed enquiries include 4113605F as 65112080 supplementary kit OQ70-90 1/2\" of bulkhead, plug, nut and O-ring complete. Public spare-part lists identify 4113605 as a short 1/2\" bulkhead and 65112080 / 5112080 as a complete short 1/2\" coupling kit (bulkhead, plug, nut, O-rings). The suffix F on 4113605F is not separately documented in the lists consulted. Some catalogues assign the kit to OQ70, OQ70/55 and OQ80, others also to OQ90; lists use “OQ70-90” as a size range. The exact design follows the number on the part, not an assumed coupler size.</p>",
+        "bx_products_title": "OILQUICK parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Supplementary kits and 1/2\" bulkhead plugs for OQ70–OQ90 (e.g. 4113605F / 65112080 bulkhead, plug, nut, O-ring complete)</li><li>Other quick-coupler and coupling parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in an OILQUICK enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. 4113605F) and 65112080 if stated.</li><li><strong>Coupling:</strong> size (listed: 1/2\") and bulkhead/plug as marked on the part.</li><li><strong>Size:</strong> OQ70, OQ70/55, OQ80 or OQ90 as marked on the coupler; “OQ70-90” alone is often not enough.</li><li><strong>Photo:</strong> number on the part and, if present, the coupler nameplate.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Excavators with automatic quick couplers</li><li>Wheel loaders, material handlers, forklift trucks and cranes</li><li>Hydraulic attachments (hammer, shears, grapple and others)</li><li>Maintenance of quick couplers and hydraulic couplings</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Coupler type (e.g. OQ70 or OQ90) if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request OILQUICK spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship OILQUICK parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is OILQUICK part 4113605F?",
+        "brand_faq_a3": "Listed enquiries record 4113605F as 65112080 supplementary kit OQ70-90 1/2\" consisting of bulkhead, plug, nut and O-ring complete. Public lists identify 4113605 as a short 1/2\" bulkhead and 65112080/5112080 as a complete short coupling kit. The F suffix is not separately documented in the lists consulted; assignment to OQ70, OQ70/55, OQ80 or OQ90 follows the number on the part, not an assumed coupler size.",
+        "brand_faq_q4": "Which OILQUICK parts are often requested?",
+        "brand_faq_a4": "Supplementary kits and hydraulic couplings for OQ-series quick couplers, including OQ70 and OQ90. Give the full number, not only “OQ” or “1/2\" plug”.",
+        "brand_faq_q5": "Is the OQ70 or OQ90 size enough without a part number?",
+        "brand_faq_a5": "Usually not, because coupling size, bulkhead length and kit contents differ by number. State the number from the physical part. This page covers quick couplers, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, coupler type and coupling size. Blurry photos without numbers help little.",
+        "bx_note": "OILQUICK is a name for automatic quick coupler systems (Sweden), including OQ70 and OQ90 excavator couplers, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "OILQUICK Ricambi | ABCspareparts",
+        "meta_description": "OILQUICK ricambi per innesti rapidi OQ70/OQ90, tra cui 4113605F (kit supplementare 1/2\"). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "OILQUICK – ricambi per innesti rapidi automatici",
+        "brand_intro": "OILQUICK è un produttore svedese di sistemi di innesto rapido automatici per portautensili. Le fonti pubbliche citano la vendita del primo innesto rapido OQ nel 1993 e sistemi per escavatori, pale gommate, movimentatori, carrelli elevatori e gru. Il ricambio elencato 4113605F figura come 65112080 kit supplementare OQ70-90 1/2\" composto da passaparete, spina, dado e O-ring completi. Questa pagina riguarda innesti rapidi e innesti idraulici, non un catalogo completo.",
+        "brand_intro_p2": "Richieda ricambi per innesti rapidi e innesti idraulici tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è OILQUICK",
+        "bx_about_text": "<p>OILQUICK è un produttore svedese. Le fonti pubbliche citano sistemi di innesto rapido automatici per portautensili, con cambio degli attrezzi idraulici dalla cabina. Il primo innesto rapido OQ fu venduto nel 1993; la serie OQ per escavatori è indicata per macchine da 1 a 120 t, tra cui OQ70 (15–28 t) e OQ90 (40–70 t). Altri sistemi riguardano pale gommate, movimentatori, carrelli elevatori e gru. Il ricambio esatto si identifica con il numero di parte, non con una misura di innesto ipotizzata. Questa pagina riguarda innesti rapidi, non un elenco completo di magazzino.</p><p>Le richieste elencate riguardano 4113605F come 65112080 kit supplementare OQ70-90 1/2\" di passaparete, spina, dado e O-ring completi. Le liste ricambi pubbliche indicano 4113605 come passaparete 1/2\" corto e 65112080 / 5112080 come kit innesto corto 1/2\" completo (passaparete, spina, dado, O-ring). Il suffisso F di 4113605F non è documentato separatamente nelle liste consultate. Alcuni cataloghi assegnano il kit a OQ70, OQ70/55 e OQ80, altri anche a OQ90; le liste usano «OQ70-90» come intervallo di taglia. L’esecuzione esatta segue il numero sul pezzo, non una taglia di innesto ipotizzata.</p>",
+        "bx_products_title": "Ricambi OILQUICK richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Kit supplementari e spine passaparete 1/2\" per OQ70–OQ90 (es. 4113605F / 65112080 passaparete, spina, dado, O-ring completi)</li><li>Altri ricambi per innesti rapidi e innesti idraulici con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta OILQUICK",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. 4113605F) e 65112080 se indicato.</li><li><strong>Innesto:</strong> misura (elenco: 1/2\") e passaparete/spina come sul pezzo.</li><li><strong>Taglia:</strong> OQ70, OQ70/55, OQ80 o OQ90 come sull’innesto; «OQ70-90» da solo spesso non basta.</li><li><strong>Foto:</strong> numero sul pezzo e, se presente, targhetta dell’innesto rapido.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Escavatori con innesto rapido automatico</li><li>Pale gommate, movimentatori, carrelli elevatori e gru</li><li>Attrezzi idraulici (martello, cesoia, benna a polipo e altri)</li><li>Manutenzione di innesti rapidi e innesti idraulici</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di innesto (es. OQ70 o OQ90) se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi OILQUICK ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi OILQUICK in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice OILQUICK 4113605F?",
+        "brand_faq_a3": "Nelle richieste elencate 4113605F figura come 65112080 kit supplementare OQ70-90 1/2\" composto da passaparete, spina, dado e O-ring completi. Le liste pubbliche indicano 4113605 come passaparete 1/2\" corto e 65112080/5112080 come kit innesto corto completo. Il suffisso F non è documentato separatamente nelle liste consultate; l’assegnazione a OQ70, OQ70/55, OQ80 o OQ90 segue il numero sul pezzo, non una taglia ipotizzata.",
+        "brand_faq_q4": "Quali ricambi OILQUICK vengono chiesti di frequente?",
+        "brand_faq_a4": "Kit supplementari e innesti idraulici per innesti rapidi della serie OQ, tra cui OQ70 e OQ90. Indichi il numero completo, non solo «OQ» o «spina 1/2\"».",
+        "brand_faq_q5": "Basta la taglia OQ70 o OQ90 senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché misura dell’innesto, lunghezza del passaparete e contenuto del kit differiscono per numero. Indichi il numero del pezzo fisico. Questa pagina riguarda innesti rapidi, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, tipo di innesto rapido e misura dell’innesto. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "OILQUICK è un nome di sistemi di innesto rapido automatici (Svezia), compresi gli innesti OQ70 e OQ90, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "OILQUICK Recambios | ABCspareparts",
+        "meta_description": "OILQUICK recambios de enganches rápidos OQ70/OQ90, p. ej. 4113605F (kit suplementario 1/2\"). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "OILQUICK – recambios de enganches rápidos automáticos",
+        "brand_intro": "OILQUICK es un fabricante sueco de sistemas de enganche rápido automáticos para portaherramientas. Las fuentes públicas citan la venta del primer enganche rápido OQ en 1993 y sistemas para excavadoras, palas cargadoras, manipuladores, carretillas elevadoras y grúas. El recambio listado 4113605F figura como 65112080 kit suplementario OQ70-90 1/2\" compuesto por mamparo, enchufe, tuerca y junta tórica completos. Esta página cubre enganches rápidos e hidráulicos, no un catálogo completo.",
+        "brand_intro_p2": "Solicite recambios de enganche rápido e hidráulico a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre OILQUICK",
+        "bx_about_text": "<p>OILQUICK es un fabricante sueco. Las fuentes públicas citan sistemas de enganche rápido automáticos para portaherramientas, con cambio de aperos hidráulicos desde la cabina. El primer enganche rápido OQ se vendió en 1993; la serie OQ para excavadoras se indica para máquinas de 1 a 120 t, incluidas OQ70 (15–28 t) y OQ90 (40–70 t). Otros sistemas cubren palas cargadoras, manipuladores, carretillas elevadoras y grúas. El recambio exacto se identifica por el número de pieza, no por un tamaño de acoplamiento supuesto. Esta página cubre enganches rápidos, no un listado completo de stock.</p><p>Las solicitudes listadas cubren 4113605F como 65112080 kit suplementario OQ70-90 1/2\" de mamparo, enchufe, tuerca y junta tórica completos. Las listas de recambios públicas identifican 4113605 como mamparo 1/2\" corto y 65112080 / 5112080 como kit de acoplamiento corto 1/2\" completo (mamparo, enchufe, tuerca, juntas tóricas). El sufijo F de 4113605F no está documentado por separado en las listas consultadas. Algunos catálogos asignan el kit a OQ70, OQ70/55 y OQ80, otros también a OQ90; las listas usan «OQ70-90» como intervalo de talla. El diseño exacto sigue el número de la pieza, no una talla de enganche supuesta.</p>",
+        "bx_products_title": "Recambios OILQUICK solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Kits suplementarios y enchufes de mamparo 1/2\" para OQ70–OQ90 (p. ej. 4113605F / 65112080 mamparo, enchufe, tuerca, junta tórica completos)</li><li>Otros recambios de enganche rápido e hidráulico con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud OILQUICK",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. 4113605F) y 65112080 si está indicado.</li><li><strong>Acoplamiento:</strong> tamaño (listado: 1/2\") y mamparo/enchufe según la pieza.</li><li><strong>Talla:</strong> OQ70, OQ70/55, OQ80 u OQ90 según el enganche; «OQ70-90» solo suele no bastar.</li><li><strong>Foto:</strong> número en la pieza y, si existe, placa del enganche rápido.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Excavadoras con enganche rápido automático</li><li>Palas cargadoras, manipuladores, carretillas elevadoras y grúas</li><li>Aperos hidráulicos (martillo, cizalla, cuchara de pulpo y otros)</li><li>Mantenimiento de enganches rápidos y acoplamientos hidráulicos</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de enganche (p. ej. OQ70 u OQ90) si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios OILQUICK a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas OILQUICK en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código OILQUICK 4113605F?",
+        "brand_faq_a3": "En las solicitudes listadas, 4113605F figura como 65112080 kit suplementario OQ70-90 1/2\" compuesto por mamparo, enchufe, tuerca y junta tórica completos. Las listas públicas identifican 4113605 como mamparo 1/2\" corto y 65112080/5112080 como kit de acoplamiento corto completo. El sufijo F no está documentado por separado en las listas consultadas; la asignación a OQ70, OQ70/55, OQ80 u OQ90 sigue el número de la pieza, no una talla supuesta.",
+        "brand_faq_q4": "¿Qué recambios OILQUICK se solicitan con frecuencia?",
+        "brand_faq_a4": "Kits suplementarios y acoplamientos hidráulicos para enganches rápidos de la serie OQ, incluidas OQ70 y OQ90. Indique el número completo, no solo «OQ» o «enchufe 1/2\"».",
+        "brand_faq_q5": "¿Basta la talla OQ70 u OQ90 sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque tamaño de acoplamiento, longitud de mamparo y contenido del kit varían según el número. Indique el número de la pieza física. Esta página cubre enganches rápidos, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, tipo de enganche y tamaño de acoplamiento. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "OILQUICK es un nombre de sistemas de enganche rápido automáticos (Suecia), incluidos los enganches OQ70 y OQ90, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "OILQUICK Pièces | ABCspareparts",
+        "meta_description": "OILQUICK pièces pour coupleurs rapides OQ70/OQ90, dont 4113605F (kit complémentaire 1/2\"). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "OILQUICK – pièces pour coupleurs rapides automatiques",
+        "brand_intro": "OILQUICK est un fabricant suédois de systèmes de coupleurs rapides automatiques pour porte-outils. Les sources publiques citent la vente du premier coupleur rapide OQ en 1993 ainsi que des systèmes pour pelles, chargeuses sur pneus, machines de manutention, chariots élévateurs et grues. La pièce listée 4113605F figure comme 65112080 kit complémentaire OQ70-90 1/2\" composé de cloison, fiche, écrou et joint torique complets. Cette page concerne les coupleurs rapides et raccords hydrauliques, non un catalogue complet.",
+        "brand_intro_p2": "Demandez pièces de coupleur rapide et de raccord via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos d’OILQUICK",
+        "bx_about_text": "<p>OILQUICK est un fabricant suédois. Les sources publiques citent des systèmes de coupleurs rapides automatiques pour porte-outils, permettant de changer les accessoires hydrauliques depuis la cabine. Le premier coupleur rapide OQ a été vendu en 1993 ; la série OQ pour pelles est indiquée pour des machines de 1 à 120 t, dont OQ70 (15–28 t) et OQ90 (40–70 t). D’autres systèmes concernent chargeuses sur pneus, machines de manutention, chariots élévateurs et grues. La pièce exacte s’identifie par son numéro, non par une taille de raccord supposée. Cette page concerne les coupleurs rapides, non une liste complète de stock.</p><p>Les demandes listées concernent 4113605F comme 65112080 kit complémentaire OQ70-90 1/2\" de cloison, fiche, écrou et joint torique complets. Les listes de pièces publiques identifient 4113605 comme cloison 1/2\" courte et 65112080 / 5112080 comme kit de raccord court 1/2\" complet (cloison, fiche, écrou, joints toriques). Le suffixe F de 4113605F n’est pas documenté séparément dans les listes consultées. Certains catalogues attribuent le kit à OQ70, OQ70/55 et OQ80, d’autres aussi à OQ90 ; les listes utilisent « OQ70-90 » comme plage de taille. L’exécution exacte suit le numéro sur la pièce, non une taille de coupleur supposée.</p>",
+        "bx_products_title": "Pièces OILQUICK souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Kits complémentaires et fiches cloison 1/2\" pour OQ70–OQ90 (p. ex. 4113605F / 65112080 cloison, fiche, écrou, joint torique complets)</li><li>Autres pièces de coupleur rapide et de raccord avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande OILQUICK",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. 4113605F) et 65112080 s’il est indiqué.</li><li><strong>Raccord :</strong> taille (listé : 1/2\") et cloison/fiche telles que sur la pièce.</li><li><strong>Taille :</strong> OQ70, OQ70/55, OQ80 ou OQ90 tels que sur le coupleur ; « OQ70-90 » seul ne suffit souvent pas.</li><li><strong>Photo :</strong> numéro sur la pièce et, s’il existe, plaque du coupleur rapide.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Pelles avec coupleur rapide automatique</li><li>Chargeuses sur pneus, machines de manutention, chariots élévateurs et grues</li><li>Accessoires hydrauliques (marteau, cisaille, grappin et autres)</li><li>Maintenance des coupleurs rapides et raccords hydrauliques</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type de coupleur (p. ex. OQ70 ou OQ90) si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces OILQUICK à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces OILQUICK en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne le code OILQUICK 4113605F ?",
+        "brand_faq_a3": "Dans les demandes listées, 4113605F figure comme 65112080 kit complémentaire OQ70-90 1/2\" composé de cloison, fiche, écrou et joint torique complets. Les listes publiques identifient 4113605 comme cloison 1/2\" courte et 65112080/5112080 comme kit de raccord court complet. Le suffixe F n’est pas documenté séparément dans les listes consultées ; l’attribution à OQ70, OQ70/55, OQ80 ou OQ90 suit le numéro sur la pièce, non une taille supposée.",
+        "brand_faq_q4": "Quelles pièces OILQUICK sont souvent demandées ?",
+        "brand_faq_a4": "Kits complémentaires et raccords hydrauliques pour coupleurs rapides de la série OQ, dont OQ70 et OQ90. Indiquez le numéro complet, pas seulement « OQ » ou « fiche 1/2\" ».",
+        "brand_faq_q5": "La taille OQ70 ou OQ90 suffit-elle sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car taille de raccord, longueur de cloison et contenu du kit diffèrent selon le numéro. Indiquez le numéro de la pièce physique. Cette page concerne les coupleurs rapides, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, type de coupleur et taille de raccord. Des photos floues sans numéros aident peu.",
+        "bx_note": "OILQUICK est un nom de systèmes de coupleurs rapides automatiques (Suède), dont les coupleurs OQ70 et OQ90, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "cembre": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "klauke",
+      "weidmuller",
+      "panduit",
+      "greenlee"
+    ],
+    "related_labels": {
+      "klauke": "Klauke",
+      "weidmuller": "Weidmuller",
+      "panduit": "Panduit",
+      "greenlee": "Greenlee"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/cembre.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/cembre.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/cembre.html#brand",
+          "name": "CEMBRE"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/cembre.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/cembre.html#brand"
+          },
+          "name": "CEMBRE"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/cembre.html#service",
+          "name": "Beschaffung von CEMBRE Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/cembre.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "CEMBRE Ersatzteile | ABCspareparts",
+        "meta_description": "CEMBRE Ersatzteile für Bahnschlagschrauber NR-11P, u. a. 6003137 (Kolben- und Zylinder-Kit). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "CEMBRE – Ersatzteile für Verbinder und Bahnschlagschrauber",
+        "brand_intro": "CEMBRE ist ein italienischer Hersteller elektrischer Verbinder und der zugehörigen Montagewerkzeuge. Öffentliche Angaben nennen die Gründung 1969 sowie elektrische Verbinder, hydraulische, mechanische, pneumatische und akkubetriebene Crimp- und Schneidwerkzeuge, Kabelverschraubungen, industrielle Kennzeichnung und Bahnausrüstung. Das gelistete Teil 6003137 ist als Kolben- und Zylinder-Kit für CEMBRE NR-11P geführt. Diese Seite betrifft Bahnschlagschrauber und Werkzeugersatzteile, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Schlagschrauber- und Verbinderteile über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über CEMBRE",
+        "bx_about_text": "<p>CEMBRE ist ein italienischer Hersteller. Öffentliche Quellen nennen elektrische Verbinder sowie hydraulische, mechanische, pneumatische und akkubetriebene Werkzeuge zum Crimpen und Schneiden, dazu Kabelverschraubungen, industrielle Kennzeichnung und Bahnausrüstung (Schienenkontakte, Bohrer, Schienensägen, Schlagschrauber). Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Gerätevariante. Diese Seite betrifft Bahnschlagschrauber, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen 6003137 als Kolben- und Zylinder-Kit für CEMBRE NR-11P. Öffentliche Betriebsanleitungen führen NR-11P als tragbaren benzinbetriebenen Zweitakt-Schlagschrauber für Bahn- und Industrieanwendungen: max. Drehmoment 2500 Nm, max. Bolzendurchmesser 33 mm, Vierkantantrieb 1\" (DIN 3121). Einige öffentliche Unterlagen bezeichnen denselben Gerätetyp auch als Nut Runner; Anleitung und Ersatzteilliste titeln NR-11P als Schlagschrauber. In der Ersatzteilliste steht 6003137 als Cylinder+Piston Kit in der Motortabelle (u. a. neben Zündkerze und Schalldämpfer). Die genaue Ausführung folgt der Nummer am Teil.</p>",
+        "bx_products_title": "CEMBRE-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Kolben- und Zylinder-Kits für Schlagschrauber NR-11P (z. B. 6003137)</li><li>Weitere Verbinder-, Crimp-, Schneid- und Bahnwerkzeugteile mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei CEMBRE-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. 6003137).</li><li><strong>Gerät:</strong> Typ NR-11P so wie am Schlagschrauber gekennzeichnet.</li><li><strong>Kit:</strong> Kolben- und Zylinder-Kit nicht mit hydraulischen Crimpwerkzeugen verwechseln; die Liste führt 6003137 bei den Motorteilen.</li><li><strong>Foto:</strong> Schild am Gerät und, falls vorhanden, Nummer auf dem Kit.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Bahn: Anziehen und Lösen von Schienenbefestigungen</li><li>Industrie- und Stahlbaumontage</li><li>Crimpen und Schneiden elektrischer Leiter</li><li>Instandhaltung von Schlagschraubern und Installationswerkzeugen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Gerätetyp (z. B. NR-11P), falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich CEMBRE-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts CEMBRE-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die CEMBRE-Nummer 6003137?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 6003137 als Kolben- und Zylinder-Kit für CEMBRE NR-11P geführt. Die öffentliche Ersatzteilliste nennt 6003137 Cylinder+Piston Kit in der Motortabelle des NR-11P. NR-11P ist laut Betriebsanleitung ein benzinbetriebener Zweitakt-Schlagschrauber (max. 2500 Nm, Bolzen bis 33 mm, 1\"-Vierkant). Einige Unterlagen nennen denselben Gerätetyp auch Nut Runner. Die genaue Ausführung folgt der Nummer am Teil.",
+        "brand_faq_q4": "Welche CEMBRE-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Motorkits für den Schlagschrauber NR-11P sowie Verbinder- und Crimpwerkzeugteile. Nennen Sie die volle Nummer, nicht nur „NR-11P“ oder „Kolbenkit“.",
+        "brand_faq_q5": "Reicht der Gerätetyp NR-11P ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Kits und Verschleißteile je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Bahnschlagschrauber, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Kit oder am Gerät und, wenn vorhanden, der Typ NR-11P. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "CEMBRE ist eine Marke für elektrische Verbinder und Montagewerkzeuge (Italien), einschließlich Bahnschlagschrauber NR-11P. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "CEMBRE spare parts | ABCspareparts",
+        "meta_description": "CEMBRE spare parts for NR-11P railway impact wrenches, including 6003137 (piston and cylinder kit). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "CEMBRE – spare parts for connectors and railway impact wrenches",
+        "brand_intro": "CEMBRE is an Italian manufacturer of electrical connectors and associated installation tools. Public sources cite a 1969 founding and electrical connectors, hydraulic, mechanical, pneumatic and battery-powered crimping and cutting tools, cable glands, industrial marking and railway equipment. Listed part 6003137 is recorded as a piston and cylinder kit for CEMBRE NR-11P. This page covers railway impact wrenches and tool spare parts, not a full product catalogue.",
+        "brand_intro_p2": "Request impact-wrench and connector parts through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About CEMBRE",
+        "bx_about_text": "<p>CEMBRE is an Italian manufacturer. Public sources cite electrical connectors and hydraulic, mechanical, pneumatic and battery-powered tools for crimping and cutting, plus cable glands, industrial marking and railway equipment (rail contacts, drills, rail saws, impact wrenches). The exact spare part is identified by its part number, not by an assumed tool variant. This page covers railway impact wrenches, not a full stock list.</p><p>Listed enquiries include 6003137 as a piston and cylinder kit for CEMBRE NR-11P. Public operation manuals describe NR-11P as a portable petrol two-stroke impact wrench for railway and industrial applications: maximum torque 2500 Nm, maximum bolt diameter 33 mm, 1\" square drive (DIN 3121). Some public documents also call this type a nut runner; the manual and spare-parts list title NR-11P as an impact wrench. In the spare-parts list, 6003137 is Cylinder+Piston Kit in the engine table (alongside spark plug and muffler, among others). The exact design follows the number on the part.</p>",
+        "bx_products_title": "CEMBRE parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Piston and cylinder kits for impact wrench NR-11P (e.g. 6003137)</li><li>Other connector, crimping, cutting and railway-tool parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a CEMBRE enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. 6003137).</li><li><strong>Tool:</strong> type NR-11P as marked on the impact wrench.</li><li><strong>Kit:</strong> do not confuse the piston and cylinder kit with hydraulic crimping tools; the list places 6003137 with engine parts.</li><li><strong>Photo:</strong> marking on the tool and, if present, the number on the kit.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Railway: tightening and loosening rail fasteners</li><li>Industrial and steel-structure assembly</li><li>Crimping and cutting of electrical conductors</li><li>Maintenance of impact wrenches and installation tools</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Tool type (e.g. NR-11P) if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request CEMBRE spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship CEMBRE parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is CEMBRE part 6003137?",
+        "brand_faq_a3": "Listed enquiries record 6003137 as a piston and cylinder kit for CEMBRE NR-11P. The public spare-parts list names 6003137 Cylinder+Piston Kit in the NR-11P engine table. According to the operation manual, NR-11P is a petrol two-stroke impact wrench (max. 2500 Nm, bolts up to 33 mm, 1\" square drive). Some documents also call this type a nut runner. The exact design follows the number on the part.",
+        "brand_faq_q4": "Which CEMBRE parts are often requested?",
+        "brand_faq_a4": "Engine kits for the NR-11P impact wrench, plus connector and crimping-tool parts. Give the full number, not only “NR-11P” or “piston kit”.",
+        "brand_faq_q5": "Is the NR-11P type enough without a part number?",
+        "brand_faq_a5": "Usually not, because kits and wear parts differ by number. State the number from the physical part. This page covers railway impact wrenches, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the kit or tool and, if present, type NR-11P. Blurry photos without numbers help little.",
+        "bx_note": "CEMBRE is a name for electrical connectors and installation tools (Italy), including the NR-11P railway impact wrench, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "CEMBRE Ricambi | ABCspareparts",
+        "meta_description": "CEMBRE ricambi per avvitatori a impulsi NR-11P, tra cui 6003137 (kit pistone e cilindro). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "CEMBRE – ricambi per connettori e avvitatori ferroviari a impulsi",
+        "brand_intro": "CEMBRE è un produttore italiano di connettori elettrici e degli utensili di installazione associati. Le fonti pubbliche citano la fondazione nel 1969 e connettori elettrici, utensili idraulici, meccanici, pneumatici e a batteria per crimpare e tagliare, pressacavi, marcatura industriale e attrezzature ferroviarie. Il ricambio elencato 6003137 figura come kit pistone e cilindro per CEMBRE NR-11P. Questa pagina riguarda avvitatori ferroviari a impulsi e ricambi utensile, non un catalogo completo.",
+        "brand_intro_p2": "Richieda ricambi per avvitatori e connettori tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è CEMBRE",
+        "bx_about_text": "<p>CEMBRE è un produttore italiano. Le fonti pubbliche citano connettori elettrici e utensili idraulici, meccanici, pneumatici e a batteria per crimpare e tagliare, oltre a pressacavi, marcatura industriale e attrezzature ferroviarie (contatti per rotaie, trapani, troncatrici, avvitatori a impulsi). Il ricambio esatto si identifica con il numero di parte, non con una variante di utensile ipotizzata. Questa pagina riguarda avvitatori ferroviari a impulsi, non un elenco completo di magazzino.</p><p>Le richieste elencate riguardano 6003137 come kit pistone e cilindro per CEMBRE NR-11P. I manuali d’uso pubblici descrivono NR-11P come avvitatore portatile a impulsi a benzina (due tempi) per applicazioni ferroviarie e industriali: coppia max. 2500 Nm, diametro max. bullone 33 mm, attacco quadro 1\" (DIN 3121). Alcuni documenti pubblici chiamano lo stesso tipo anche nut runner; il manuale e la lista ricambi titolano NR-11P come avvitatore a impulsi. Nella lista ricambi, 6003137 figura come Cylinder+Piston Kit nella tavola motore (insieme a candela e marmitta, tra gli altri). L’esecuzione esatta segue il numero sul pezzo.</p>",
+        "bx_products_title": "Ricambi CEMBRE richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Kit pistone e cilindro per avvitatore a impulsi NR-11P (es. 6003137)</li><li>Altri ricambi per connettori, crimpatura, taglio e utensili ferroviari con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta CEMBRE",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. 6003137).</li><li><strong>Utensile:</strong> tipo NR-11P come indicato sull’avvitatore.</li><li><strong>Kit:</strong> non confondere il kit pistone e cilindro con gli utensili idraulici di crimpatura; la lista colloca 6003137 tra i pezzi motore.</li><li><strong>Foto:</strong> marcatura dell’utensile e, se presente, numero sul kit.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Ferrovia: serraggio e allentamento di fissaggi rotaia</li><li>Montaggio industriale e di strutture in acciaio</li><li>Crimpatura e taglio di conduttori elettrici</li><li>Manutenzione di avvitatori a impulsi e utensili di installazione</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di utensile (es. NR-11P) se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi CEMBRE ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi CEMBRE in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice CEMBRE 6003137?",
+        "brand_faq_a3": "Nelle richieste elencate 6003137 figura come kit pistone e cilindro per CEMBRE NR-11P. La lista ricambi pubblica indica 6003137 Cylinder+Piston Kit nella tavola motore dell’NR-11P. Secondo il manuale, NR-11P è un avvitatore a impulsi a benzina due tempi (max. 2500 Nm, bulloni fino a 33 mm, quadro 1\"). Alcuni documenti chiamano lo stesso tipo anche nut runner. L’esecuzione esatta segue il numero sul pezzo.",
+        "brand_faq_q4": "Quali ricambi CEMBRE vengono chiesti di frequente?",
+        "brand_faq_a4": "Kit motore per l’avvitatore a impulsi NR-11P e ricambi per connettori e utensili di crimpatura. Indichi il numero completo, non solo «NR-11P» o «kit pistone».",
+        "brand_faq_q5": "Basta il tipo NR-11P senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché kit e parti di usura differiscono per numero. Indichi il numero del pezzo fisico. Questa pagina riguarda avvitatori ferroviari a impulsi, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul kit o sull’utensile e, se presente, il tipo NR-11P. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "CEMBRE è un nome di connettori elettrici e utensili di installazione (Italia), compreso l’avvitatore ferroviario a impulsi NR-11P, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "CEMBRE Recambios | ABCspareparts",
+        "meta_description": "CEMBRE recambios de atornilladores de impacto NR-11P, p. ej. 6003137 (kit de pistón y cilindro). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "CEMBRE – recambios de conectores y atornilladores ferroviarios de impacto",
+        "brand_intro": "CEMBRE es un fabricante italiano de conectores eléctricos y de las herramientas de instalación asociadas. Las fuentes públicas citan la fundación en 1969 y conectores eléctricos, herramientas hidráulicas, mecánicas, neumáticas y a batería para crimpar y cortar, prensaestopas, marcado industrial y equipos ferroviarios. El recambio listado 6003137 figura como kit de pistón y cilindro para CEMBRE NR-11P. Esta página cubre atornilladores ferroviarios de impacto y recambios de herramienta, no un catálogo completo.",
+        "brand_intro_p2": "Solicite recambios de atornillador y conector a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre CEMBRE",
+        "bx_about_text": "<p>CEMBRE es un fabricante italiano. Las fuentes públicas citan conectores eléctricos y herramientas hidráulicas, mecánicas, neumáticas y a batería para crimpar y cortar, además de prensaestopas, marcado industrial y equipos ferroviarios (contactos de rail, taladros, tronzadoras, atornilladores de impacto). El recambio exacto se identifica por el número de pieza, no por una variante de herramienta supuesta. Esta página cubre atornilladores ferroviarios de impacto, no un listado completo de stock.</p><p>Las solicitudes listadas cubren 6003137 como kit de pistón y cilindro para CEMBRE NR-11P. Los manuales de uso públicos describen NR-11P como atornillador portátil de impacto de gasolina (dos tiempos) para aplicaciones ferroviarias e industriales: par máx. 2500 Nm, diámetro máx. de perno 33 mm, accionamiento cuadrado 1\" (DIN 3121). Algunos documentos públicos llaman al mismo tipo también nut runner; el manual y la lista de recambios titulan NR-11P como atornillador de impacto. En la lista de recambios, 6003137 figura como Cylinder+Piston Kit en la tabla del motor (junto a bujía y silenciador, entre otros). El diseño exacto sigue el número de la pieza.</p>",
+        "bx_products_title": "Recambios CEMBRE solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Kits de pistón y cilindro para atornillador de impacto NR-11P (p. ej. 6003137)</li><li>Otros recambios de conectores, crimpado, corte y herramientas ferroviarias con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud CEMBRE",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. 6003137).</li><li><strong>Herramienta:</strong> tipo NR-11P según el marcado del atornillador.</li><li><strong>Kit:</strong> no confunda el kit de pistón y cilindro con herramientas hidráulicas de crimpado; la lista sitúa 6003137 entre las piezas del motor.</li><li><strong>Foto:</strong> marcado de la herramienta y, si existe, el número en el kit.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Ferrocarril: apriete y afloje de fijaciones de rail</li><li>Montaje industrial y de estructuras de acero</li><li>Crimpado y corte de conductores eléctricos</li><li>Mantenimiento de atornilladores de impacto y herramientas de instalación</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de herramienta (p. ej. NR-11P) si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios CEMBRE a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas CEMBRE en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código CEMBRE 6003137?",
+        "brand_faq_a3": "En las solicitudes listadas, 6003137 figura como kit de pistón y cilindro para CEMBRE NR-11P. La lista de recambios pública indica 6003137 Cylinder+Piston Kit en la tabla del motor del NR-11P. Según el manual, NR-11P es un atornillador de impacto de gasolina de dos tiempos (máx. 2500 Nm, pernos hasta 33 mm, cuadrado 1\"). Algunos documentos llaman al mismo tipo también nut runner. El diseño exacto sigue el número de la pieza.",
+        "brand_faq_q4": "¿Qué recambios CEMBRE se solicitan con frecuencia?",
+        "brand_faq_a4": "Kits de motor para el atornillador de impacto NR-11P y recambios de conectores y herramientas de crimpado. Indique el número completo, no solo «NR-11P» o «kit de pistón».",
+        "brand_faq_q5": "¿Basta el tipo NR-11P sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque kits y piezas de desgaste varían según el número. Indique el número de la pieza física. Esta página cubre atornilladores ferroviarios de impacto, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en el kit o en la herramienta y, si existe, el tipo NR-11P. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "CEMBRE es un nombre de conectores eléctricos y herramientas de instalación (Italia), incluido el atornillador ferroviario de impacto NR-11P, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "CEMBRE Pièces | ABCspareparts",
+        "meta_description": "CEMBRE pièces pour boulonneuses à percussions NR-11P, dont 6003137 (kit piston et cylindre). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "CEMBRE – pièces pour connecteurs et boulonneuses ferroviaires à percussions",
+        "brand_intro": "CEMBRE est un fabricant italien de connecteurs électriques et des outils d’installation associés. Les sources publiques citent la fondation en 1969 ainsi que connecteurs électriques, outils hydrauliques, mécaniques, pneumatiques et sur batterie pour sertir et couper, presse-étoupes, marquage industriel et équipements ferroviaires. La pièce listée 6003137 figure comme kit piston et cylindre pour CEMBRE NR-11P. Cette page concerne les boulonneuses ferroviaires à percussions et les pièces d’outil, non un catalogue complet.",
+        "brand_intro_p2": "Demandez pièces de boulonneuse et de connecteur via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de CEMBRE",
+        "bx_about_text": "<p>CEMBRE est un fabricant italien. Les sources publiques citent des connecteurs électriques et des outils hydrauliques, mécaniques, pneumatiques et sur batterie pour sertir et couper, ainsi que presse-étoupes, marquage industriel et équipements ferroviaires (contacts de rail, perceuses, tronçonneuses, boulonneuses à percussions). La pièce exacte s’identifie par son numéro, non par une variante d’outil supposée. Cette page concerne les boulonneuses ferroviaires à percussions, non une liste complète de stock.</p><p>Les demandes listées concernent 6003137 comme kit piston et cylindre pour CEMBRE NR-11P. Les notices d’emploi publiques décrivent NR-11P comme boulonneuse portable à percussions à essence (deux temps) pour applications ferroviaires et industrielles : couple max. 2500 Nm, diamètre max. de boulon 33 mm, carré d’entraînement 1\" (DIN 3121). Certains documents publics appellent aussi ce type nut runner ; la notice et la liste de pièces titrent NR-11P comme boulonneuse à percussions. Dans la liste de pièces, 6003137 figure comme Cylinder+Piston Kit dans le tableau moteur (avec bougie et silencieux, entre autres). L’exécution exacte suit le numéro sur la pièce.</p>",
+        "bx_products_title": "Pièces CEMBRE souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Kits piston et cylindre pour boulonneuse à percussions NR-11P (p. ex. 6003137)</li><li>Autres pièces de connecteurs, sertissage, coupe et outils ferroviaires avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande CEMBRE",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. 6003137).</li><li><strong>Outil :</strong> type NR-11P tel que marqué sur la boulonneuse.</li><li><strong>Kit :</strong> ne pas confondre le kit piston et cylindre avec les outils hydrauliques de sertissage ; la liste place 6003137 parmi les pièces moteur.</li><li><strong>Photo :</strong> marquage de l’outil et, s’il existe, numéro sur le kit.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Ferroviaire : serrage et desserrage des fixations de rail</li><li>Montage industriel et de structures en acier</li><li>Sertissage et coupe de conducteurs électriques</li><li>Maintenance des boulonneuses à percussions et outils d’installation</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type d’outil (p. ex. NR-11P) si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces CEMBRE à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces CEMBRE en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne le code CEMBRE 6003137 ?",
+        "brand_faq_a3": "Dans les demandes listées, 6003137 figure comme kit piston et cylindre pour CEMBRE NR-11P. La liste de pièces publique indique 6003137 Cylinder+Piston Kit dans le tableau moteur du NR-11P. Selon la notice, NR-11P est une boulonneuse à percussions à essence deux temps (max. 2500 Nm, boulons jusqu’à 33 mm, carré 1\"). Certains documents appellent aussi ce type nut runner. L’exécution exacte suit le numéro sur la pièce.",
+        "brand_faq_q4": "Quelles pièces CEMBRE sont souvent demandées ?",
+        "brand_faq_a4": "Kits moteur pour la boulonneuse à percussions NR-11P et pièces de connecteurs et d’outils de sertissage. Indiquez le numéro complet, pas seulement « NR-11P » ou « kit piston ».",
+        "brand_faq_q5": "Le type NR-11P suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car kits et pièces d’usure diffèrent selon le numéro. Indiquez le numéro de la pièce physique. Cette page concerne les boulonneuses ferroviaires à percussions, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur le kit ou l’outil et, s’il existe, le type NR-11P. Des photos floues sans numéros aident peu.",
+        "bx_note": "CEMBRE est un nom de connecteurs électriques et d’outils d’installation (Italie), dont la boulonneuse ferroviaire à percussions NR-11P, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
   }
 }
