@@ -40928,7 +40928,7 @@
       }
     }
   },
-"kennametal": {
+  "kennametal": {
     "intro": "",
     "products": [],
     "applications": [],
@@ -43205,6 +43205,866 @@
         "brand_faq_q6": "Que doivent montrer les photos ?",
         "brand_faq_a6": "Le numéro sur le kit ou l’outil et, s’il existe, le type NR-11P. Des photos floues sans numéros aident peu.",
         "bx_note": "CEMBRE est un nom de connecteurs électriques et d’outils d’installation (Italie), dont la boulonneuse ferroviaire à percussions NR-11P, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "eaton": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "hydac",
+      "parker",
+      "schneider-electric",
+      "abb",
+      "siemens",
+      "eaton-moeller"
+    ],
+    "related_labels": {
+      "hydac": "Hydac",
+      "parker": "Parker",
+      "schneider-electric": "Schneider Electric",
+      "abb": "ABB",
+      "siemens": "Siemens",
+      "eaton-moeller": "Eaton Moeller"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/eaton.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/eaton.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/eaton.html#brand",
+          "name": "Eaton"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/eaton.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/eaton.html#brand"
+          },
+          "name": "Eaton"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/eaton.html#service",
+          "name": "Beschaffung von Eaton Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/eaton.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Eaton Ersatzteile | ABCspareparts",
+        "meta_description": "Eaton Ersatzteile für Hydraulikfilter 01.E, u. a. 300258 (Druckfilterelement 25 VG, 20 µm). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Eaton – Ersatzteile für Power Management und Hydraulikfilter",
+        "brand_intro": "Eaton ist ein US-amerikanischer Hersteller für Power Management. Öffentliche Angaben nennen die Gründung 1911 sowie elektrische Verteilung und Schaltanlagen (einschließlich Moeller, 2008 übernommen), industrielle und hydraulische Filtration sowie Hydraulik und Pneumatik. Das gelistete Teil 300258 ist als EATON Oil Filter Element geführt. Öffentliche Produktdaten identifizieren 300258 als Druckfilterelement 01.E 450.25VG.HR.E.P (Glasfaserflies VG, Nenngröße 450, Abscheidegrad 20 µm, Differenzdruckfestigkeit 160 bar). Diese Seite betrifft Hydraulikfilterelemente, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Hydraulikfilter- und Schaltanlagenteile über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über Eaton",
+        "bx_about_text": "<p>Eaton ist ein US-amerikanischer Hersteller. Öffentliche Quellen nennen Power Management: elektrische Verteilung und Schaltanlagen, industrielle und hydraulische Filtration sowie Hydraulik und Pneumatik. Die Gründung wird mit 1911 angegeben; 1911 investierte Joseph Eaton in die erste zahnradgetriebene Lkw-Achse. 2008 übernahm Eaton Moeller (Niederspannungsschutz und Industriesteuerung). 2011 übernahm Eaton Internormen (hydraulische Filtration und Instrumentierung). Öffentliche Angaben nennen, dass die Hydraulik-Sparte 2021 veräußert wurde, die Filtration einschließlich hydraulischer Filterelemente jedoch bei Eaton verblieb. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Baureihe. Diese Seite betrifft Hydraulikfilter, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen 300258 als EATON Oil Filter Element. Öffentliche Produktdaten führen 300258 als Eaton 01.E Pressure Filter Element, Modellcode 01.E 450.25VG.HR.E.P.-: Filterfeinheit 25 VG, Glasfaserflies (VG), Abscheidegrad 20,0 µm, Nenngröße 450, Länge 415 mm, Gewicht 1,3 kg, Nitrildichtung, Differenzdruckfestigkeit 160 bar (2320 psi), u. a. ISO 16889. Derselbe Katalogcode erscheint in Listen auch unter Internormen; nach der Übernahme 2011 wird er bei Eaton geführt. Die genaue Ausführung folgt der Nummer am Teil, nicht einer angenommenen Gehäusegröße.</p>",
+        "bx_products_title": "Eaton-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Druckfilterelemente der Reihe 01.E (z. B. 300258 / 01.E 450.25VG.HR.E.P, Glasfaserflies 25 VG, 20 µm)</li><li>Weitere Hydraulikfilter- und Schaltanlagenteile mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei Eaton-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Element oder aus der Stückliste (z. B. 300258) sowie Modellcode 01.E 450.25VG.HR.E.P, falls angegeben.</li><li><strong>Filter:</strong> Feinheit (gelistet: 25 VG / 20 µm), Medium (VG) und Dichtung (Nitril) so wie am Teil gekennzeichnet.</li><li><strong>Größe:</strong> Nenngröße 450 und Baulänge nicht mit Rücklauf- oder Saugelementen verwechseln; 01.E ist als Druckfilterelement angegeben.</li><li><strong>Foto:</strong> Nummer am Element und, falls vorhanden, Typenschild des Filtergehäuses.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Druckleitungsfilter in Hydraulikanlagen (Ventile, Hydraulikmotoren)</li><li>Mobile und stationäre Hydraulik, Schmierölkreisläufe</li><li>Niederspannungsverteilung und Industriesteuerung (Moeller)</li><li>Instandhaltung von Filterelementen und Schaltgeräten</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Modellcode oder Filtergehäuse, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Eaton-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Eaton-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die Eaton-Nummer 300258?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 300258 als EATON Oil Filter Element geführt. Öffentliche Produktdaten nennen 300258 als Druckfilterelement 01.E 450.25VG.HR.E.P.- (25 VG Glasfaserflies, 20 µm, Nenngröße 450, 415 mm, Nitril, 160 bar). Derselbe Katalogcode erscheint in Listen auch unter Internormen. Die genaue Ausführung folgt der Nummer am Teil.",
+        "brand_faq_q4": "Welche Eaton-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Hydraulik-Druckfilterelemente der Reihe 01.E sowie Schaltanlagen- und Steuerungsteile. Nennen Sie die volle Nummer, nicht nur „Eaton-Filter“ oder „01.E“.",
+        "brand_faq_q5": "Reicht die Baureihe 01.E ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Feinheit, Medium, Dichtung und Nenngröße je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Hydraulikfilter, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Element und, wenn vorhanden, Modellcode und Gehäusetyp. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Eaton ist eine Marke für Power Management (Vereinigte Staaten), einschließlich elektrischer Verteilung, Hydraulikfiltration und Filterelement 01.E / 300258. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Eaton spare parts | ABCspareparts",
+        "meta_description": "Eaton spare parts for 01.E hydraulic pressure filters, including 300258 (25 VG, 20 µm element). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Eaton – spare parts for power management and hydraulic filters",
+        "brand_intro": "Eaton is a US power management manufacturer. Public sources cite a 1911 founding and electrical distribution and switchgear (including Moeller, acquired in 2008), industrial and hydraulic filtration, and hydraulics and pneumatics. Listed part 300258 is recorded as EATON Oil Filter Element. Public product data identify 300258 as pressure filter element 01.E 450.25VG.HR.E.P (glass-fiber fleece VG, size 450, 20 µm retention, 160 bar differential). This page covers hydraulic filter elements, not a full product catalogue.",
+        "brand_intro_p2": "Request hydraulic-filter and switchgear parts through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About Eaton",
+        "bx_about_text": "<p>Eaton is a US manufacturer. Public sources cite power management: electrical distribution and switchgear, industrial and hydraulic filtration, and hydraulics and pneumatics. Founding is given as 1911; in 1911 Joseph Eaton invested in the first gear-driven truck axle. In 2008 Eaton acquired Moeller (low-voltage protection and industrial controls). In 2011 Eaton acquired Internormen (hydraulic filtration and instrumentation). Public sources state that the hydraulics business was sold in 2021, while filtration including hydraulic filter elements remained with Eaton. The exact spare part is identified by its part number, not by an assumed series. This page covers hydraulic filters, not a full stock list.</p><p>Listed enquiries include 300258 as EATON Oil Filter Element. Public product data list 300258 as Eaton 01.E Pressure Filter Element, model code 01.E 450.25VG.HR.E.P.-: fineness 25 VG, glass-fiber fleece (VG), retention 20.0 µm, size 450, length 415 mm, weight 1.3 kg, nitrile seal, differential 160 bar (2320 psi), including ISO 16889. The same catalog number also appears in Internormen lists; after the 2011 acquisition it is listed under Eaton. The exact design follows the number on the part, not an assumed housing size.</p>",
+        "bx_products_title": "Eaton parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>01.E-series pressure filter elements (e.g. 300258 / 01.E 450.25VG.HR.E.P, glass-fiber fleece 25 VG, 20 µm)</li><li>Other hydraulic-filter and switchgear parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in an Eaton enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the element or bill of materials (e.g. 300258) and model code 01.E 450.25VG.HR.E.P if stated.</li><li><strong>Filter:</strong> fineness (listed: 25 VG / 20 µm), media (VG) and seal (nitrile) as marked on the part.</li><li><strong>Size:</strong> size 450 and length; do not confuse with return-line or suction elements; 01.E is stated as a pressure filter element.</li><li><strong>Photo:</strong> number on the element and, if present, the filter-housing nameplate.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Pressure-line filters in hydraulic systems (valves, hydraulic motors)</li><li>Mobile and stationary hydraulics, lubrication-oil circuits</li><li>Low-voltage distribution and industrial control (Moeller)</li><li>Maintenance of filter elements and switchgear</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Model code or filter housing if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Eaton spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Eaton parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is Eaton part 300258?",
+        "brand_faq_a3": "Listed enquiries record 300258 as EATON Oil Filter Element. Public product data name 300258 as pressure filter element 01.E 450.25VG.HR.E.P.- (25 VG glass-fiber fleece, 20 µm, size 450, 415 mm, nitrile, 160 bar). The same catalog number also appears under Internormen. The exact design follows the number on the part.",
+        "brand_faq_q4": "Which Eaton parts are often requested?",
+        "brand_faq_a4": "Hydraulic pressure filter elements of series 01.E, plus switchgear and control parts. Give the full number, not only “Eaton filter” or “01.E”.",
+        "brand_faq_q5": "Is the 01.E series enough without a part number?",
+        "brand_faq_a5": "Usually not, because fineness, media, seal and size differ by number. State the number from the physical part. This page covers hydraulic filters, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the element and, if present, model code and housing type. Blurry photos without numbers help little.",
+        "bx_note": "Eaton is a name for power management (United States), including electrical distribution, hydraulic filtration and filter element 01.E / 300258, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Eaton Ricambi | ABCspareparts",
+        "meta_description": "Eaton ricambi per filtri idraulici 01.E, tra cui 300258 (elemento 25 VG, 20 µm). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Eaton – ricambi per power management e filtri idraulici",
+        "brand_intro": "Eaton è un produttore statunitense di power management. Le fonti pubbliche citano la fondazione nel 1911 e la distribuzione elettrica e i quadri (compreso Moeller, acquisito nel 2008), la filtrazione industriale e idraulica nonché idraulica e pneumatica. Il ricambio elencato 300258 figura come EATON Oil Filter Element. I dati prodotto pubblici identificano 300258 come elemento filtrante in pressione 01.E 450.25VG.HR.E.P (feltro in fibra di vetro VG, taglia 450, ritenzione 20 µm, 160 bar di differenziale). Questa pagina riguarda elementi filtranti idraulici, non un catalogo completo.",
+        "brand_intro_p2": "Richieda ricambi per filtri idraulici e quadri tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è Eaton",
+        "bx_about_text": "<p>Eaton è un produttore statunitense. Le fonti pubbliche citano il power management: distribuzione elettrica e quadri, filtrazione industriale e idraulica, idraulica e pneumatica. La fondazione è indicata nel 1911; nel 1911 Joseph Eaton investì nel primo assale per autocarro a ingranaggi. Nel 2008 Eaton acquisì Moeller (protezione in bassa tensione e controlli industriali). Nel 2011 Eaton acquisì Internormen (filtrazione idraulica e strumentazione). Le fonti pubbliche indicano che il ramo idraulica fu ceduto nel 2021, mentre la filtrazione, compresi gli elementi filtranti idraulici, restò in Eaton. Il ricambio esatto si identifica con il numero di parte, non con una serie ipotizzata. Questa pagina riguarda filtri idraulici, non un elenco completo di magazzino.</p><p>Le richieste elencate riguardano 300258 come EATON Oil Filter Element. I dati prodotto pubblici indicano 300258 come Eaton 01.E Pressure Filter Element, codice modello 01.E 450.25VG.HR.E.P.-: finezza 25 VG, feltro in fibra di vetro (VG), ritenzione 20,0 µm, taglia 450, lunghezza 415 mm, peso 1,3 kg, guarnizione nitrile, differenziale 160 bar (2320 psi), tra cui ISO 16889. Lo stesso codice catalogo compare anche in liste Internormen; dopo l’acquisizione del 2011 è elencato sotto Eaton. L’esecuzione esatta segue il numero sul pezzo, non una taglia di alloggiamento ipotizzata.</p>",
+        "bx_products_title": "Ricambi Eaton richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Elementi filtranti in pressione della serie 01.E (es. 300258 / 01.E 450.25VG.HR.E.P, feltro in fibra di vetro 25 VG, 20 µm)</li><li>Altri ricambi per filtri idraulici e quadri con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Eaton",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dall’elemento o dalla distinta (es. 300258) e codice modello 01.E 450.25VG.HR.E.P se indicato.</li><li><strong>Filtro:</strong> finezza (elenco: 25 VG / 20 µm), mezzo (VG) e guarnizione (nitrile) come sul pezzo.</li><li><strong>Taglia:</strong> taglia 450 e lunghezza; non confondere con elementi di ritorno o aspirazione; 01.E è indicato come elemento in pressione.</li><li><strong>Foto:</strong> numero sull’elemento e, se presente, targhetta dell’alloggiamento.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Filtri in linea di pressione in impianti idraulici (valvole, motori idraulici)</li><li>Idraulica mobile e stazionaria, circuiti di olio di lubrificazione</li><li>Distribuzione in bassa tensione e controllo industriale (Moeller)</li><li>Manutenzione di elementi filtranti e apparecchiature di quadro</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Codice modello o alloggiamento filtro se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Eaton ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Eaton in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice Eaton 300258?",
+        "brand_faq_a3": "Nelle richieste elencate 300258 figura come EATON Oil Filter Element. I dati prodotto pubblici indicano 300258 come elemento filtrante in pressione 01.E 450.25VG.HR.E.P.- (feltro 25 VG, 20 µm, taglia 450, 415 mm, nitrile, 160 bar). Lo stesso codice compare anche sotto Internormen. L’esecuzione esatta segue il numero sul pezzo.",
+        "brand_faq_q4": "Quali ricambi Eaton vengono chiesti di frequente?",
+        "brand_faq_a4": "Elementi filtranti in pressione della serie 01.E e ricambi per quadri e controlli. Indichi il numero completo, non solo «filtro Eaton» o «01.E».",
+        "brand_faq_q5": "Basta la serie 01.E senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché finezza, mezzo, guarnizione e taglia differiscono per numero. Indichi il numero del pezzo fisico. Questa pagina riguarda filtri idraulici, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sull’elemento e, se presente, codice modello e tipo di alloggiamento. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Eaton è un nome di power management (Stati Uniti), compresa la distribuzione elettrica, la filtrazione idraulica e l’elemento 01.E / 300258, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Eaton Recambios | ABCspareparts",
+        "meta_description": "Eaton recambios de filtros hidráulicos 01.E, p. ej. 300258 (elemento 25 VG, 20 µm). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Eaton – recambios de power management y filtros hidráulicos",
+        "brand_intro": "Eaton es un fabricante estadounidense de power management. Las fuentes públicas citan la fundación en 1911 y la distribución eléctrica y los cuadros (incluido Moeller, adquirido en 2008), la filtración industrial e hidráulica, e hidráulica y neumática. El recambio listado 300258 figura como EATON Oil Filter Element. Los datos de producto públicos identifican 300258 como elemento filtrante de presión 01.E 450.25VG.HR.E.P (velo de fibra de vidrio VG, tamaño 450, retención 20 µm, 160 bar de diferencial). Esta página cubre elementos filtrantes hidráulicos, no un catálogo completo.",
+        "brand_intro_p2": "Solicite recambios de filtro hidráulico y cuadro a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre Eaton",
+        "bx_about_text": "<p>Eaton es un fabricante estadounidense. Las fuentes públicas citan power management: distribución eléctrica y cuadros, filtración industrial e hidráulica, e hidráulica y neumática. La fundación se indica en 1911; en 1911 Joseph Eaton invirtió en el primer eje de camión accionado por engranajes. En 2008 Eaton adquirió Moeller (protección de baja tensión y control industrial). En 2011 Eaton adquirió Internormen (filtración hidráulica e instrumentación). Las fuentes públicas indican que el negocio de hidráulica se vendió en 2021, mientras que la filtración, incluidos los elementos filtrantes hidráulicos, permaneció en Eaton. El recambio exacto se identifica por el número de pieza, no por una serie supuesta. Esta página cubre filtros hidráulicos, no un listado completo de stock.</p><p>Las solicitudes listadas cubren 300258 como EATON Oil Filter Element. Los datos de producto públicos indican 300258 como Eaton 01.E Pressure Filter Element, código de modelo 01.E 450.25VG.HR.E.P.-: finura 25 VG, velo de fibra de vidrio (VG), retención 20,0 µm, tamaño 450, longitud 415 mm, peso 1,3 kg, junta de nitrilo, diferencial 160 bar (2320 psi), incluida ISO 16889. El mismo código de catálogo aparece también en listas Internormen; tras la adquisición de 2011 figura bajo Eaton. El diseño exacto sigue el número de la pieza, no un tamaño de carcasa supuesto.</p>",
+        "bx_products_title": "Recambios Eaton solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Elementos filtrantes de presión de la serie 01.E (p. ej. 300258 / 01.E 450.25VG.HR.E.P, velo de fibra de vidrio 25 VG, 20 µm)</li><li>Otros recambios de filtros hidráulicos y cuadros con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud Eaton",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del elemento o de la lista (p. ej. 300258) y código de modelo 01.E 450.25VG.HR.E.P si está indicado.</li><li><strong>Filtro:</strong> finura (listado: 25 VG / 20 µm), medio (VG) y junta (nitrilo) según la pieza.</li><li><strong>Tamaño:</strong> tamaño 450 y longitud; no confundir con elementos de retorno o succión; 01.E se indica como elemento de presión.</li><li><strong>Foto:</strong> número en el elemento y, si existe, placa de la carcasa.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Filtros de línea de presión en sistemas hidráulicos (válvulas, motores hidráulicos)</li><li>Hidráulica móvil y estacionaria, circuitos de aceite de lubricación</li><li>Distribución de baja tensión y control industrial (Moeller)</li><li>Mantenimiento de elementos filtrantes y aparamenta</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Código de modelo o carcasa de filtro si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Eaton a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Eaton en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código Eaton 300258?",
+        "brand_faq_a3": "En las solicitudes listadas, 300258 figura como EATON Oil Filter Element. Los datos de producto públicos indican 300258 como elemento filtrante de presión 01.E 450.25VG.HR.E.P.- (velo 25 VG, 20 µm, tamaño 450, 415 mm, nitrilo, 160 bar). El mismo código aparece también bajo Internormen. El diseño exacto sigue el número de la pieza.",
+        "brand_faq_q4": "¿Qué recambios Eaton se solicitan con frecuencia?",
+        "brand_faq_a4": "Elementos filtrantes de presión de la serie 01.E y recambios de cuadros y control. Indique el número completo, no solo «filtro Eaton» o «01.E».",
+        "brand_faq_q5": "¿Basta la serie 01.E sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque finura, medio, junta y tamaño varían según el número. Indique el número de la pieza física. Esta página cubre filtros hidráulicos, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en el elemento y, si existe, código de modelo y tipo de carcasa. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Eaton es un nombre de power management (Estados Unidos), incluida la distribución eléctrica, la filtración hidráulica y el elemento 01.E / 300258, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Eaton Pièces | ABCspareparts",
+        "meta_description": "Eaton pièces pour filtres hydrauliques 01.E, dont 300258 (élément 25 VG, 20 µm). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Eaton – pièces pour power management et filtres hydrauliques",
+        "brand_intro": "Eaton est un fabricant américain de power management. Les sources publiques citent la fondation en 1911 ainsi que la distribution électrique et les tableaux (dont Moeller, acquis en 2008), la filtration industrielle et hydraulique, ainsi que l’hydraulique et la pneumatique. La pièce listée 300258 figure comme EATON Oil Filter Element. Les données produit publiques identifient 300258 comme élément filtrant en pression 01.E 450.25VG.HR.E.P (voile fibre de verre VG, taille 450, rétention 20 µm, 160 bar de différentiel). Cette page concerne les éléments filtrants hydrauliques, non un catalogue complet.",
+        "brand_intro_p2": "Demandez pièces de filtre hydraulique et de tableau via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos d’Eaton",
+        "bx_about_text": "<p>Eaton est un fabricant américain. Les sources publiques citent le power management : distribution électrique et tableaux, filtration industrielle et hydraulique, hydraulique et pneumatique. La fondation est indiquée en 1911 ; en 1911 Joseph Eaton investit dans le premier essieu de camion à engrenages. En 2008 Eaton a acquis Moeller (protection basse tension et commandes industrielles). En 2011 Eaton a acquis Internormen (filtration hydraulique et instrumentation). Les sources publiques indiquent que l’activité hydraulique a été cédée en 2021, tandis que la filtration, y compris les éléments filtrants hydrauliques, est restée chez Eaton. La pièce exacte s’identifie par son numéro, non par une série supposée. Cette page concerne les filtres hydrauliques, non une liste complète de stock.</p><p>Les demandes listées concernent 300258 comme EATON Oil Filter Element. Les données produit publiques indiquent 300258 comme Eaton 01.E Pressure Filter Element, code modèle 01.E 450.25VG.HR.E.P.- : finesse 25 VG, voile fibre de verre (VG), rétention 20,0 µm, taille 450, longueur 415 mm, poids 1,3 kg, joint nitrile, différentiel 160 bar (2320 psi), dont ISO 16889. Le même code catalogue apparaît aussi dans des listes Internormen ; après l’acquisition de 2011 il est listé sous Eaton. L’exécution exacte suit le numéro sur la pièce, non une taille de boîtier supposée.</p>",
+        "bx_products_title": "Pièces Eaton souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Éléments filtrants en pression de la série 01.E (p. ex. 300258 / 01.E 450.25VG.HR.E.P, voile fibre de verre 25 VG, 20 µm)</li><li>Autres pièces de filtres hydrauliques et de tableaux avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Eaton",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet de l’élément ou de la nomenclature (p. ex. 300258) et code modèle 01.E 450.25VG.HR.E.P s’il est indiqué.</li><li><strong>Filtre :</strong> finesse (listé : 25 VG / 20 µm), média (VG) et joint (nitrile) tels que sur la pièce.</li><li><strong>Taille :</strong> taille 450 et longueur ; ne pas confondre avec des éléments de retour ou d’aspiration ; 01.E est indiqué comme élément en pression.</li><li><strong>Photo :</strong> numéro sur l’élément et, s’il existe, plaque du boîtier.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Filtres de ligne de pression dans les systèmes hydrauliques (vannes, moteurs hydrauliques)</li><li>Hydraulique mobile et stationnaire, circuits d’huile de lubrification</li><li>Distribution basse tension et commande industrielle (Moeller)</li><li>Maintenance des éléments filtrants et de l’appareillage</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Code modèle ou boîtier de filtre si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Eaton à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Eaton en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne le code Eaton 300258 ?",
+        "brand_faq_a3": "Dans les demandes listées, 300258 figure comme EATON Oil Filter Element. Les données produit publiques indiquent 300258 comme élément filtrant en pression 01.E 450.25VG.HR.E.P.- (voile 25 VG, 20 µm, taille 450, 415 mm, nitrile, 160 bar). Le même code apparaît aussi sous Internormen. L’exécution exacte suit le numéro sur la pièce.",
+        "brand_faq_q4": "Quelles pièces Eaton sont souvent demandées ?",
+        "brand_faq_a4": "Éléments filtrants en pression de la série 01.E et pièces de tableaux et de commande. Indiquez le numéro complet, pas seulement « filtre Eaton » ou « 01.E ».",
+        "brand_faq_q5": "La série 01.E suffit-elle sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car finesse, média, joint et taille diffèrent selon le numéro. Indiquez le numéro de la pièce physique. Cette page concerne les filtres hydrauliques, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur l’élément et, s’il existe, code modèle et type de boîtier. Des photos floues sans numéros aident peu.",
+        "bx_note": "Eaton est un nom de power management (États-Unis), dont la distribution électrique, la filtration hydraulique et l’élément 01.E / 300258, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "leister": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "wittmann",
+      "arburg",
+      "krauss-maffei",
+      "sika"
+    ],
+    "related_labels": {
+      "wittmann": "WITTMANN",
+      "arburg": "ARBURG",
+      "krauss-maffei": "KRAUSS MAFFEI",
+      "sika": "Sika"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/leister.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/leister.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/leister.html#brand",
+          "name": "Leister"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/leister.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/leister.html#brand"
+          },
+          "name": "Leister"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/leister.html#service",
+          "name": "Beschaffung von Leister Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/leister.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Leister Ersatzteile | ABCspareparts",
+        "meta_description": "Leister Ersatzteile für Saum- und Kederführung, u. a. 157.879 (schwere Materialien). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Leister – Ersatzteile für Kunststoffschweißen und Heißluft",
+        "brand_intro": "Leister ist ein schweizerischer Hersteller von Kunststoffschweißgeräten, Heißluftwerkzeugen, Prozesswärme und Laserschweißsystemen für Kunststoffe. Öffentliche Angaben nennen die Gründung 1949 und den Übergang zur schweizerischen Firma, nachdem die Produktion vollständig in die Schweiz verlegt wurde. Das gelistete Teil 157.879 ist als Saum- und Kederführung für schwere Materialien geführt. Öffentliche Produktdaten nennen 157.879 als einstellbare Saum- und Kederführung für schwere Materialien (Saumschweißen und Kederschweißen). Diese Seite betrifft Saum- und Kederführungen, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Kunststoffschweiß- und Führungszubehör über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über Leister",
+        "bx_about_text": "<p>Leister ist ein schweizerischer Hersteller. Öffentliche Quellen nennen Kunststoffschweißen mit Heißluft, Extrusion und Heizkeil, industrielle Prozesswärme (Heißluft und Infrarot) sowie Laserschweißen von Kunststoffen. Die Gründung wird mit 1949 angegeben; 1954 entstand das Heißluftgerät KOMBI zum Schweißen von Thermoplasten. Prozesswärme (Lufterhitzer und Gebläse) wird ab 1967 genannt. Laserschweißsysteme für Kunststoffe werden öffentlich als weiteres Geschäftsfeld geführt, mit ersten schlüsselfertigen Anlagen um die Jahrtausendwende. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Maschine. Diese Seite betrifft Saum- und Kederführungen, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen 157.879 als Saum- und Kederführung für schwere Materialien. Die öffentliche Artikelbeschreibung lautet einstellbare Saum- und Kederführung für schwere Materialien, Nahttypen Saumschweißen und Kederschweißen, Ursprung Schweiz. 156.472 ist als einstellbare Saum- und Kederführung ohne den Zusatz „schwere Materialien“ geführt und steht im Lieferumfang der stationären Saumschweißmaschine HEMTEK ST. Die öffentliche Artikelbeschreibung zu 157.879 nennt keinen Maschinentyp; Händlerlisten ordnen 157.879 HEMTEK ST als Variante für schwere Materialien zu. Die genaue Zuordnung folgt der Nummer am Teil, nicht einer angenommenen Maschine.</p>",
+        "bx_products_title": "Leister-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Einstellbare Saum- und Kederführungen für schwere Materialien (z. B. 157.879, Saum- und Kederschweißen)</li><li>Weitere Heißluft-, Extrusions- und Laserschweißteile mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei Leister-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Zubehör oder aus der Stückliste (z. B. 157.879), nicht nur „Kederführung“.</li><li><strong>Werkstoff:</strong> schwere Materialien so wie in der Artikelbeschreibung; 156.472 nicht mit 157.879 verwechseln.</li><li><strong>Naht:</strong> Saumschweißen oder Kederschweißen so wie am Einsatz gekennzeichnet.</li><li><strong>Foto:</strong> Nummer am Teil und, falls vorhanden, Typenschild der Schweißmaschine.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Saum- und Kederschweißen von Planen, Bannern und technischen Textilien</li><li>Kunststoffschweißen mit Heißluft, Extrusion oder Heizkeil</li><li>Industrielle Prozesswärme (Heißluft, Infrarot)</li><li>Laserschweißen von Kunststoffen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Maschinentyp (z. B. HEMTEK ST), falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Leister-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Leister-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die Leister-Nummer 157.879?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 157.879 als Saum- und Kederführung für schwere Materialien geführt. Öffentliche Produktdaten nennen eine einstellbare Saum- und Kederführung für schwere Materialien (Saum- und Kederschweißen, Ursprung Schweiz). Die öffentliche Artikelbeschreibung nennt keinen Maschinentyp; Händlerlisten ordnen das Teil HEMTEK ST zu, dessen Lieferumfang 156.472 enthält. Die genaue Zuordnung folgt der Nummer am Teil.",
+        "brand_faq_q4": "Welche Leister-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Saum- und Kederführungen sowie Heißluft- und Schweißmaschinenzubehör. Nennen Sie die volle Nummer, nicht nur „Kederführung“ oder „Hemtek“.",
+        "brand_faq_q5": "Reicht der Maschinentyp HEMTEK ST ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil 156.472 und 157.879 unterschiedliche Führungen sind. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Saum- und Kederführungen, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, der Maschinentyp. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Leister ist eine Marke für Kunststoffschweißen, Heißluft, Prozesswärme und Laserschweißen (Schweiz), einschließlich Saum- und Kederführung 157.879. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Leister spare parts | ABCspareparts",
+        "meta_description": "Leister spare parts for hem and piping guides, including 157.879 (heavy materials). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Leister – spare parts for plastic welding and hot air",
+        "brand_intro": "Leister is a Swiss manufacturer of plastic welding equipment, hot-air tools, process heat and laser plastic welding systems. Public sources cite a 1949 founding and the move to a Swiss company after production was fully relocated to Switzerland. Listed part 157.879 is recorded as a hem and piping guide for heavy materials. Public product data name 157.879 as an adjustable hem and piping guide for heavy materials (hem welding and keder welding). This page covers hem and piping guides, not a full product catalogue.",
+        "brand_intro_p2": "Request plastic-welding and guide accessories through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About Leister",
+        "bx_about_text": "<p>Leister is a Swiss manufacturer. Public sources cite plastic welding with hot air, extrusion and hot wedge, industrial process heat (hot air and infrared) and laser welding of plastics. Founding is given as 1949; in 1954 the KOMBI hot-air tool for welding thermoplastics appeared. Process heat (air heaters and blowers) is cited from 1967. Laser plastic welding is publicly listed as a further field, with first turnkey systems around the year 2000. The exact spare part is identified by its part number, not by an assumed machine. This page covers hem and piping guides, not a full stock list.</p><p>Listed enquiries include 157.879 as a hem and piping guide for heavy materials. The public item description is adjustable hem and piping guide for heavy materials, seam types hem welding and keder welding, origin Switzerland. 156.472 is listed as an adjustable hem and piping guide without the “heavy materials” wording and is in the scope of delivery of the stationary hem welder HEMTEK ST. Public product data for 157.879 do not name a machine type; dealer lists assign 157.879 to HEMTEK ST as the heavy-material variant. Assignment follows the number on the part, not an assumed machine.</p>",
+        "bx_products_title": "Leister parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Adjustable hem and piping guides for heavy materials (e.g. 157.879, hem and keder welding)</li><li>Other hot-air, extrusion and laser-welding parts with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a Leister enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the accessory or bill of materials (e.g. 157.879), not only “piping guide”.</li><li><strong>Material:</strong> heavy materials as in the item description; do not confuse 156.472 with 157.879.</li><li><strong>Seam:</strong> hem welding or keder welding as marked on the application.</li><li><strong>Photo:</strong> number on the part and, if present, the welder nameplate.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Hem and keder welding of tarpaulins, banners and technical textiles</li><li>Plastic welding with hot air, extrusion or hot wedge</li><li>Industrial process heat (hot air, infrared)</li><li>Laser welding of plastics</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Machine type (e.g. HEMTEK ST) if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Leister spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Leister parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is Leister part 157.879?",
+        "brand_faq_a3": "Listed enquiries record 157.879 as a hem and piping guide for heavy materials. Public product data name an adjustable hem and piping guide for heavy materials (hem and keder welding, origin Switzerland). Public product data do not name a machine type; dealer lists assign the part to HEMTEK ST, whose scope of delivery includes 156.472. Assignment follows the number on the part.",
+        "brand_faq_q4": "Which Leister parts are often requested?",
+        "brand_faq_a4": "Hem and piping guides and hot-air welder accessories. Give the full number, not only “piping guide” or “Hemtek”.",
+        "brand_faq_q5": "Is the HEMTEK ST type enough without a part number?",
+        "brand_faq_a5": "Usually not, because 156.472 and 157.879 are different guides. State the number from the physical part. This page covers hem and piping guides, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the machine type. Blurry photos without numbers help little.",
+        "bx_note": "Leister is a name for plastic welding, hot air, process heat and laser welding (Switzerland), including hem and piping guide 157.879, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Leister Ricambi | ABCspareparts",
+        "meta_description": "Leister ricambi per guide per orlo e keder, tra cui 157.879 (materiali pesanti). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Leister – ricambi per saldatura plastica e aria calda",
+        "brand_intro": "Leister è un produttore svizzero di attrezzature per saldatura di materie plastiche, utensili ad aria calda, calore di processo e sistemi di saldatura laser delle materie plastiche. Le fonti pubbliche citano la fondazione nel 1949 e il passaggio a impresa svizzera dopo il trasferimento completo della produzione in Svizzera. Il ricambio elencato 157.879 figura come guida per orlo e keder per materiali pesanti. I dati prodotto pubblici indicano 157.879 come guida regolabile per orlo e keder per materiali pesanti (saldatura di orlo e di keder). Questa pagina riguarda guide per orlo e keder, non un catalogo completo.",
+        "brand_intro_p2": "Richieda accessori di saldatura plastica e guide tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è Leister",
+        "bx_about_text": "<p>Leister è un produttore svizzero. Le fonti pubbliche citano la saldatura di materie plastiche con aria calda, estrusione e cuneo caldo, il calore di processo industriale (aria calda e infrarossi) e la saldatura laser delle materie plastiche. La fondazione è indicata nel 1949; nel 1954 comparve l’utensile ad aria calda KOMBI per saldare i termoplastici. Il calore di processo (riscaldatori d’aria e soffianti) è citato dal 1967. La saldatura laser delle materie plastiche è pubblicamente indicata come ulteriore ambito, con i primi impianti chiavi in mano intorno al 2000. Il ricambio esatto si identifica con il numero di parte, non con una macchina ipotizzata. Questa pagina riguarda guide per orlo e keder, non un elenco completo di magazzino.</p><p>Le richieste elencate riguardano 157.879 come guida per orlo e keder per materiali pesanti. La descrizione pubblica è guida regolabile per orlo e keder per materiali pesanti, tipi di giunto saldatura di orlo e di keder, origine Svizzera. 156.472 figura come guida regolabile per orlo e keder senza la dicitura «materiali pesanti» ed è nel contenuto di fornitura della saldatrice stazionaria per orli HEMTEK ST. La descrizione articolo pubblica di 157.879 non indica un tipo di macchina; le liste dei rivenditori assegnano 157.879 a HEMTEK ST come variante per materiali pesanti. L’assegnazione segue il numero sul pezzo, non una macchina ipotizzata.</p>",
+        "bx_products_title": "Ricambi Leister richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Guide regolabili per orlo e keder per materiali pesanti (es. 157.879, saldatura di orlo e di keder)</li><li>Altri ricambi per aria calda, estrusione e saldatura laser con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Leister",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dall’accessorio o dalla distinta (es. 157.879), non solo «guida keder».</li><li><strong>Materiale:</strong> materiali pesanti come nella descrizione; non confondere 156.472 con 157.879.</li><li><strong>Giunto:</strong> saldatura di orlo o di keder come sull’impiego.</li><li><strong>Foto:</strong> numero sul pezzo e, se presente, targhetta della saldatrice.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Saldatura di orlo e keder di teloni, banner e tessuti tecnici</li><li>Saldatura di materie plastiche con aria calda, estrusione o cuneo caldo</li><li>Calore di processo industriale (aria calda, infrarossi)</li><li>Saldatura laser di materie plastiche</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di macchina (es. HEMTEK ST) se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Leister ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Leister in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice Leister 157.879?",
+        "brand_faq_a3": "Nelle richieste elencate 157.879 figura come guida per orlo e keder per materiali pesanti. I dati prodotto pubblici indicano una guida regolabile per orlo e keder per materiali pesanti (saldatura di orlo e di keder, origine Svizzera). La descrizione articolo pubblica non indica un tipo di macchina; le liste dei rivenditori assegnano il pezzo a HEMTEK ST, il cui contenuto di fornitura include 156.472. L’assegnazione segue il numero sul pezzo.",
+        "brand_faq_q4": "Quali ricambi Leister vengono chiesti di frequente?",
+        "brand_faq_a4": "Guide per orlo e keder e accessori per saldatrici ad aria calda. Indichi il numero completo, non solo «guida keder» o «Hemtek».",
+        "brand_faq_q5": "Basta il tipo HEMTEK ST senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché 156.472 e 157.879 sono guide diverse. Indichi il numero del pezzo fisico. Questa pagina riguarda guide per orlo e keder, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, il tipo di macchina. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Leister è un nome di saldatura plastica, aria calda, calore di processo e saldatura laser (Svizzera), compresa la guida per orlo e keder 157.879, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Leister Recambios | ABCspareparts",
+        "meta_description": "Leister recambios de guías de dobladillo y keder, p. ej. 157.879 (materiales pesados). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Leister – recambios de soldadura de plásticos y aire caliente",
+        "brand_intro": "Leister es un fabricante suizo de equipos de soldadura de plásticos, herramientas de aire caliente, calor de proceso y sistemas de soldadura láser de plásticos. Las fuentes públicas citan la fundación en 1949 y el paso a empresa suiza tras el traslado completo de la producción a Suiza. El recambio listado 157.879 figura como guía de dobladillo y keder para materiales pesados. Los datos de producto públicos indican 157.879 como guía regulable de dobladillo y keder para materiales pesados (soldadura de dobladillo y de keder). Esta página cubre guías de dobladillo y keder, no un catálogo completo.",
+        "brand_intro_p2": "Solicite accesorios de soldadura de plásticos y guías a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre Leister",
+        "bx_about_text": "<p>Leister es un fabricante suizo. Las fuentes públicas citan la soldadura de plásticos con aire caliente, extrusión y cuña caliente, el calor de proceso industrial (aire caliente e infrarrojos) y la soldadura láser de plásticos. La fundación se indica en 1949; en 1954 apareció la herramienta de aire caliente KOMBI para soldar termoplásticos. El calor de proceso (calentadores de aire y soplantes) se cita desde 1967. La soldadura láser de plásticos figura públicamente como otro ámbito, con los primeros sistemas llave en mano hacia el año 2000. El recambio exacto se identifica por el número de pieza, no por una máquina supuesta. Esta página cubre guías de dobladillo y keder, no un listado completo de stock.</p><p>Las solicitudes listadas cubren 157.879 como guía de dobladillo y keder para materiales pesados. La descripción pública es guía regulable de dobladillo y keder para materiales pesados, tipos de cordón soldadura de dobladillo y de keder, origen Suiza. 156.472 figura como guía regulable de dobladillo y keder sin el texto «materiales pesados» y está en el suministro de la soldadora estacionaria de dobladillos HEMTEK ST. La descripción pública de 157.879 no indica un tipo de máquina; las listas de distribuidores asignan 157.879 a HEMTEK ST como variante para materiales pesados. La asignación sigue el número de la pieza, no una máquina supuesta.</p>",
+        "bx_products_title": "Recambios Leister solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Guías regulables de dobladillo y keder para materiales pesados (p. ej. 157.879, soldadura de dobladillo y de keder)</li><li>Otros recambios de aire caliente, extrusión y soldadura láser con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud Leister",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del accesorio o de la lista (p. ej. 157.879), no solo «guía keder».</li><li><strong>Material:</strong> materiales pesados según la descripción; no confunda 156.472 con 157.879.</li><li><strong>Cordón:</strong> soldadura de dobladillo o de keder según el uso.</li><li><strong>Foto:</strong> número en la pieza y, si existe, placa de la soldadora.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Soldadura de dobladillo y keder de lonas, banners y textiles técnicos</li><li>Soldadura de plásticos con aire caliente, extrusión o cuña caliente</li><li>Calor de proceso industrial (aire caliente, infrarrojos)</li><li>Soldadura láser de plásticos</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de máquina (p. ej. HEMTEK ST) si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Leister a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Leister en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código Leister 157.879?",
+        "brand_faq_a3": "En las solicitudes listadas, 157.879 figura como guía de dobladillo y keder para materiales pesados. Los datos de producto públicos indican una guía regulable de dobladillo y keder para materiales pesados (soldadura de dobladillo y de keder, origen Suiza). La descripción pública no indica un tipo de máquina; las listas de distribuidores asignan la pieza a HEMTEK ST, cuyo suministro incluye 156.472. La asignación sigue el número de la pieza.",
+        "brand_faq_q4": "¿Qué recambios Leister se solicitan con frecuencia?",
+        "brand_faq_a4": "Guías de dobladillo y keder y accesorios de soldadoras de aire caliente. Indique el número completo, no solo «guía keder» o «Hemtek».",
+        "brand_faq_q5": "¿Basta el tipo HEMTEK ST sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque 156.472 y 157.879 son guías distintas. Indique el número de la pieza física. Esta página cubre guías de dobladillo y keder, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, el tipo de máquina. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Leister es un nombre de soldadura de plásticos, aire caliente, calor de proceso y soldadura láser (Suiza), incluida la guía de dobladillo y keder 157.879, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Leister Pièces | ABCspareparts",
+        "meta_description": "Leister pièces pour guides d’ourlet et de keder, dont 157.879 (matériaux lourds). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Leister – pièces pour soudage plastique et air chaud",
+        "brand_intro": "Leister est un fabricant suisse d’équipements de soudage des matières plastiques, d’outils à air chaud, de chaleur de process et de systèmes de soudage laser des plastiques. Les sources publiques citent la fondation en 1949 et le passage à une entreprise suisse après le transfert complet de la production en Suisse. La pièce listée 157.879 figure comme guide d’ourlet et de keder pour matériaux lourds. Les données produit publiques indiquent 157.879 comme guide réglable d’ourlet et de keder pour matériaux lourds (soudage d’ourlet et de keder). Cette page concerne les guides d’ourlet et de keder, non un catalogue complet.",
+        "brand_intro_p2": "Demandez accessoires de soudage plastique et guides via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de Leister",
+        "bx_about_text": "<p>Leister est un fabricant suisse. Les sources publiques citent le soudage des plastiques à l’air chaud, par extrusion et par coin chaud, la chaleur de process industrielle (air chaud et infrarouge) et le soudage laser des plastiques. La fondation est indiquée en 1949 ; en 1954 apparaît l’outil à air chaud KOMBI pour souder les thermoplastiques. La chaleur de process (réchauffeurs d’air et soufflantes) est citée à partir de 1967. Le soudage laser des plastiques est publiquement indiqué comme autre domaine, avec les premiers systèmes clés en main vers l’an 2000. La pièce exacte s’identifie par son numéro, non par une machine supposée. Cette page concerne les guides d’ourlet et de keder, non une liste complète de stock.</p><p>Les demandes listées concernent 157.879 comme guide d’ourlet et de keder pour matériaux lourds. La description publique est guide réglable d’ourlet et de keder pour matériaux lourds, types de cordon soudage d’ourlet et de keder, origine Suisse. 156.472 figure comme guide réglable d’ourlet et de keder sans la mention « matériaux lourds » et est dans la livraison de la soudeuse stationnaire d’ourlets HEMTEK ST. La description publique de 157.879 ne nomme pas de type de machine ; les listes revendeurs attribuent 157.879 à HEMTEK ST comme variante pour matériaux lourds. L’attribution suit le numéro sur la pièce, non une machine supposée.</p>",
+        "bx_products_title": "Pièces Leister souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Guides réglables d’ourlet et de keder pour matériaux lourds (p. ex. 157.879, soudage d’ourlet et de keder)</li><li>Autres pièces d’air chaud, d’extrusion et de soudage laser avec numéro complet de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Leister",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet de l’accessoire ou de la nomenclature (p. ex. 157.879), pas seulement « guide keder ».</li><li><strong>Matière :</strong> matériaux lourds selon la description ; ne pas confondre 156.472 et 157.879.</li><li><strong>Cordon :</strong> soudage d’ourlet ou de keder tel que sur l’emploi.</li><li><strong>Photo :</strong> numéro sur la pièce et, s’il existe, plaque de la soudeuse.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Soudage d’ourlet et de keder de bâches, bannières et textiles techniques</li><li>Soudage des plastiques à l’air chaud, par extrusion ou coin chaud</li><li>Chaleur de process industrielle (air chaud, infrarouge)</li><li>Soudage laser des plastiques</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type de machine (p. ex. HEMTEK ST) si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Leister à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Leister en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne le code Leister 157.879 ?",
+        "brand_faq_a3": "Dans les demandes listées, 157.879 figure comme guide d’ourlet et de keder pour matériaux lourds. Les données produit publiques indiquent un guide réglable d’ourlet et de keder pour matériaux lourds (soudage d’ourlet et de keder, origine Suisse). La description publique ne nomme pas de type de machine ; les listes revendeurs attribuent la pièce à HEMTEK ST, dont la livraison inclut 156.472. L’attribution suit le numéro sur la pièce.",
+        "brand_faq_q4": "Quelles pièces Leister sont souvent demandées ?",
+        "brand_faq_a4": "Guides d’ourlet et de keder et accessoires de soudeuses à air chaud. Indiquez le numéro complet, pas seulement « guide keder » ou « Hemtek ».",
+        "brand_faq_q5": "Le type HEMTEK ST suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car 156.472 et 157.879 sont des guides différents. Indiquez le numéro de la pièce physique. Cette page concerne les guides d’ourlet et de keder, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, le type de machine. Des photos floues sans numéros aident peu.",
+        "bx_note": "Leister est un nom de soudage plastique, air chaud, chaleur de process et soudage laser (Suisse), dont le guide d’ourlet et de keder 157.879, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "sandvik": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "atlas-copco",
+      "kennametal",
+      "sandvik-coromant",
+      "liebherr",
+      "caterpillar",
+      "hitachi"
+    ],
+    "related_labels": {
+      "atlas-copco": "ATLAS COPCO",
+      "kennametal": "Kennametal",
+      "sandvik-coromant": "Sandvik Coromant",
+      "liebherr": "Liebherr",
+      "caterpillar": "Caterpillar",
+      "hitachi": "Hitachi"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/sandvik.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/sandvik.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/sandvik.html#brand",
+          "name": "SANDVIK"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/sandvik.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/sandvik.html#brand"
+          },
+          "name": "SANDVIK"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/sandvik.html#service",
+          "name": "Beschaffung von SANDVIK Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/sandvik.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "SANDVIK Ersatzteile | ABCspareparts",
+        "meta_description": "SANDVIK Ersatzteile für Bohrgeräte, u. a. 55000461 (Centralizer) und 56211092 (Gasfeder). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "SANDVIK – Ersatzteile für Bergbau und Gesteinsbohren",
+        "brand_intro": "Sandvik ist ein schwedischer Industriekonzern. Öffentliche Angaben nennen die Gründung 1862 sowie Ausrüstung für Bergbau und Gesteinsbohren, Gesteinsaufbereitung und Zerspanungswerkzeuge. Das gelistete Teil 55000461 ist als Centreur de tige / Centralizer geführt, 56211092 als Ressort à gaz / Gas spring. Öffentliche Ersatzteillisten nennen 55000461 als Retaining Centralizer; zu 56211092 lag in den eingesehenen Listen außer der Bezeichnung Gasfeder keine Maschinenzuordnung vor. Diese Seite betrifft Bohrgeräteersatzteile, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Bohrgeräte- und Bergbauteile über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über SANDVIK",
+        "bx_about_text": "<p>Sandvik ist ein schwedischer Hersteller. Öffentliche Quellen nennen 1862 als Gründungsjahr (Högbo Stål &amp; Jernverks AB, Göran Fredrik Göransson) und frühe Anwendung des Bessemer-Verfahrens im industriellen Maßstab. Zum Konzern gehören Ausrüstung und Werkzeuge für Bergbau und Infrastruktur (Gesteinsbohren, Laden, Transport), Gesteinsaufbereitung (Brechen und Sieben) sowie Zerspanung. 1997 übernahm Sandvik Tamrock (Gesteinsbohrgeräte). Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Geräteserie. Diese Seite betrifft Bohrgeräteersatzteile, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen 55000461 als Centreur de tige / Centralizer und 56211092 als Ressort à gaz / Gas spring. Öffentliche Ersatzteillisten führen 55000461 als Retaining Centralizer und nennen Pantera 1500, Pantera DP1100i und Pantera DP1500i; das sind Händler- und Aftermarket-Listen, keine eingesehene Hersteller-Stückliste. 56211092 erscheint in öffentlichen Listen als GAS SPRING SANDVIK, ohne angegebenes Bohrgerät. Die genaue Zuordnung folgt der Nummer am Teil, nicht einer angenommenen Baureihe.</p>",
+        "bx_products_title": "SANDVIK-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Stangen-Zentralisierer / Retaining Centralizer (z. B. 55000461)</li><li>Gasfedern für Bohrgeräte (z. B. 56211092; Maschinenzuordnung in den eingesehenen Listen nicht belegt)</li>",
+        "bx_tech_title": "Worauf es bei SANDVIK-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Bauteil oder aus der Stückliste (z. B. 55000461 oder 56211092).</li><li><strong>Gerät:</strong> Bohrgerätetyp so wie am Schild angegeben (Listen nennen für 55000461 u. a. Pantera 1500 / DP1100i / DP1500i, ohne Hersteller-Stückliste).</li><li><strong>Funktion:</strong> Centralizer nicht mit einer Gasfeder verwechseln; 56211092 ist nur als Gasfeder beschrieben.</li><li><strong>Foto:</strong> Nummer am Teil und, falls vorhanden, Typenschild des Bohrgeräts.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Gesteinsbohren und Oberflächenbohrgeräte</li><li>Bergbau und Infrastruktur</li><li>Gesteinsaufbereitung (Brechen, Sieben)</li><li>Instandhaltung von Bohrgeräten und Gestängeführung</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Bohrgerätetyp, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich SANDVIK-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts SANDVIK-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür stehen die SANDVIK-Nummern 55000461 und 56211092?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 55000461 als Centreur de tige / Centralizer und 56211092 als Ressort à gaz / Gas spring geführt. Öffentliche Listen nennen 55000461 Retaining Centralizer (u. a. Pantera 1500, DP1100i, DP1500i, Aftermarket-Listen). Zu 56211092 lag außer der Bezeichnung Gasfeder keine Maschinenzuordnung vor. Die genaue Ausführung folgt der Nummer am Teil.",
+        "brand_faq_q4": "Welche SANDVIK-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Zentralisierer und Gasfedern für Bohrgeräte sowie weiteres Bergbauzubehör. Nennen Sie die volle Nummer, nicht nur „Centralizer“ oder „Gasfeder“.",
+        "brand_faq_q5": "Reicht der Bohrgerätetyp ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Zentralisierer und Gasfedern je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Bohrgeräteersatzteile, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, der Bohrgerätetyp. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "SANDVIK ist eine Marke für Bergbau, Gesteinsbohren, Gesteinsaufbereitung und Zerspanung (Schweden), einschließlich Centralizer 55000461 und Gasfeder 56211092. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "SANDVIK spare parts | ABCspareparts",
+        "meta_description": "SANDVIK spare parts for drill rigs, including 55000461 (centralizer) and 56211092 (gas spring). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "SANDVIK – spare parts for mining and rock drilling",
+        "brand_intro": "Sandvik is a Swedish engineering group. Public sources cite an 1862 founding and equipment for mining and rock drilling, rock processing and metal-cutting tools. Listed part 55000461 is recorded as Centreur de tige / Centralizer, 56211092 as Ressort à gaz / Gas spring. Public spare-part lists name 55000461 as a retaining centralizer; for 56211092 the lists consulted show only the gas-spring designation, with no machine assignment. This page covers drill-rig spare parts, not a full product catalogue.",
+        "brand_intro_p2": "Request drill-rig and mining parts through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About SANDVIK",
+        "bx_about_text": "<p>Sandvik is a Swedish manufacturer. Public sources cite 1862 as the founding year (Högbo Stål &amp; Jernverks AB, Göran Fredrik Göransson) and early industrial-scale use of the Bessemer process. The group covers equipment and tools for mining and infrastructure (rock drilling, loading, haulage), rock processing (crushing and screening) and metal cutting. In 1997 Sandvik acquired Tamrock (rock-drilling equipment). The exact spare part is identified by its part number, not by an assumed machine series. This page covers drill-rig spare parts, not a full stock list.</p><p>Listed enquiries include 55000461 as Centreur de tige / Centralizer and 56211092 as Ressort à gaz / Gas spring. Public spare-part lists identify 55000461 as a retaining centralizer and name Pantera 1500, Pantera DP1100i and Pantera DP1500i; those are dealer and aftermarket lists, not a manufacturer bill of materials consulted here. 56211092 appears in public lists as GAS SPRING SANDVIK, with no drill rig stated. Assignment follows the number on the part, not an assumed series.</p>",
+        "bx_products_title": "SANDVIK parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Rod centralizers / retaining centralizers (e.g. 55000461)</li><li>Gas springs for drill rigs (e.g. 56211092; machine assignment not documented in the lists consulted)</li>",
+        "bx_tech_title": "What matters in a SANDVIK enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the component or bill of materials (e.g. 55000461 or 56211092).</li><li><strong>Machine:</strong> drill-rig type as on the nameplate (lists name Pantera 1500 / DP1100i / DP1500i for 55000461, without a manufacturer BOM).</li><li><strong>Function:</strong> do not confuse a centralizer with a gas spring; 56211092 is described only as a gas spring.</li><li><strong>Photo:</strong> number on the part and, if present, the drill-rig nameplate.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Rock drilling and surface drill rigs</li><li>Mining and infrastructure</li><li>Rock processing (crushing, screening)</li><li>Maintenance of drill rigs and drill-string guidance</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Drill-rig type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request SANDVIK spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship SANDVIK parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What are SANDVIK parts 55000461 and 56211092?",
+        "brand_faq_a3": "Listed enquiries record 55000461 as Centreur de tige / Centralizer and 56211092 as Ressort à gaz / Gas spring. Public lists name 55000461 retaining centralizer (including Pantera 1500, DP1100i, DP1500i, aftermarket lists). For 56211092 no machine assignment was found beyond the gas-spring name. The exact design follows the number on the part.",
+        "brand_faq_q4": "Which SANDVIK parts are often requested?",
+        "brand_faq_a4": "Centralizers and gas springs for drill rigs, plus other mining accessories. Give the full number, not only “centralizer” or “gas spring”.",
+        "brand_faq_q5": "Is the drill-rig type enough without a part number?",
+        "brand_faq_a5": "Usually not, because centralizers and gas springs differ by number. State the number from the physical part. This page covers drill-rig spare parts, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the drill-rig type. Blurry photos without numbers help little.",
+        "bx_note": "SANDVIK is a name for mining, rock drilling, rock processing and metal cutting (Sweden), including centralizer 55000461 and gas spring 56211092, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "SANDVIK Ricambi | ABCspareparts",
+        "meta_description": "SANDVIK ricambi per perforatrici, tra cui 55000461 (centralizzatore) e 56211092 (molla a gas). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "SANDVIK – ricambi per miniera e perforazione in roccia",
+        "brand_intro": "Sandvik è un gruppo industriale svedese. Le fonti pubbliche citano la fondazione nel 1862 e attrezzature per miniera e perforazione in roccia, trattamento delle rocce e utensili per asportazione di truciolo. Il ricambio elencato 55000461 figura come Centreur de tige / Centralizer, 56211092 come Ressort à gaz / Gas spring. Le liste ricambi pubbliche indicano 55000461 come retaining centralizer; per 56211092, nelle liste consultate, figura solo la denominazione molla a gas, senza assegnazione a una macchina. Questa pagina riguarda ricambi per perforatrici, non un catalogo completo.",
+        "brand_intro_p2": "Richieda ricambi per perforatrici e miniera tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è SANDVIK",
+        "bx_about_text": "<p>Sandvik è un produttore svedese. Le fonti pubbliche citano il 1862 come anno di fondazione (Högbo Stål &amp; Jernverks AB, Göran Fredrik Göransson) e l’uso industriale precoce del processo Bessemer. Il gruppo comprende attrezzature e utensili per miniera e infrastrutture (perforazione in roccia, carico, trasporto), trattamento delle rocce (frantumazione e vagliatura) e asportazione di truciolo. Nel 1997 Sandvik acquisì Tamrock (attrezzature di perforazione). Il ricambio esatto si identifica con il numero di parte, non con una serie di macchina ipotizzata. Questa pagina riguarda ricambi per perforatrici, non un elenco completo di magazzino.</p><p>Le richieste elencate riguardano 55000461 come Centreur de tige / Centralizer e 56211092 come Ressort à gaz / Gas spring. Le liste ricambi pubbliche indicano 55000461 come retaining centralizer e citano Pantera 1500, Pantera DP1100i e Pantera DP1500i; si tratta di liste di rivenditori e aftermarket, non di una distinta del produttore consultata qui. 56211092 compare in liste pubbliche come GAS SPRING SANDVIK, senza perforatrice indicata. L’assegnazione segue il numero sul pezzo, non una serie ipotizzata.</p>",
+        "bx_products_title": "Ricambi SANDVIK richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Centralizzatori di asta / retaining centralizer (es. 55000461)</li><li>Molle a gas per perforatrici (es. 56211092; assegnazione macchina non documentata nelle liste consultate)</li>",
+        "bx_tech_title": "Cosa conta in una richiesta SANDVIK",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal componente o dalla distinta (es. 55000461 o 56211092).</li><li><strong>Macchina:</strong> tipo di perforatrice come sulla targhetta (le liste citano Pantera 1500 / DP1100i / DP1500i per 55000461, senza distinta del produttore).</li><li><strong>Funzione:</strong> non confondere un centralizzatore con una molla a gas; 56211092 è descritto solo come molla a gas.</li><li><strong>Foto:</strong> numero sul pezzo e, se presente, targhetta della perforatrice.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Perforazione in roccia e perforatrici di superficie</li><li>Miniera e infrastrutture</li><li>Trattamento delle rocce (frantumazione, vagliatura)</li><li>Manutenzione di perforatrici e guida delle aste</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di perforatrice se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi SANDVIK ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi SANDVIK in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cosa sono i codici SANDVIK 55000461 e 56211092?",
+        "brand_faq_a3": "Nelle richieste elencate 55000461 figura come Centreur de tige / Centralizer e 56211092 come Ressort à gaz / Gas spring. Le liste pubbliche indicano 55000461 retaining centralizer (tra cui Pantera 1500, DP1100i, DP1500i, liste aftermarket). Per 56211092 non è risultata un’assegnazione macchina oltre alla denominazione molla a gas. L’esecuzione esatta segue il numero sul pezzo.",
+        "brand_faq_q4": "Quali ricambi SANDVIK vengono chiesti di frequente?",
+        "brand_faq_a4": "Centralizzatori e molle a gas per perforatrici e altro accessorio minerario. Indichi il numero completo, non solo «centralizzatore» o «molla a gas».",
+        "brand_faq_q5": "Basta il tipo di perforatrice senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché centralizzatori e molle a gas differiscono per numero. Indichi il numero del pezzo fisico. Questa pagina riguarda ricambi per perforatrici, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, il tipo di perforatrice. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "SANDVIK è un nome di miniera, perforazione in roccia, trattamento delle rocce e asportazione di truciolo (Svezia), compresi centralizzatore 55000461 e molla a gas 56211092, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "SANDVIK Recambios | ABCspareparts",
+        "meta_description": "SANDVIK recambios de perforadoras, p. ej. 55000461 (centralizador) y 56211092 (muelle de gas). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "SANDVIK – recambios de minería y perforación en roca",
+        "brand_intro": "Sandvik es un grupo industrial sueco. Las fuentes públicas citan la fundación en 1862 y equipos para minería y perforación en roca, procesamiento de roca y herramientas de corte de metal. El recambio listado 55000461 figura como Centreur de tige / Centralizer, 56211092 como Ressort à gaz / Gas spring. Las listas de recambios públicas indican 55000461 como retaining centralizer; para 56211092, en las listas consultadas, solo aparece la denominación muelle de gas, sin asignación a una máquina. Esta página cubre recambios de perforadoras, no un catálogo completo.",
+        "brand_intro_p2": "Solicite recambios de perforadora y minería a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre SANDVIK",
+        "bx_about_text": "<p>Sandvik es un fabricante sueco. Las fuentes públicas citan 1862 como año de fundación (Högbo Stål &amp; Jernverks AB, Göran Fredrik Göransson) y el uso industrial temprano del proceso Bessemer. El grupo cubre equipos y herramientas para minería e infraestructuras (perforación en roca, carga, transporte), procesamiento de roca (trituración y cribado) y corte de metal. En 1997 Sandvik adquirió Tamrock (equipos de perforación). El recambio exacto se identifica por el número de pieza, no por una serie de máquina supuesta. Esta página cubre recambios de perforadoras, no un listado completo de stock.</p><p>Las solicitudes listadas cubren 55000461 como Centreur de tige / Centralizer y 56211092 como Ressort à gaz / Gas spring. Las listas de recambios públicas identifican 55000461 como retaining centralizer y citan Pantera 1500, Pantera DP1100i y Pantera DP1500i; son listas de distribuidores y aftermarket, no una lista de materiales del fabricante consultada aquí. 56211092 aparece en listas públicas como GAS SPRING SANDVIK, sin perforadora indicada. La asignación sigue el número de la pieza, no una serie supuesta.</p>",
+        "bx_products_title": "Recambios SANDVIK solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Centralizadores de barra / retaining centralizer (p. ej. 55000461)</li><li>Muelles de gas para perforadoras (p. ej. 56211092; asignación de máquina no documentada en las listas consultadas)</li>",
+        "bx_tech_title": "Qué importa en una solicitud SANDVIK",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo del componente o de la lista (p. ej. 55000461 o 56211092).</li><li><strong>Máquina:</strong> tipo de perforadora según la placa (las listas citan Pantera 1500 / DP1100i / DP1500i para 55000461, sin lista de materiales del fabricante).</li><li><strong>Función:</strong> no confunda un centralizador con un muelle de gas; 56211092 se describe solo como muelle de gas.</li><li><strong>Foto:</strong> número en la pieza y, si existe, placa de la perforadora.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Perforación en roca y perforadoras de superficie</li><li>Minería e infraestructuras</li><li>Procesamiento de roca (trituración, cribado)</li><li>Mantenimiento de perforadoras y guiado de sartas</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de perforadora si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios SANDVIK a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas SANDVIK en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué son los códigos SANDVIK 55000461 y 56211092?",
+        "brand_faq_a3": "En las solicitudes listadas, 55000461 figura como Centreur de tige / Centralizer y 56211092 como Ressort à gaz / Gas spring. Las listas públicas indican 55000461 retaining centralizer (incluidas Pantera 1500, DP1100i, DP1500i, listas aftermarket). Para 56211092 no se halló asignación de máquina más allá del nombre muelle de gas. El diseño exacto sigue el número de la pieza.",
+        "brand_faq_q4": "¿Qué recambios SANDVIK se solicitan con frecuencia?",
+        "brand_faq_a4": "Centralizadores y muelles de gas para perforadoras y otros accesorios mineros. Indique el número completo, no solo «centralizador» o «muelle de gas».",
+        "brand_faq_q5": "¿Basta el tipo de perforadora sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque centralizadores y muelles de gas varían según el número. Indique el número de la pieza física. Esta página cubre recambios de perforadoras, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, el tipo de perforadora. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "SANDVIK es un nombre de minería, perforación en roca, procesamiento de roca y corte de metal (Suecia), incluidos el centralizador 55000461 y el muelle de gas 56211092, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "SANDVIK Pièces | ABCspareparts",
+        "meta_description": "SANDVIK pièces pour foreuses, dont 55000461 (centreur) et 56211092 (ressort à gaz). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "SANDVIK – pièces pour mines et forage de roche",
+        "brand_intro": "Sandvik est un groupe industriel suédois. Les sources publiques citent la fondation en 1862 ainsi que des équipements pour mines et forage de roche, le traitement des roches et les outils de coupe des métaux. La pièce listée 55000461 figure comme Centreur de tige / Centralizer, 56211092 comme Ressort à gaz / Gas spring. Les listes de pièces publiques indiquent 55000461 comme retaining centralizer ; pour 56211092, les listes consultées ne montrent que la désignation ressort à gaz, sans affectation à une machine. Cette page concerne les pièces de foreuses, non un catalogue complet.",
+        "brand_intro_p2": "Demandez pièces de foreuse et de mine via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de SANDVIK",
+        "bx_about_text": "<p>Sandvik est un fabricant suédois. Les sources publiques citent 1862 comme année de fondation (Högbo Stål &amp; Jernverks AB, Göran Fredrik Göransson) et l’usage industriel précoce du procédé Bessemer. Le groupe couvre équipements et outils pour mines et infrastructures (forage de roche, chargement, transport), traitement des roches (concassage et criblage) et coupe des métaux. En 1997 Sandvik a acquis Tamrock (équipements de forage). La pièce exacte s’identifie par son numéro, non par une série de machine supposée. Cette page concerne les pièces de foreuses, non une liste complète de stock.</p><p>Les demandes listées concernent 55000461 comme Centreur de tige / Centralizer et 56211092 comme Ressort à gaz / Gas spring. Les listes de pièces publiques identifient 55000461 comme retaining centralizer et citent Pantera 1500, Pantera DP1100i et Pantera DP1500i ; ce sont des listes revendeurs et aftermarket, non une nomenclature fabricant consultée ici. 56211092 apparaît dans des listes publiques comme GAS SPRING SANDVIK, sans foreuse indiquée. L’attribution suit le numéro sur la pièce, non une série supposée.</p>",
+        "bx_products_title": "Pièces SANDVIK souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Centreurs de tige / retaining centralizer (p. ex. 55000461)</li><li>Ressorts à gaz pour foreuses (p. ex. 56211092 ; affectation machine non documentée dans les listes consultées)</li>",
+        "bx_tech_title": "Ce qui compte dans une demande SANDVIK",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet du composant ou de la nomenclature (p. ex. 55000461 ou 56211092).</li><li><strong>Machine :</strong> type de foreuse tel que sur la plaque (les listes citent Pantera 1500 / DP1100i / DP1500i pour 55000461, sans nomenclature fabricant).</li><li><strong>Fonction :</strong> ne pas confondre un centreur avec un ressort à gaz ; 56211092 n’est décrit que comme ressort à gaz.</li><li><strong>Photo :</strong> numéro sur la pièce et, s’il existe, plaque de la foreuse.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Forage de roche et foreuses de surface</li><li>Mines et infrastructures</li><li>Traitement des roches (concassage, criblage)</li><li>Maintenance des foreuses et guidage des tiges</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type de foreuse si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces SANDVIK à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces SANDVIK en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désignent les codes SANDVIK 55000461 et 56211092 ?",
+        "brand_faq_a3": "Dans les demandes listées, 55000461 figure comme Centreur de tige / Centralizer et 56211092 comme Ressort à gaz / Gas spring. Les listes publiques indiquent 55000461 retaining centralizer (dont Pantera 1500, DP1100i, DP1500i, listes aftermarket). Pour 56211092 aucune affectation machine n’a été trouvée au-delà du nom ressort à gaz. L’exécution exacte suit le numéro sur la pièce.",
+        "brand_faq_q4": "Quelles pièces SANDVIK sont souvent demandées ?",
+        "brand_faq_a4": "Centreurs et ressorts à gaz pour foreuses et autres accessoires miniers. Indiquez le numéro complet, pas seulement « centreur » ou « ressort à gaz ».",
+        "brand_faq_q5": "Le type de foreuse suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car centreurs et ressorts à gaz diffèrent selon le numéro. Indiquez le numéro de la pièce physique. Cette page concerne les pièces de foreuses, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, le type de foreuse. Des photos floues sans numéros aident peu.",
+        "bx_note": "SANDVIK est un nom de mines, forage de roche, traitement des roches et coupe des métaux (Suède), dont le centreur 55000461 et le ressort à gaz 56211092, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
       }
     }
   }
