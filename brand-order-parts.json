@@ -1,6 +1,6 @@
 {
-  "source": "ORDINI_ARTICOLI_MARCHE.txt + OFFERTE_ARTICOLI_MARCHE.txt + listini/ + erp-items.json (hydac) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (hydac) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (radio-energie) + erp-items.json (kolbus) + erp-items.json (mulag) + erp-items.json (tld) + erp-items.json (sigloch) + erp-items.json (mst) + erp-items.json (fisher) + erp-items.json (phoenix-contact) + erp-items.json (siemens) + erp-items.json (tld) + erp-items.json (mulag) + erp-items.json (omec) + erp-items.json (siemens) + erp-items.json (phoenix-contact) + erp-items.json (viqua) + erp-items.json (pitco) + erp-items.json (m-and-s-armaturen) + erp-items.json (measurex) + erp-items.json (powasert) + erp-items.json (zetkama) + erp-items.json (parker) + erp-items.json (keystone) + erp-items.json (bosch-rexroth) + erp-items.json (woodward) + erp-items.json (kfm) + erp-items.json (caterpillar) + erp-items.json (nivus) + erp-items.json (siemens) + erp-items.json (woodward) + erp-items.json (novexx) + erp-items.json (fasco) + erp-items.json (smc) + erp-items.json (ascon-technologic) + erp-items.json (rickmeier) + erp-items.json (novexx) + erp-items.json (imi-norgren) + erp-items.json (biesse) + erp-items.json (powasert) + erp-items.json (meteor) + erp-items.json (sulzer) + erp-items.json (kockum-sonics) + erp-items.json (ebro) + erp-items.json (sauro) + erp-items.json (ice) + erp-items.json (zanardo) + erp-items.json (manitou) + erp-items.json (siemens) + erp-items.json (benz-hilgers) + erp-items.json (mac) + erp-items.json (versalift) + erp-items.json (m-and-s-armaturen) + erp-items.json (elumatec) + erp-items.json (imi-norgren) + erp-items.json (rinaldi) + erp-items.json (imi-norgren) + erp-items.json (siemens) + erp-items.json (deutz) + erp-items.json (atlas-filtri) + erp-items.json (sick) + erp-items.json (baumer) + erp-items.json (telemecanique) + erp-items.json (schmersal) + erp-items.json (handtmann) + erp-items.json (haberle) + erp-items.json (woodward) + erp-items.json (mtu) + erp-items.json (imi-norgren) + erp-items.json (westlock) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (deckel-maho) + erp-items.json (minimax) + erp-items.json (mtu) + erp-items.json (ter) + erp-items.json (viqua) + erp-items.json (ndw) + erp-items.json (ndw) + erp-items.json (berghof) + erp-items.json (handtmann) + erp-items.json (siemens) + erp-items.json (schneider-electric) + erp-items.json (schleuniger) + erp-items.json (kennametal) + erp-items.json (qualitrol) + erp-items.json (atr) + erp-items.json (norgren) + erp-items.json (dungs) + erp-items.json (kacon) + erp-items.json (oilquick) + erp-items.json (cembre) + erp-items.json (pepperl-plus-fuchs) + erp-items.json (leister) + erp-items.json (eaton) + erp-items.json (sandvik) + erp-items.json (siemens)",
-  "generated": "2026-12-11",
+  "source": "ORDINI_ARTICOLI_MARCHE.txt + OFFERTE_ARTICOLI_MARCHE.txt + listini/ + erp-items.json (hydac) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (hydac) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (radio-energie) + erp-items.json (kolbus) + erp-items.json (mulag) + erp-items.json (tld) + erp-items.json (sigloch) + erp-items.json (mst) + erp-items.json (fisher) + erp-items.json (phoenix-contact) + erp-items.json (siemens) + erp-items.json (tld) + erp-items.json (mulag) + erp-items.json (omec) + erp-items.json (siemens) + erp-items.json (phoenix-contact) + erp-items.json (viqua) + erp-items.json (pitco) + erp-items.json (m-and-s-armaturen) + erp-items.json (measurex) + erp-items.json (powasert) + erp-items.json (zetkama) + erp-items.json (parker) + erp-items.json (keystone) + erp-items.json (bosch-rexroth) + erp-items.json (woodward) + erp-items.json (kfm) + erp-items.json (caterpillar) + erp-items.json (nivus) + erp-items.json (siemens) + erp-items.json (woodward) + erp-items.json (novexx) + erp-items.json (fasco) + erp-items.json (smc) + erp-items.json (ascon-technologic) + erp-items.json (rickmeier) + erp-items.json (novexx) + erp-items.json (imi-norgren) + erp-items.json (biesse) + erp-items.json (powasert) + erp-items.json (meteor) + erp-items.json (sulzer) + erp-items.json (kockum-sonics) + erp-items.json (ebro) + erp-items.json (sauro) + erp-items.json (ice) + erp-items.json (zanardo) + erp-items.json (manitou) + erp-items.json (siemens) + erp-items.json (benz-hilgers) + erp-items.json (mac) + erp-items.json (versalift) + erp-items.json (m-and-s-armaturen) + erp-items.json (elumatec) + erp-items.json (imi-norgren) + erp-items.json (rinaldi) + erp-items.json (imi-norgren) + erp-items.json (siemens) + erp-items.json (deutz) + erp-items.json (atlas-filtri) + erp-items.json (sick) + erp-items.json (baumer) + erp-items.json (telemecanique) + erp-items.json (schmersal) + erp-items.json (handtmann) + erp-items.json (haberle) + erp-items.json (woodward) + erp-items.json (mtu) + erp-items.json (imi-norgren) + erp-items.json (westlock) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (deckel-maho) + erp-items.json (minimax) + erp-items.json (mtu) + erp-items.json (ter) + erp-items.json (viqua) + erp-items.json (ndw) + erp-items.json (ndw) + erp-items.json (berghof) + erp-items.json (handtmann) + erp-items.json (siemens) + erp-items.json (schneider-electric) + erp-items.json (schleuniger) + erp-items.json (kennametal) + erp-items.json (qualitrol) + erp-items.json (atr) + erp-items.json (norgren) + erp-items.json (dungs) + erp-items.json (kacon) + erp-items.json (oilquick) + erp-items.json (cembre) + erp-items.json (pepperl-plus-fuchs) + erp-items.json (leister) + erp-items.json (eaton) + erp-items.json (sandvik) + erp-items.json (siemens) + erp-items.json (mauser) + erp-items.json (m-and-s-armaturen) + erp-items.json (skf) + erp-items.json (bosch-rexroth)",
+  "generated": "2026-12-14",
   "listini_files": 301648,
   "brands": [
     {
@@ -399,6 +399,14 @@
         {
           "part_number": "R414005407‑AGZ 5/2‑Weg",
           "description": "Magnetspule‑Ventil gross"
+        },
+        {
+          "part_number": "R900028828",
+          "description": "AB32-12/00-K-042-22"
+        },
+        {
+          "part_number": "R900028859",
+          "description": "AB32-12/01-K-054-22"
         },
         {
           "part_number": "R902431327",
@@ -1648,6 +1656,10 @@
           "description": "M&S Armaturen 03052-2003010"
         },
         {
+          "part_number": "56040-0250300",
+          "description": "Dichtungssatz SV04 ZF komplett"
+        },
+        {
           "part_number": "56040-0250700",
           "description": "M&S Armaturen 56040-0250700"
         },
@@ -1762,6 +1774,48 @@
         {
           "part_number": "IRS-U-4A",
           "description": "Sensore 20/28 VDC, uscita 0/10 VDC, cavo 3 m, distanza 400 mm"
+        }
+      ]
+    },
+    {
+      "brand": "MAUSER",
+      "brand_slug": "mauser",
+      "parts": [
+        {
+          "part_number": "201 121A",
+          "description": "Upper Knife"
+        },
+        {
+          "part_number": "205.607",
+          "description": "Upper Knife"
+        },
+        {
+          "part_number": "210.260",
+          "description": "Thread Retainer Brac"
+        },
+        {
+          "part_number": "210.749",
+          "description": "Thread Bracket Ispring"
+        },
+        {
+          "part_number": "211.158",
+          "description": "Thread Take Up"
+        },
+        {
+          "part_number": "211.161",
+          "description": "Looper"
+        },
+        {
+          "part_number": "211.168",
+          "description": "Looper"
+        },
+        {
+          "part_number": "211.477",
+          "description": "Main Feed Dog Cpl."
+        },
+        {
+          "part_number": "211.765",
+          "description": "Thread Guide"
         }
       ]
     },
@@ -3448,6 +3502,14 @@
       "brand": "SKF",
       "brand_slug": "skf",
       "parts": [
+        {
+          "part_number": "6326/C3",
+          "description": "SKF BEARING 6326/C3"
+        },
+        {
+          "part_number": "6328/C3",
+          "description": "SKF BEARING 6328/C3"
+        },
         {
           "part_number": "F4BC-20M-CPSS-DFH-ECB-504",
           "description": "Kugellager"

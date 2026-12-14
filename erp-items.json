@@ -1,6 +1,6 @@
 {
   "source": "erp-priced-items.tsv",
-  "imported": "2026-12-11",
+  "imported": "2026-12-14",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -358,6 +358,14 @@
         {
           "part_number": "R414005407‑AGZ 5/2‑Weg",
           "description": "Magnetspule‑Ventil gross"
+        },
+        {
+          "part_number": "R900028828",
+          "description": "AB32-12/00-K-042-22"
+        },
+        {
+          "part_number": "R900028859",
+          "description": "AB32-12/01-K-054-22"
         },
         {
           "part_number": "R902431327",
@@ -1562,6 +1570,10 @@
           "description": "M&S Armaturen 03052-2003010"
         },
         {
+          "part_number": "56040-0250300",
+          "description": "Dichtungssatz SV04 ZF komplett"
+        },
+        {
           "part_number": "56040-0250700",
           "description": "M&S Armaturen 56040-0250700"
         },
@@ -1674,6 +1686,48 @@
         {
           "part_number": "IRS-U-4A",
           "description": "Sensore 20/28 VDC, uscita 0/10 VDC, cavo 3 m, distanza 400 mm"
+        }
+      ]
+    },
+    {
+      "brand": "MAUSER",
+      "brand_slug": "mauser",
+      "parts": [
+        {
+          "part_number": "201 121A",
+          "description": "Upper Knife"
+        },
+        {
+          "part_number": "205.607",
+          "description": "Upper Knife"
+        },
+        {
+          "part_number": "210.260",
+          "description": "Thread Retainer Brac"
+        },
+        {
+          "part_number": "210.749",
+          "description": "Thread Bracket Ispring"
+        },
+        {
+          "part_number": "211.158",
+          "description": "Thread Take Up"
+        },
+        {
+          "part_number": "211.161",
+          "description": "Looper"
+        },
+        {
+          "part_number": "211.168",
+          "description": "Looper"
+        },
+        {
+          "part_number": "211.477",
+          "description": "Main Feed Dog Cpl."
+        },
+        {
+          "part_number": "211.765",
+          "description": "Thread Guide"
         }
       ]
     },
@@ -3223,6 +3277,14 @@
       "brand": "SKF",
       "brand_slug": "skf",
       "parts": [
+        {
+          "part_number": "6326/C3",
+          "description": "SKF BEARING 6326/C3"
+        },
+        {
+          "part_number": "6328/C3",
+          "description": "SKF BEARING 6328/C3"
+        },
         {
           "part_number": "F4BC-20M-CPSS-DFH-ECB-504",
           "description": "Kugellager"

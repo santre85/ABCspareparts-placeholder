@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-183 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302309 part references.
+184 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302323 part references.
 
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
@@ -42,7 +42,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Benz & Hilgers GmbH](https://abcspareparts.eu/marche/benz-hilgers.html): 300-475-0010
 - [BERGHOF](https://abcspareparts.eu/marche/berghof.html): CCPU8/8/4-CSC-1131 TS (SL)
 - [Biesse](https://abcspareparts.eu/marche/biesse.html): #VO202600725100010, 0801A0214, 0806C0048, 091604600 (+14 more)
-- [BOSCH REXROTH](https://abcspareparts.eu/marche/bosch-rexroth.html): 1020418303011000, 5776960900-AGZ, AZPF-11-008RCB20MB, R030567904 (+3 more)
+- [BOSCH REXROTH](https://abcspareparts.eu/marche/bosch-rexroth.html): 1020418303011000, 5776960900-AGZ, AZPF-11-008RCB20MB, R030567904 (+5 more)
 - [BROVIND](https://abcspareparts.eu/marche/brovind.html): 30ME_CO_F_ 3P_3MT, AL55 230/50 DC
 - [BÜRKERT](https://abcspareparts.eu/marche/burkert.html): 20093082, 688424, 693163, 693176 (+3 more)
 - [CAREL](https://abcspareparts.eu/marche/carel.html): IRDRV10000, UCHBP000X0200, UCHCONP010
@@ -111,12 +111,13 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [LEG](https://abcspareparts.eu/marche/leg.html): EM1-1-1
 - [Leister](https://abcspareparts.eu/marche/leister.html): 157.879
 - [Leuze](https://abcspareparts.eu/marche/leuze.html): 53800105, 53800117, RSL410-M
-- [M&S Armaturen](https://abcspareparts.eu/marche/m-and-s-armaturen.html): 03052-2001010, 03052-2002010, 03052-2003010, 56040-0250700 (+14 more)
+- [M&S Armaturen](https://abcspareparts.eu/marche/m-and-s-armaturen.html): 03052-2001010, 03052-2002010, 03052-2003010, 56040-0250300 (+15 more)
 - [M+S Hydraulic](https://abcspareparts.eu/marche/m-plus-s-hydraulic.html): MMS50C
 - [MAC](https://abcspareparts.eu/marche/mac.html): 26A-11-G01-BD-BKR0-1PN Mod. 8484
 - [MADATEC](https://abcspareparts.eu/marche/madatec.html): B-SC9291, V947
 - [MANITOU](https://abcspareparts.eu/marche/manitou.html): 677394
 - [Matrix Elektronik](https://abcspareparts.eu/marche/matrix-elektronik.html): IRS-U-4A
+- [MAUSER](https://abcspareparts.eu/marche/mauser.html): 201 121A, 205.607, 210.260, 210.749 (+5 more)
 - [MEASUREX](https://abcspareparts.eu/marche/measurex.html): 365-8050-0097-RP
 - [Mellor Electric](https://abcspareparts.eu/marche/mellor-electric.html): MREL119040212213
 - [METEOR](https://abcspareparts.eu/marche/meteor.html): 00.002.618
@@ -174,7 +175,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Siemens](https://abcspareparts.eu/marche/siemens.html): 3SU1000-0AA10-0AA0, 1FK7032-2AF21-1BA0, 3RT2015-1AB01, 6ES7131-4BD01-0AA0 (+91293 listino codes, search on page)
 - [SIGLOCH](https://abcspareparts.eu/marche/sigloch.html): 14523168, 14523240, 14523254, 14523293 (+1 more)
 - [SJL](https://abcspareparts.eu/marche/sjl.html): WA5-220S12E2
-- [SKF](https://abcspareparts.eu/marche/skf.html): F4BC-20M-CPSS-DFH-ECB-504, SKF_W_6204-2RS1_UP311
+- [SKF](https://abcspareparts.eu/marche/skf.html): 6326/C3, 6328/C3, F4BC-20M-CPSS-DFH-ECB-504, SKF_W_6204-2RS1_UP311
 - [SMC](https://abcspareparts.eu/marche/smc.html): BA7-040, D-M9P, ITV2050-31F2BN3-X88 (EX. ITV2050-31F2BN3-X154 ), NAFM3000-N03 (+2 more)
 - [Sontay](https://abcspareparts.eu/marche/sontay.html): PA-DPS-88
 - [Spectrex INC.](https://abcspareparts.eu/marche/spectrex-inc.html): UF IR3 Flame Detector, SS316, ATEX, 3/4"
@@ -1416,6 +1417,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [BOSCH REXROTH AZPF-11-008RCB20MB](https://abcspareparts.eu/marche/bosch-rexroth.html#quote=AZPF-11-008RCB20MB) — PumpRefurbished12 months warranty
 - [BOSCH REXROTH R030567904](https://abcspareparts.eu/marche/bosch-rexroth.html#quote=R030567904) — Electromechanical Cylinder size EMC-063
 - [BOSCH REXROTH R414005407‑AGZ 5/2‑Weg](https://abcspareparts.eu/marche/bosch-rexroth.html#quote=R414005407%E2%80%91AGZ%205%2F2%E2%80%91Weg) — Magnetspule‑Ventil gross
+- [BOSCH REXROTH R900028828](https://abcspareparts.eu/marche/bosch-rexroth.html#quote=R900028828) — AB32-12/00-K-042-22
+- [BOSCH REXROTH R900028859](https://abcspareparts.eu/marche/bosch-rexroth.html#quote=R900028859) — AB32-12/01-K-054-22
 - [BOSCH REXROTH R902431327](https://abcspareparts.eu/marche/bosch-rexroth.html#quote=R902431327) — Pump
 - [BOSCH REXROTH R934004367](https://abcspareparts.eu/marche/bosch-rexroth.html#quote=R934004367) — BOSCH REXROTH R934004367
 - [BROVIND 30ME_CO_F_ 3P_3MT](https://abcspareparts.eu/marche/brovind.html#quote=30ME_CO_F_%203P_3MT) — FEMALE CONN. 3POLES 3MT
@@ -1639,6 +1642,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [M&S Armaturen 03052-2001010](https://abcspareparts.eu/marche/m-and-s-armaturen.html#quote=03052-2001010) — M&S Armaturen 03052-2001010
 - [M&S Armaturen 03052-2002010](https://abcspareparts.eu/marche/m-and-s-armaturen.html#quote=03052-2002010) — M&S Armaturen 03052-2002010
 - [M&S Armaturen 03052-2003010](https://abcspareparts.eu/marche/m-and-s-armaturen.html#quote=03052-2003010) — M&S Armaturen 03052-2003010
+- [M&S Armaturen 56040-0250300](https://abcspareparts.eu/marche/m-and-s-armaturen.html#quote=56040-0250300) — Dichtungssatz SV04 ZF komplett
 - [M&S Armaturen 56040-0250700](https://abcspareparts.eu/marche/m-and-s-armaturen.html#quote=56040-0250700) — M&S Armaturen 56040-0250700
 - [M&S Armaturen 56040-0650700](https://abcspareparts.eu/marche/m-and-s-armaturen.html#quote=56040-0650700) — M&S Armaturen 56040-0650700
 - [M&S Armaturen 56040-1000700](https://abcspareparts.eu/marche/m-and-s-armaturen.html#quote=56040-1000700) — M&S Armaturen 56040-1000700
@@ -1660,6 +1664,15 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [MADATEC V947](https://abcspareparts.eu/marche/madatec.html#quote=V947) — 1.5ML AMBER 9MM SCREW VIAL W/WRITE- ON SPOT,11.6*32MM, 7.0 TYPE GLASS ( 100 PCS PACK) -EQUIV.AGILENT 5182-0516
 - [MANITOU 677394](https://abcspareparts.eu/marche/manitou.html#quote=677394) — Electronic Card
 - [Matrix Elektronik IRS-U-4A](https://abcspareparts.eu/marche/matrix-elektronik.html#quote=IRS-U-4A) — Sensore 20/28 VDC, uscita 0/10 VDC, cavo 3 m, distanza 400 mm
+- [MAUSER 201 121A](https://abcspareparts.eu/marche/mauser.html#quote=201%20121A) — Upper Knife
+- [MAUSER 205.607](https://abcspareparts.eu/marche/mauser.html#quote=205.607) — Upper Knife
+- [MAUSER 210.260](https://abcspareparts.eu/marche/mauser.html#quote=210.260) — Thread Retainer Brac
+- [MAUSER 210.749](https://abcspareparts.eu/marche/mauser.html#quote=210.749) — Thread Bracket Ispring
+- [MAUSER 211.158](https://abcspareparts.eu/marche/mauser.html#quote=211.158) — Thread Take Up
+- [MAUSER 211.161](https://abcspareparts.eu/marche/mauser.html#quote=211.161) — Looper
+- [MAUSER 211.168](https://abcspareparts.eu/marche/mauser.html#quote=211.168) — Looper
+- [MAUSER 211.477](https://abcspareparts.eu/marche/mauser.html#quote=211.477) — Main Feed Dog Cpl.
+- [MAUSER 211.765](https://abcspareparts.eu/marche/mauser.html#quote=211.765) — Thread Guide
 - [MEASUREX 365-8050-0097-RP](https://abcspareparts.eu/marche/measurex.html#quote=365-8050-0097-RP) — PCBA Frame Controller IV(Refurb)
 - [Mellor Electric MREL119040212213](https://abcspareparts.eu/marche/mellor-electric.html#quote=MREL119040212213) — BRUSHLESS,DC MOTOR,24VDC,2346RPMP/N: DCB2106
 - [METEOR 00.002.618](https://abcspareparts.eu/marche/meteor.html#quote=00.002.618) — MOTO RID. Ø6 24 VDC 151 RPM (RAP 33) DC30 METEOR MOTO RID. Ø6 230 VAC 30 RPM UL
@@ -2040,6 +2053,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [SIGLOCH 14523293](https://abcspareparts.eu/marche/sigloch.html#quote=14523293) — Umlenkrolle
 - [SIGLOCH 14615210](https://abcspareparts.eu/marche/sigloch.html#quote=14615210) — Laufrolle
 - [SJL WA5-220S12E2](https://abcspareparts.eu/marche/sjl.html#quote=WA5-220S12E2) — Power supply
+- [SKF 6326/C3](https://abcspareparts.eu/marche/skf.html#quote=6326%2FC3) — SKF BEARING 6326/C3
+- [SKF 6328/C3](https://abcspareparts.eu/marche/skf.html#quote=6328%2FC3) — SKF BEARING 6328/C3
 - [SKF F4BC-20M-CPSS-DFH-ECB-504](https://abcspareparts.eu/marche/skf.html#quote=F4BC-20M-CPSS-DFH-ECB-504) — Kugellager
 - [SKF SKF_W_6204-2RS1_UP311](https://abcspareparts.eu/marche/skf.html#quote=SKF_W_6204-2RS1_UP311) — Kugellager
 - [SMC BA7-040](https://abcspareparts.eu/marche/smc.html#quote=BA7-040) — Auto‑switch mounting bracket, tie‑rod mounting, for CA2‑Z / MB‑Z cylinders, suitable for D‑A9 and D‑M9 auto switches, s…
@@ -2161,8 +2176,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 Indexable URLs only (no `?part=` / `?lang=` variants — those are client-side UX):
 
 - [Sitemap index](https://abcspareparts.eu/sitemap-index.xml)
-- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 183 high-priority brand URLs
-- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11793 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
+- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 184 high-priority brand URLs
+- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11792 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
 - [Success stories](https://abcspareparts.eu/sitemap-cases.xml)
 - [MVP part pages](https://abcspareparts.eu/sitemap-parts.xml) — dedicated `/parts/{brand}/{code}` URLs
 - [Core pages](https://abcspareparts.eu/sitemap.xml)
