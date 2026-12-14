@@ -148,15 +148,24 @@ item_code	brand	description
 1SDA074152R1	ABB	EKIP COM PROFIBUS E1.2..E6.2
 1SDA074166R1	ABB	EKIP COM ACTUATOR
 20093082	BÜRKERT	BÜRKERT 20093082Ventilmembran DN25
+201 121A	Mauser	Upper Knife
 2027180	Sick	FRONTALINO RICAMBIO RADAR SICK 3000
+205.607	Mauser	Upper Knife
 20880002	Kockum Sonics	Crankshaft Bearing84821090 - IT
 20880003	Kockum Sonics	Crankshaft Bearing84821090 - IT
 2094-BC04-M03-S	Rockwell	SERVO DRIVE
 2094-BC07-M05-S	Rockwell	Servo Drive
 2094-BM02-S	Rockwell	SERVO DRIVE
 20AC030A0AYNANC0	Allen Bradley	Allen Bradley 20AC030A0AYNANC0Allen Bradley · PowerFlex 70 AC Drive 30 A at 15 kW 20A · 20AC030A0AYNANC0
+210.260	Mauser	Thread Retainer Brac
+210.749	Mauser	Thread Bracket Ispring
 2103421	HYDAC	UEBERG-ST FPU G3-W21,8x1/14 (BAUGR)
 2108819	HYDAC	ADAPTER FPU A6-G3/4A BOLENZ (BAUGR)
+211.158	Mauser	Thread Take Up
+211.161	Mauser	Looper
+211.168	Mauser	Looper
+211.477	Mauser	Main Feed Dog Cpl.
+211.765	Mauser	Thread Guide
 2110629	HYDAC	ADAPTER FPU A7-G1/4 QHP (BAUGR)
 2114310	HYDAC	FPU-1-350/100F2,5A3
 2116149	HYDAC	FPU-1-350/400A3 (ohne Schlauch)
@@ -354,6 +363,7 @@ item_code	brand	description
 5592000901	Mtu	COOLANT PUMP
 5592001001	Mtu	WATER PUMP
 5592010007	Mtu	IMPELLER
+56040-0250300	M&S Armaturen	Dichtungssatz SV04 ZF komplett
 56040-0250700	M&S Armaturen	M&S Armaturen 56040-0250700
 56040-0650700	M&S Armaturen	M&S Armaturen 56040-0650700
 56040-1000700	M&S Armaturen	M&S Armaturen 56040-1000700
@@ -394,6 +404,8 @@ item_code	brand	description
 620.031.1106.04	ABC	Head joint (O-ring)
 620.051.1107.02	ABC	Head joint (O-ring)
 630F050G02K001	ZETKAMA	ARMAK full-lift safety valve, Fig. 630, version 021, DN 50, PN 100, range 75.0–95.0 bar, GP240GH, Po = 84 bar(g)
+6326/C3	SKF	SKF BEARING 6326/C3
+6328/C3	SKF	SKF BEARING 6328/C3
 635139	HYDAC	Pressure gauge 0-10bar
 635141	HYDAC	Pressure gauge 0-100bar
 635142	HYDAC	Pressure gauge 0-250bar
@@ -438,9 +450,11 @@ item_code	brand	description
 700 429 126 000	Mtu	O-RING 126 X 5
 700 429 178 000	Mtu	O-RING 178 X 6,5
 700009B	HARTMANN	Bandmesser (18 St.) 176''/4470,4 x 12 x 0,45 mm, Welle 12 mm
+70002	Müller co-ax	MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4)
 700429037000	Mtu	O-Ring for various MTU engines
 700429044001	Mtu	O-Ring for various MTU engines
 700429260000	Mtu	O-RING
+70375	Müller co-ax	Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion Article no.: 70375 G 1/2, 24 V DC, 0-40 bar WALTER part no.: 297528-03
 732658	IMPA	STAINLESS STEEL THREATED REDUCING NIPPLES / SIZE: 3/4X1/2
 7333444	TLD	TLD 7333444
 750551	IMPA	MARINE BRONZE 20 KGF/CM2 GLOBE VALVE F-7388 / SIZE: M20X1.5
@@ -618,6 +632,8 @@ R030567904	BOSCH REXROTH	Electromechanical Cylinder size EMC-063
 R18-C4-F000B	Wilkerson	Druckregler m. Selbstentlastung1/2"BSP-Gewinde, 0,4 - 8,6 bar
 R20913046	Kfm	Ersatz für Fb-Nr R209 13 046 bei gleicher Funktion und Baugröße.4-facher 3-Pkt.-Schrittregler, 96x96mm Eingänge:3xPt100 0..100/-30..+70,1xEinh. Ausgän
 R414005407‑AGZ 5/2‑Weg	BOSCH REXROTH	Magnetspule‑Ventil gross
+R900028828	BOSCH REXROTH	AB32-12/00-K-042-22
+R900028859	BOSCH REXROTH	AB32-12/01-K-054-22
 R902431327	BOSCH REXROTH	Pump
 R934004367	BOSCH REXROTH	BOSCH REXROTH R934004367
 RAEL-MIA-71A-0.37kW-Ex-B3	Rael	Three-phase asynchronous motor - Exe - RAEL IE2Type MIA 71 A2, Size 710.37 kW, 230/400 V, 50 Hz, Insulated Class F3000 rpm, IP 66, B 3, KK top,Shaft e
