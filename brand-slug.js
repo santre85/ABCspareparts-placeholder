@@ -8,7 +8,8 @@ const RESERVED = new Set([
 
 /** Display name → URL slug when slugify() would not match the published path. */
 const SLUG_OVERRIDES = {
-  'Benz & Hilgers GmbH': 'benz-hilgers'
+  'Benz & Hilgers GmbH': 'benz-hilgers',
+  'Müller co-ax': 'mueller-co-ax'
 };
 
 function slugify(name) {

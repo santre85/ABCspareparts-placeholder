@@ -35,12 +35,32 @@ function buildStaticBrandGroupsHtml(orderedKeys, groupsPayload) {
 
 function patchIndexHtml(brandCount, slugByBrand) {
   let idx = fs.readFileSync('index.html', 'utf8');
+  idx = idx.replace(/11976\+/g, `${brandCount}+`);
   idx = idx.replace(/11975\+/g, `${brandCount}+`);
+  idx = idx.replace(/11976(?= marche)/g, String(brandCount));
   idx = idx.replace(/11975(?= marche)/g, String(brandCount));
+  idx = idx.replace(/Oltre 11976/g, `Oltre ${brandCount}`);
   idx = idx.replace(/Oltre 11975/g, `Oltre ${brandCount}`);
+  idx = idx.replace(/Más de 11976/g, `Más de ${brandCount}`);
   idx = idx.replace(/Más de 11975/g, `Más de ${brandCount}`);
+  idx = idx.replace(/Plus de 11976/g, `Plus de ${brandCount}`);
   idx = idx.replace(/Plus de 11975/g, `Plus de ${brandCount}`);
+  idx = idx.replace(/11976 brands/g, `${brandCount} brands`);
   idx = idx.replace(/11975 brands/g, `${brandCount} brands`);
+  idx = idx.replace(/11976\+ Marken/g, `${brandCount}+ Marken`);
+  idx = idx.replace(/11976\+ Hersteller/g, `${brandCount}+ Hersteller`);
+  idx = idx.replace(/11976\+ marche/g, `${brandCount}+ marche`);
+  idx = idx.replace(/11976\+ marcas/g, `${brandCount}+ marcas`);
+  idx = idx.replace(/11976\+ marques/g, `${brandCount}+ marques`);
+  idx = idx.replace(/11976\+ Manufacturers/g, `${brandCount}+ Manufacturers`);
+  idx = idx.replace(/11976\+ Produttori/g, `${brandCount}+ Produttori`);
+  idx = idx.replace(/11976\+ Fabricantes/g, `${brandCount}+ Fabricantes`);
+  idx = idx.replace(/11976\+ Fabricants/g, `${brandCount}+ Fabricants`);
+  idx = idx.replace(/Alle 11976 Marken/g, `Alle ${brandCount} Marken`);
+  idx = idx.replace(/11976\+ brands/g, `${brandCount}+ brands`);
+  idx = idx.replace(/über 11976/gi, `über ${brandCount}`);
+  idx = idx.replace(/over 11976/gi, `over ${brandCount}`);
+  idx = idx.replace(/\b11976\b/g, String(brandCount));
 
   const partsData = JSON.parse(fs.readFileSync('brand-order-parts.json', 'utf8'));
   const priorityLinks = (partsData.brands || [])

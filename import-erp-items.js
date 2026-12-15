@@ -57,6 +57,11 @@ const BRAND_OVERRIDES = {
   'MULLER MARTINI': 'Müller Martini',
   'Muller Martini': 'Müller Martini',
   'Mueller Martini': 'Müller Martini',
+  'Müller co-ax': 'Müller co-ax',
+  'Muller co-ax': 'Müller co-ax',
+  'Mueller co-ax': 'Müller co-ax',
+  'MUELLER CO-AX': 'Müller co-ax',
+  'MÜLLER CO-AX': 'Müller co-ax',
   // Previously unmatched brands (PR #79)
   'HERBORNER PUMPEN': 'HERBORNER',
   'Hi force': 'Hi-Force Hydraulics',

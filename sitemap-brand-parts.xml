@@ -113,7 +113,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/bosch-rexroth.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -527,7 +527,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/m-and-s-armaturen.html</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -563,7 +563,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/mauser.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -624,6 +624,12 @@ layout: none
   <url>
     <loc>https://abcspareparts.eu/marche/mulag.html</loc>
     <lastmod>2026-11-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/marche/mueller-co-ax.html</loc>
+    <lastmod>2026-12-15</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -911,7 +917,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/skf.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-14</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
