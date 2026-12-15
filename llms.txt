@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-184 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302323 part references.
+185 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302325 part references.
 
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
@@ -128,6 +128,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [MST](https://abcspareparts.eu/marche/mst.html): 028603, 135859, 149826, 2485C041 (+15 more)
 - [MTU](https://abcspareparts.eu/marche/mtu.html): 000 N 13 235 E1, 002 997 0348, 007 603 010110, 009 997 2445 (+31 more)
 - [MULAG](https://abcspareparts.eu/marche/mulag.html): 102735, 102736, 174126, A110193 (+1 more)
+- [Müller co-ax](https://abcspareparts.eu/marche/mueller-co-ax.html): 70002, 70375
 - [Müller Martini](https://abcspareparts.eu/marche/muller-martini.html): 0031.5754, 0040.0598, 0306.1115.4, 0306.1116.4 (+6 more)
 - [NDW](https://abcspareparts.eu/marche/ndw.html): 5054400244422044, 901-ADP-BWU3290
 - [NEWHAVEN DISPLAY](https://abcspareparts.eu/marche/newhaven-display.html): NHD-0220JZ-FL-GBW
@@ -1742,6 +1743,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [MULAG 174126](https://abcspareparts.eu/marche/mulag.html#quote=174126) — MULAG 174126
 - [MULAG A110193](https://abcspareparts.eu/marche/mulag.html#quote=A110193) — MULAG 111767 Kugelgelenk
 - [MULAG C7-20/174642](https://abcspareparts.eu/marche/mulag.html#quote=C7-20%2F174642) — MULAG C7-20/174642
+- [Müller co-ax 70002](https://abcspareparts.eu/marche/mueller-co-ax.html#quote=70002) — MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4)
+- [Müller co-ax 70375](https://abcspareparts.eu/marche/mueller-co-ax.html#quote=70375) — Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion Article no.: 70375 G 1/2, 24 V DC, 0-40 bar
 - [Müller Martini 0031.5754](https://abcspareparts.eu/marche/muller-martini.html#quote=0031.5754) — Zylinderstift 6M6X32-ISO8734AUrsprungsland: TW Zolltarifnummer: 73182900 Gewicht: 0,035 KG1:1 Ersatz: das Material 0881…
 - [Müller Martini 0040.0598](https://abcspareparts.eu/marche/muller-martini.html#quote=0040.0598) — DruckschlauchUrsprungsland: IT Zolltarifnummer: 39173100 Gewicht: 0,004 KG
 - [Müller Martini 0306.1115.4](https://abcspareparts.eu/marche/muller-martini.html#quote=0306.1115.4) — AnschlagUrsprungsland: CH Zolltarifnummer: 84409000 Gewicht: 0,302 KG
@@ -2176,8 +2179,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 Indexable URLs only (no `?part=` / `?lang=` variants — those are client-side UX):
 
 - [Sitemap index](https://abcspareparts.eu/sitemap-index.xml)
-- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 184 high-priority brand URLs
-- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11792 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
+- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 185 high-priority brand URLs
+- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11791 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
 - [Success stories](https://abcspareparts.eu/sitemap-cases.xml)
 - [MVP part pages](https://abcspareparts.eu/sitemap-parts.xml) — dedicated `/parts/{brand}/{code}` URLs
 - [Core pages](https://abcspareparts.eu/sitemap.xml)

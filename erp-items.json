@@ -1,6 +1,6 @@
 {
   "source": "erp-priced-items.tsv",
-  "imported": "2026-12-14",
+  "imported": "2026-12-15",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -2064,6 +2064,20 @@
         {
           "part_number": "C7-20/174642",
           "description": "MULAG C7-20/174642"
+        }
+      ]
+    },
+    {
+      "brand": "Müller co-ax",
+      "brand_slug": "mueller-co-ax",
+      "parts": [
+        {
+          "part_number": "70002",
+          "description": "MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4)"
+        },
+        {
+          "part_number": "70375",
+          "description": "Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion Article no.: 70375 G 1/2, 24 V DC, 0-40 bar"
         }
       ]
     },

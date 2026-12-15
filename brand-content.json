@@ -44067,5 +44067,824 @@
         "bx_note": "SANDVIK est un nom de mines, forage de roche, traitement des roches et coupe des métaux (Suède), dont le centreur 55000461 et le ressort à gaz 56211092, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
       }
     }
+  },
+"mauser": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [],
+    "related_labels": {},
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/mauser.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/mauser.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/mauser.html#brand",
+          "name": "MAUSER"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/mauser.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/mauser.html#brand"
+          },
+          "name": "MAUSER"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/mauser.html#service",
+          "name": "Beschaffung von MAUSER Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/mauser.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "MAUSER Ersatzteile | ABCspareparts",
+        "meta_description": "MAUSER Ersatzteile für Industrienähmaschinen: Obermesser, Greifer, Transporteure (u. a. 201 121A). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "MAUSER – Ersatzteile für Industrienähmaschinen",
+        "brand_intro": "Die gelisteten MAUSER-Nummern sind Nähmaschinen-Ersatzteile (Obermesser, Greifer, Transporteure, Fadenführer). Öffentliche Quellen nennen Mauser Spezial als deutsche Industrienähmaschinen-Marke: erste Spezialnähmaschine 1923, Marke MAUSER SPEZIAL 1950, Produktlinie 1975 von Pfaff übernommen. Diese Seite betrifft nur Nähmaschinenteile, nicht Verpackung oder Waffen. Die genaue Ausführung folgt der Nummer am Teil.",
+        "brand_intro_p2": "Nähmaschinen-Ersatzteile über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über MAUSER (Nähmaschinen)",
+        "bx_about_text": "<p>Die hier gelisteten Codes sind Nähmaschinen-Ersatzteile: Obermesser, Greifer/Looper, Transporteure und Fadenführung. Öffentliche Quellen identifizieren Mauser Spezial als deutsche Marke für Industrienähmaschinen. Genannt werden die erste Spezialnähmaschine 1923 (deutsches Patent DE 410952), die Marke MAUSER SPEZIAL 1950 und die Übernahme der Produktlinie durch G.M. Pfaff AG 1975. Diese Seite gilt nur für diese Nähmaschinen-Marke. Sie betrifft nicht Mauser-Verpackungen und nicht Mauser-Waffen.</p><p>Gelistete Anfragen: 201 121A Obermesser; 205.607 Obermesser; 210.260 Thread Retainer Brac; 210.749 Thread Bracket Ispring; 211.158 Thread Take Up; 211.161 Looper; 211.168 Looper; 211.477 Main Feed Dog Cpl.; 211.765 Thread Guide. Öffentliche Teilelisten führen 201121A / 201 121A als Obermesser für Mauser-Spezial-Overlockmaschinen (u. a. 9652/9732) und verwandte Pegasus-/Willcox-&amp;-Gibbs-E-Serien (Kreuznummern). Die übrigen Nummern sind nur über die Artikelbeschreibung belegt; keine Hersteller-Stückliste wurde hier eingesehen. Die genaue Ausführung folgt der Nummer am Teil, nicht einer angenommenen Baureihe.</p>",
+        "bx_products_title": "MAUSER-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Obermesser (gelistet: 201 121A, 205.607)</li><li>Greifer / Looper (gelistet: 211.161, 211.168)</li><li>Haupttransporteur komplett (gelistet: 211.477 Main Feed Dog Cpl.)</li><li>Fadenführung und Fadenhebel (gelistet: 211.765 Thread Guide, 211.158 Thread Take Up, 210.260, 210.749)</li>",
+        "bx_tech_title": "Worauf es bei MAUSER-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Teil oder aus der Stückliste (z. B. 201 121A oder 211.161), einschließlich Leerzeichen und Punkte.</li><li><strong>Funktion:</strong> Obermesser, Greifer, Transporteur und Fadenführer nicht vertauschen; die ERP-Bezeichnung mitangeben.</li><li><strong>Maschine:</strong> Typ soweit bekannt. Für 201 121A nennen Listen Mauser-Spezial-Overlock und verwandte E-Serien; das ist keine hier geprüfte Stückliste.</li><li><strong>Foto:</strong> Nummer am Teil und, falls vorhanden, Typenschild der Nähmaschine.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Industrielle Bekleidungs- und Maschenwarenfertigung</li><li>Overlock- und Kettenstichmaschinen</li><li>Instandhaltung von Nähwerkzeugen (Messer, Greifer, Transporteure)</li><li>Nicht: Verpackungsgebinde oder Waffen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Maschinen- oder Stichart, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich MAUSER-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Maschinenkontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts MAUSER-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Welche MAUSER-Marke ist hier gemeint?",
+        "brand_faq_a3": "Die gelisteten Codes sind Nähmaschinen-Ersatzteile (Messer, Greifer, Transporteure). Öffentliche Quellen nennen Mauser Spezial (Deutschland, Industrienähmaschinen). Diese Seite betrifft nicht Verpackung und nicht Waffen. 201 121A erscheint in Listen als Obermesser; die übrigen Nummern folgen der Artikelbeschreibung. Die genaue Ausführung folgt der Nummer am Teil.",
+        "brand_faq_q4": "Welche MAUSER-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Obermesser, Greifer, Transporteure und Fadenführungsteile. Nennen Sie die volle Nummer, nicht nur „Mauser-Messer“ oder „Looper“.",
+        "brand_faq_q5": "Reicht die Maschinenbaureihe ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Messer, Greifer und Transporteure je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Nähmaschinen-Ersatzteile, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, das Typenschild der Nähmaschine. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "MAUSER / Mauser Spezial ist eine Marke für Industrienähmaschinen (Deutschland). Die Nennung dient ausschließlich der Identifikation der Produkte und gilt nicht für Verpackung oder Waffen. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "MAUSER spare parts | ABCspareparts",
+        "meta_description": "MAUSER spare parts for industrial sewing machines: upper knives, loopers, feed dogs (incl. 201 121A). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "MAUSER – spare parts for industrial sewing machines",
+        "brand_intro": "Listed MAUSER numbers are sewing-machine spare parts (upper knives, loopers, feed dogs, thread guides). Public sources identify Mauser Spezial as a German industrial sewing-machine brand: first special sewing machine in 1923, MAUSER SPEZIAL mark in 1950, product line acquired by Pfaff in 1975. This page covers sewing-machine parts only, not packaging or firearms. The exact item follows the number on the part.",
+        "brand_intro_p2": "Request sewing-machine spare parts through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About MAUSER (sewing machines)",
+        "bx_about_text": "<p>The codes listed here are sewing-machine spare parts: upper knives, loopers, feed dogs and thread-handling parts. Public sources identify Mauser Spezial as a German brand for industrial sewing machines. They cite the first special sewing machine in 1923 (German patent DE 410952), the MAUSER SPEZIAL mark in 1950, and the product line being taken over by G.M. Pfaff AG in 1975. This page applies only to that sewing-machine brand. It does not cover Mauser packaging or Mauser firearms.</p><p>Listed enquiries: 201 121A Upper Knife; 205.607 Upper Knife; 210.260 Thread Retainer Brac; 210.749 Thread Bracket Ispring; 211.158 Thread Take Up; 211.161 Looper; 211.168 Looper; 211.477 Main Feed Dog Cpl.; 211.765 Thread Guide. Public parts lists name 201121A / 201 121A as an upper knife for Mauser Spezial overlock machines (including 9652/9732) and related Pegasus / Willcox &amp; Gibbs E-series (cross-numbers). The other numbers are documented only by the item description; no manufacturer bill of materials was consulted here. The exact design follows the number on the part, not an assumed machine type.</p>",
+        "bx_products_title": "MAUSER parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Upper knives (listed: 201 121A, 205.607)</li><li>Loopers (listed: 211.161, 211.168)</li><li>Main feed dog complete (listed: 211.477 Main Feed Dog Cpl.)</li><li>Thread guides and take-up parts (listed: 211.765 Thread Guide, 211.158 Thread Take Up, 210.260, 210.749)</li>",
+        "bx_tech_title": "What matters in a MAUSER enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the part or bill of materials (e.g. 201 121A or 211.161), including spaces and dots.</li><li><strong>Function:</strong> do not mix upper knife, looper, feed dog and thread guide; include the item description.</li><li><strong>Machine:</strong> type if known. For 201 121A, lists cite Mauser Spezial overlock and related E-series; that is not a BOM checked here.</li><li><strong>Photo:</strong> number on the part and, if present, the sewing-machine nameplate.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Industrial garment and knitwear production</li><li>Overlock and chainstitch machines</li><li>Maintenance of sewing gauges (knives, loopers, feed dogs)</li><li>Not packaging containers or firearms</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Machine or stitch type if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request MAUSER spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and machine context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship MAUSER parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "Which MAUSER brand is meant here?",
+        "brand_faq_a3": "The listed codes are sewing-machine spare parts (knives, loopers, feed dogs). Public sources name Mauser Spezial (Germany, industrial sewing machines). This page does not cover packaging or firearms. 201 121A appears in lists as an upper knife; the other numbers follow the item description. The exact design follows the number on the part.",
+        "brand_faq_q4": "Which MAUSER parts are often requested?",
+        "brand_faq_a4": "Upper knives, loopers, feed dogs and thread-guide parts. Give the full number, not only “Mauser knife” or “looper”.",
+        "brand_faq_q5": "Is the machine series enough without a part number?",
+        "brand_faq_a5": "Usually not, because knives, loopers and feed dogs differ by number. State the number from the physical part. This page covers sewing-machine spare parts, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the sewing-machine nameplate. Blurry photos without numbers help little.",
+        "bx_note": "MAUSER / Mauser Spezial is a name for industrial sewing machines (Germany). Mentioned solely to identify products and not for packaging or firearms. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "MAUSER Ricambi | ABCspareparts",
+        "meta_description": "MAUSER ricambi per macchine da cucire industriali: coltelli, looper, griffe (tra cui 201 121A). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "MAUSER – ricambi per macchine da cucire industriali",
+        "brand_intro": "I codici MAUSER elencati sono ricambi di macchine da cucire (coltelli superiori, looper, griffe, guidafilo). Le fonti pubbliche identificano Mauser Spezial come marca tedesca di macchine da cucire industriali: prima macchina speciale nel 1923, marchio MAUSER SPEZIAL nel 1950, linea acquisita da Pfaff nel 1975. Questa pagina riguarda solo ricambi di cucitura, non imballaggi né armi. L’esecuzione esatta segue il numero sul pezzo.",
+        "brand_intro_p2": "Richieda ricambi per macchine da cucire tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è MAUSER (macchine da cucire)",
+        "bx_about_text": "<p>I codici elencati sono ricambi di macchine da cucire: coltelli superiori, looper, griffe e organi di filo. Le fonti pubbliche identificano Mauser Spezial come marca tedesca di macchine da cucire industriali. Citano la prima macchina speciale nel 1923 (brevetto tedesco DE 410952), il marchio MAUSER SPEZIAL nel 1950 e l’acquisizione della linea da G.M. Pfaff AG nel 1975. Questa pagina vale solo per quella marca di cucitura. Non riguarda imballaggi Mauser né armi Mauser.</p><p>Richieste elencate: 201 121A Upper Knife; 205.607 Upper Knife; 210.260 Thread Retainer Brac; 210.749 Thread Bracket Ispring; 211.158 Thread Take Up; 211.161 Looper; 211.168 Looper; 211.477 Main Feed Dog Cpl.; 211.765 Thread Guide. Elenchi pubblici indicano 201121A / 201 121A come coltello superiore per overlock Mauser Spezial (tra cui 9652/9732) e serie E Pegasus / Willcox &amp; Gibbs correlate (numeri incrociati). Gli altri numeri risultano solo dalla descrizione articolo; non è stata consultata una distinta del costruttore. L’esecuzione esatta segue il numero sul pezzo, non un tipo di macchina ipotizzato.</p>",
+        "bx_products_title": "Ricambi MAUSER richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Coltelli superiori (elenco: 201 121A, 205.607)</li><li>Looper (elenco: 211.161, 211.168)</li><li>Griffa principale completa (elenco: 211.477 Main Feed Dog Cpl.)</li><li>Guidafilo e tendifilo (elenco: 211.765 Thread Guide, 211.158 Thread Take Up, 210.260, 210.749)</li>",
+        "bx_tech_title": "Cosa conta in una richiesta MAUSER",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dal pezzo o dalla distinta (es. 201 121A o 211.161), compresi spazi e punti.</li><li><strong>Funzione:</strong> non confondere coltello, looper, griffa e guidafilo; indichi la descrizione articolo.</li><li><strong>Macchina:</strong> tipo se noto. Per 201 121A gli elenchi citano overlock Mauser Spezial e serie E correlate; non è una distinta verificata qui.</li><li><strong>Foto:</strong> numero sul pezzo e, se presente, targhetta della macchina da cucire.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Confezione industriale di abbigliamento e maglieria</li><li>Macchine overlock e a punto catena</li><li>Manutenzione di organi di cucitura (coltelli, looper, griffe)</li><li>Non imballaggi né armi</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo di macchina o di punto, se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi MAUSER ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto macchina con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi MAUSER in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Quale marca MAUSER è intesa qui?",
+        "brand_faq_a3": "I codici elencati sono ricambi di macchine da cucire (coltelli, looper, griffe). Le fonti pubbliche indicano Mauser Spezial (Germania, macchine da cucire industriali). Questa pagina non riguarda imballaggi né armi. 201 121A compare come coltello superiore; gli altri numeri seguono la descrizione articolo. L’esecuzione esatta segue il numero sul pezzo.",
+        "brand_faq_q4": "Quali ricambi MAUSER vengono chiesti di frequente?",
+        "brand_faq_a4": "Coltelli superiori, looper, griffe e guidafilo. Indichi il numero completo, non solo «coltello Mauser» o «looper».",
+        "brand_faq_q5": "Basta la serie della macchina senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché coltelli, looper e griffe differiscono per numero. Indichi il numero del pezzo fisico. Questa pagina riguarda ricambi di cucitura, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, la targhetta della macchina da cucire. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "MAUSER / Mauser Spezial è un nome di macchine da cucire industriali (Germania), citato solo per identificare i prodotti e non per imballaggi o armi. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "MAUSER Recambios | ABCspareparts",
+        "meta_description": "MAUSER recambios para máquinas de coser industriales: cuchillas, loopers, dientes (p. ej. 201 121A). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "MAUSER – recambios para máquinas de coser industriales",
+        "brand_intro": "Los códigos MAUSER listados son recambios de máquinas de coser (cuchillas superiores, loopers, dientes de arrastre, guíahilos). Las fuentes públicas identifican Mauser Spezial como marca alemana de máquinas de coser industriales: primera máquina especial en 1923, marca MAUSER SPEZIAL en 1950, línea adquirida por Pfaff en 1975. Esta página cubre solo piezas de costura, no envases ni armas. El diseño exacto sigue el número de la pieza.",
+        "brand_intro_p2": "Solicite recambios de máquina de coser a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre MAUSER (máquinas de coser)",
+        "bx_about_text": "<p>Los códigos listados son recambios de máquinas de coser: cuchillas superiores, loopers, dientes de arrastre y órganos de hilo. Las fuentes públicas identifican Mauser Spezial como marca alemana de máquinas de coser industriales. Citan la primera máquina especial en 1923 (patente alemana DE 410952), la marca MAUSER SPEZIAL en 1950 y la toma de la línea por G.M. Pfaff AG en 1975. Esta página aplica solo a esa marca de costura. No cubre envases Mauser ni armas Mauser.</p><p>Solicitudes listadas: 201 121A Upper Knife; 205.607 Upper Knife; 210.260 Thread Retainer Brac; 210.749 Thread Bracket Ispring; 211.158 Thread Take Up; 211.161 Looper; 211.168 Looper; 211.477 Main Feed Dog Cpl.; 211.765 Thread Guide. Listas públicas nombran 201121A / 201 121A como cuchilla superior para overlock Mauser Spezial (incl. 9652/9732) y series E Pegasus / Willcox &amp; Gibbs relacionadas (números cruzados). Los demás números constan solo en la descripción del artículo; no se consultó una lista de materiales del fabricante. El diseño exacto sigue el número de la pieza, no un tipo de máquina supuesto.</p>",
+        "bx_products_title": "Recambios MAUSER solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Cuchillas superiores (listado: 201 121A, 205.607)</li><li>Loopers (listado: 211.161, 211.168)</li><li>Diente de arrastre principal completo (listado: 211.477 Main Feed Dog Cpl.)</li><li>Guíahilos y tensores (listado: 211.765 Thread Guide, 211.158 Thread Take Up, 210.260, 210.749)</li>",
+        "bx_tech_title": "Qué importa en una solicitud MAUSER",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo de la pieza o de la lista (p. ej. 201 121A o 211.161), incluidos espacios y puntos.</li><li><strong>Función:</strong> no mezclar cuchilla, looper, diente y guíahilos; incluya la descripción.</li><li><strong>Máquina:</strong> tipo si se conoce. Para 201 121A, las listas citan overlock Mauser Spezial y series E relacionadas; no es una lista de materiales comprobada aquí.</li><li><strong>Foto:</strong> número en la pieza y, si existe, placa de la máquina de coser.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Confección industrial de prendas y géneros de punto</li><li>Máquinas overlock y de puntada de cadeneta</li><li>Mantenimiento de órganos de costura (cuchillas, loopers, dientes)</li><li>No envases ni armas</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo de máquina o de puntada si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios MAUSER a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de máquina con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas MAUSER en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué marca MAUSER se entiende aquí?",
+        "brand_faq_a3": "Los códigos listados son recambios de máquinas de coser (cuchillas, loopers, dientes). Las fuentes públicas nombran Mauser Spezial (Alemania, máquinas de coser industriales). Esta página no cubre envases ni armas. 201 121A aparece como cuchilla superior; los demás números siguen la descripción del artículo. El diseño exacto sigue el número de la pieza.",
+        "brand_faq_q4": "¿Qué recambios MAUSER se solicitan con frecuencia?",
+        "brand_faq_a4": "Cuchillas superiores, loopers, dientes de arrastre y guíahilos. Indique el número completo, no solo «cuchilla Mauser» o «looper».",
+        "brand_faq_q5": "¿Basta la serie de la máquina sin número de pieza?",
+        "brand_faq_a5": "Suele no, porque cuchillas, loopers y dientes varían según el número. Indique el número de la pieza física. Esta página cubre recambios de costura, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, la placa de la máquina de coser. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "MAUSER / Mauser Spezial es un nombre de máquinas de coser industriales (Alemania), mencionado solo para identificar los productos y no para envases o armas. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "MAUSER Pièces | ABCspareparts",
+        "meta_description": "MAUSER pièces pour machines à coudre industrielles : couteaux, loopers, griffes (dont 201 121A). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "MAUSER – pièces pour machines à coudre industrielles",
+        "brand_intro": "Les numéros MAUSER listés sont des pièces de machines à coudre (couteaux supérieurs, loopers/crochets, griffes, guide-fils). Les sources publiques identifient Mauser Spezial comme marque allemande de machines à coudre industrielles : première machine spéciale en 1923, marque MAUSER SPEZIAL en 1950, ligne reprise par Pfaff en 1975. Cette page concerne uniquement les pièces de couture, pas les emballages ni les armes. L’exécution exacte suit le numéro sur la pièce.",
+        "brand_intro_p2": "Demandez des pièces de machine à coudre via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de MAUSER (machines à coudre)",
+        "bx_about_text": "<p>Les codes listés sont des pièces de machines à coudre : couteaux supérieurs, loopers/crochets, griffes d’entraînement et organes de fil. Les sources publiques identifient Mauser Spezial comme marque allemande de machines à coudre industrielles. Elles citent la première machine spéciale en 1923 (brevet allemand DE 410952), la marque MAUSER SPEZIAL en 1950 et la reprise de la ligne par G.M. Pfaff AG en 1975. Cette page s’applique uniquement à cette marque de couture. Elle ne concerne pas les emballages Mauser ni les armes Mauser.</p><p>Demandes listées : 201 121A Upper Knife ; 205.607 Upper Knife ; 210.260 Thread Retainer Brac ; 210.749 Thread Bracket Ispring ; 211.158 Thread Take Up ; 211.161 Looper ; 211.168 Looper ; 211.477 Main Feed Dog Cpl. ; 211.765 Thread Guide. Des listes publiques nomment 201121A / 201 121A comme couteau supérieur pour overlock Mauser Spezial (dont 9652/9732) et séries E Pegasus / Willcox &amp; Gibbs apparentées (numéros croisés). Les autres numéros ne figurent que dans la description d’article ; aucune nomenclature fabricant n’a été consultée ici. L’exécution exacte suit le numéro sur la pièce, non un type de machine supposé.</p>",
+        "bx_products_title": "Pièces MAUSER souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Couteaux supérieurs (listés : 201 121A, 205.607)</li><li>Loopers / crochets (listés : 211.161, 211.168)</li><li>Griffe principale complète (listé : 211.477 Main Feed Dog Cpl.)</li><li>Guide-fils et releveurs de fil (listés : 211.765 Thread Guide, 211.158 Thread Take Up, 210.260, 210.749)</li>",
+        "bx_tech_title": "Ce qui compte dans une demande MAUSER",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet de la pièce ou de la nomenclature (p. ex. 201 121A ou 211.161), y compris espaces et points.</li><li><strong>Fonction :</strong> ne pas confondre couteau, looper, griffe et guide-fil ; indiquer la description d’article.</li><li><strong>Machine :</strong> type s’il est connu. Pour 201 121A, les listes citent l’overlock Mauser Spezial et des séries E apparentées ; ce n’est pas une nomenclature vérifiée ici.</li><li><strong>Photo :</strong> numéro sur la pièce et, s’il existe, plaque de la machine à coudre.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Confection industrielle de vêtements et de bonneterie</li><li>Machines overlock et point de chaînette</li><li>Maintenance des organes de couture (couteaux, loopers, griffes)</li><li>Pas les emballages ni les armes</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type de machine ou de point si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces MAUSER à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte machine via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces MAUSER en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Quelle marque MAUSER est visée ici ?",
+        "brand_faq_a3": "Les codes listés sont des pièces de machines à coudre (couteaux, loopers, griffes). Les sources publiques nomment Mauser Spezial (Allemagne, machines à coudre industrielles). Cette page ne concerne ni les emballages ni les armes. 201 121A apparaît comme couteau supérieur ; les autres numéros suivent la description d’article. L’exécution exacte suit le numéro sur la pièce.",
+        "brand_faq_q4": "Quelles pièces MAUSER sont souvent demandées ?",
+        "brand_faq_a4": "Couteaux supérieurs, loopers, griffes et guide-fils. Indiquez le numéro complet, pas seulement « couteau Mauser » ou « looper ».",
+        "brand_faq_q5": "La série de machine suffit-elle sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car couteaux, loopers et griffes diffèrent selon le numéro. Indiquez le numéro de la pièce physique. Cette page concerne les pièces de couture, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, la plaque de la machine à coudre. Des photos floues sans numéros aident peu.",
+        "bx_note": "MAUSER / Mauser Spezial est un nom de machines à coudre industrielles (Allemagne), cité uniquement pour identifier les produits et non pour les emballages ou les armes. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "skf": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "nsk",
+      "ntn",
+      "fag",
+      "timken",
+      "schaeffler"
+    ],
+    "related_labels": {
+      "nsk": "NSK",
+      "ntn": "NTN",
+      "fag": "FAG",
+      "timken": "Timken",
+      "schaeffler": "Schaeffler"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/skf.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/skf.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/skf.html#brand",
+          "name": "SKF"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/skf.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/skf.html#brand"
+          },
+          "name": "SKF"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/skf.html#service",
+          "name": "Beschaffung von SKF Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/skf.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "SKF Ersatzteile | ABCspareparts",
+        "meta_description": "SKF Ersatzteile: Rillenkugellager 6326/C3 und 6328/C3 (C3-Lagerluft) sowie Flanschlager F4BC. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "SKF – Ersatzteile für Wälzlager",
+        "brand_intro": "SKF ist ein schwedischer Hersteller von Wälzlagern. Öffentliche Angaben nennen die Gründung 1907 (Aktiebolaget Svenska Kullagerfabriken) und das zweireihige Pendelkugellager von Sven Wingquist. Gelistet sind 6326/C3 und 6328/C3 (einreihige Rillenkugellager, C3 = radial interne Lagerluft größer als Normal) sowie F4BC-20M-CPSS-DFH-ECB-504 und SKF_W_6204-2RS1_UP311. Diese Seite betrifft die gelisteten Lager, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Wälzlager über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über SKF",
+        "bx_about_text": "<p>SKF ist ein schwedischer Hersteller. Öffentliche Quellen nennen die Gründung am 16. Februar 1907 als Aktiebolaget Svenska Kullagerfabriken und Sven Wingquist als Erfinder des zweireihigen Pendelkugellagers. Zum öffentlichen Sortiment gehören Wälzlager, Dichtungen, Schmierung und Zustandsüberwachung. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer. Diese Seite betrifft die gelisteten Lager, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen: 6326/C3 und 6328/C3 als SKF BEARING. Öffentliche Maßtabellen (ISO-Reihe 63) nennen 6326 mit Bohrung 130 mm, Außendurchmesser 280 mm, Breite 58 mm und 6328 mit 140 × 300 × 62 mm. C3 bedeutet radial interne Lagerluft größer als Normal (CN). F4BC-20M-CPSS-DFH-ECB-504 ist in Listen ein Food-Line-Vierloch-Flanschlager F4BC 20M-CPSS-DFH (Bohrung 20 mm, Kompositgehäuse, Edelstahleinsatz; DFH = Abdeckkappe und Rückendichtung; ECB 504 = Kappentyp). SKF_W_6204-2RS1_UP311 entspricht dem Edelstahl-Rillenkugellager W 6204-2RS1 (20 × 47 × 14 mm, 2RS1 = berührende Dichtungen beidseitig). Öffentliche Kataloge nutzen das Suffix VP311 (nicht UP311) für die Food-Line-Ausführung. Ob UP311 eine Umschrift von VP311 ist, ist hier nicht belegt. Die genaue Ausführung folgt der Nummer am Teil.</p>",
+        "bx_products_title": "SKF-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Einreihige Rillenkugellager 63xx mit C3-Lagerluft (gelistet: 6326/C3, 130 × 280 × 58 mm; 6328/C3, 140 × 300 × 62 mm)</li><li>Food-Line-Flanschlagereinheit F4BC 20M-CPSS-DFH mit Kappe ECB 504 (gelistet: F4BC-20M-CPSS-DFH-ECB-504, Bohrung 20 mm)</li><li>Edelstahl-Rillenkugellager W 6204-2RS1 (gelistet: SKF_W_6204-2RS1_UP311, 20 × 47 × 14 mm; Suffix UP311 vs. öffentliches VP311 unsicher)</li>",
+        "bx_tech_title": "Worauf es bei SKF-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Bezeichnung inkl. Suffix (C3, 2RS1, CPSS-DFH, VP311/UP311) vom Ring oder der Verpackung.</li><li><strong>Maße:</strong> Bohrung × Außendurchmesser × Breite; 6326 und 6328 nicht vertauschen (130 mm vs. 140 mm Bohrung).</li><li><strong>Lagerluft und Dichtung:</strong> C3 ist größer als Normal; 2RS1 sind berührende Dichtungen beidseitig; offene 63xx/C3 nicht mit abgedichteten W-Lagern verwechseln.</li><li><strong>Foto:</strong> Nummer auf dem Ring und, falls vorhanden, Gehäuse- oder Kappentyp.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Elektromotoren und Industriegetriebe (Rillenkugellager 63xx)</li><li>Wellenlagerungen mit erhöhter radialer Lagerluft (C3)</li><li>Lebensmittel- und Getränkeanlagen (Food-Line-Flanscheinheiten, Edelstahl W 62xx)</li><li>Instandhaltung von Wälzlagern und Lagereinheiten</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer inkl. Suffix (ein Foto hilft)</li><li>Bohrung und Bauform (offen, abgedichtet, Flanscheinheit), falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich SKF-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts SKF-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür stehen 6326/C3 und 6328/C3?",
+        "brand_faq_a3": "In den gelisteten Anfragen sind 6326/C3 und 6328/C3 als SKF BEARING geführt. Öffentliche Maßtabellen nennen einreihige Rillenkugellager: 6326 = 130 × 280 × 58 mm, 6328 = 140 × 300 × 62 mm. C3 bedeutet radial interne Lagerluft größer als Normal. Die genaue Ausführung folgt der Nummer am Teil.",
+        "brand_faq_q4": "Welche weiteren SKF-Nummern stehen auf der Seite?",
+        "brand_faq_a4": "F4BC-20M-CPSS-DFH-ECB-504 (Food-Line-Vierloch-Flansch, Bohrung 20 mm; ECB 504 = Kappe) und SKF_W_6204-2RS1_UP311 (W 6204-2RS1, 20 × 47 × 14 mm). Öffentliche Kataloge schreiben VP311 statt UP311 für die Food-Line-Variante; die Zuordnung ist unsicher. Folgen Sie der Nummer am Teil.",
+        "brand_faq_q5": "Reicht die Baureihe 63xx ohne vollständige Nummer?",
+        "brand_faq_a5": "Meist nicht, weil Maße, Lagerluft (C3) und Dichtung je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft die gelisteten Lager, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer auf dem Ring oder Gehäuse und, wenn vorhanden, Suffix (C3, 2RS1, VP311/UP311). Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "SKF ist eine Marke für Wälzlager (Schweden), einschließlich 6326/C3, 6328/C3, F4BC 20M-CPSS-DFH und W 6204-2RS1. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "SKF spare parts | ABCspareparts",
+        "meta_description": "SKF spare parts: deep groove ball bearings 6326/C3 and 6328/C3 (C3 clearance) plus F4BC flange units. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "SKF – spare parts for rolling bearings",
+        "brand_intro": "SKF is a Swedish manufacturer of rolling bearings. Public sources cite founding in 1907 (Aktiebolaget Svenska Kullagerfabriken) and Sven Wingquist’s double-row self-aligning ball bearing. Listed codes are 6326/C3 and 6328/C3 (single-row deep groove ball bearings; C3 = radial internal clearance greater than Normal) plus F4BC-20M-CPSS-DFH-ECB-504 and SKF_W_6204-2RS1_UP311. This page covers the listed bearings, not a full product catalogue.",
+        "brand_intro_p2": "Request rolling bearings through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About SKF",
+        "bx_about_text": "<p>SKF is a Swedish manufacturer. Public sources cite founding on 16 February 1907 as Aktiebolaget Svenska Kullagerfabriken and Sven Wingquist as inventor of the double-row self-aligning ball bearing. The public range includes rolling bearings, seals, lubrication and condition monitoring. The exact spare part follows from the part number. This page covers the listed bearings, not a full stock list.</p><p>Listed enquiries: 6326/C3 and 6328/C3 as SKF BEARING. Public dimension tables (ISO 63 series) give 6326 as 130 mm bore, 280 mm outside diameter, 58 mm width, and 6328 as 140 × 300 × 62 mm. C3 means radial internal clearance greater than Normal (CN). F4BC-20M-CPSS-DFH-ECB-504 is listed as a Food Line four-bolt flanged unit F4BC 20M-CPSS-DFH (20 mm bore, composite housing, stainless insert; DFH = end cover and back seal; ECB 504 = cover type). SKF_W_6204-2RS1_UP311 matches stainless deep groove ball bearing W 6204-2RS1 (20 × 47 × 14 mm, 2RS1 = contact seals both sides). Public catalogues use suffix VP311 (not UP311) for the Food Line variant. Whether UP311 is a transcription of VP311 is not confirmed here. The exact design follows the number on the part.</p>",
+        "bx_products_title": "SKF parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Single-row deep groove ball bearings 63xx with C3 clearance (listed: 6326/C3, 130 × 280 × 58 mm; 6328/C3, 140 × 300 × 62 mm)</li><li>Food Line flanged unit F4BC 20M-CPSS-DFH with cover ECB 504 (listed: F4BC-20M-CPSS-DFH-ECB-504, 20 mm bore)</li><li>Stainless deep groove ball bearing W 6204-2RS1 (listed: SKF_W_6204-2RS1_UP311, 20 × 47 × 14 mm; suffix UP311 vs public VP311 uncertain)</li>",
+        "bx_tech_title": "What matters in an SKF enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full designation including suffix (C3, 2RS1, CPSS-DFH, VP311/UP311) from the ring or packaging.</li><li><strong>Dimensions:</strong> bore × outside diameter × width; do not mix 6326 and 6328 (130 mm vs 140 mm bore).</li><li><strong>Clearance and seals:</strong> C3 is greater than Normal; 2RS1 are contact seals both sides; do not confuse open 63xx/C3 with sealed W bearings.</li><li><strong>Photo:</strong> number on the ring and, if present, housing or cover type.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Electric motors and industrial gearboxes (63xx deep groove ball bearings)</li><li>Shaft supports needing increased radial clearance (C3)</li><li>Food and beverage equipment (Food Line flanged units, stainless W 62xx)</li><li>Maintenance of rolling bearings and bearing units</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number including suffix (a photo helps)</li><li>Bore and design (open, sealed, flanged unit) if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request SKF spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship SKF parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What are 6326/C3 and 6328/C3?",
+        "brand_faq_a3": "Listed enquiries record 6326/C3 and 6328/C3 as SKF BEARING. Public dimension tables name single-row deep groove ball bearings: 6326 = 130 × 280 × 58 mm, 6328 = 140 × 300 × 62 mm. C3 means radial internal clearance greater than Normal. The exact design follows the number on the part.",
+        "brand_faq_q4": "Which other SKF numbers are on the page?",
+        "brand_faq_a4": "F4BC-20M-CPSS-DFH-ECB-504 (Food Line four-bolt flange, 20 mm bore; ECB 504 = cover) and SKF_W_6204-2RS1_UP311 (W 6204-2RS1, 20 × 47 × 14 mm). Public catalogues write VP311 rather than UP311 for the Food Line variant; the match is uncertain. Follow the number on the part.",
+        "brand_faq_q5": "Is the 63xx series enough without a full number?",
+        "brand_faq_a5": "Usually not, because size, clearance (C3) and seals differ by number. State the number from the physical part. This page covers the listed bearings, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the ring or housing and, if present, the suffix (C3, 2RS1, VP311/UP311). Blurry photos without numbers help little.",
+        "bx_note": "SKF is a name for rolling bearings (Sweden), including 6326/C3, 6328/C3, F4BC 20M-CPSS-DFH and W 6204-2RS1, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "SKF Ricambi | ABCspareparts",
+        "meta_description": "SKF ricambi: cuscinetti rigidi 6326/C3 e 6328/C3 (gioco C3) e unità flangiate F4BC. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "SKF – ricambi per cuscinetti volventi",
+        "brand_intro": "SKF è un produttore svedese di cuscinetti volventi. Le fonti pubbliche citano la fondazione nel 1907 (Aktiebolaget Svenska Kullagerfabriken) e il cuscinetto oscillante a due corone di Sven Wingquist. I codici elencati sono 6326/C3 e 6328/C3 (cuscinetti rigidi a sfere a una corona; C3 = gioco radiale interno maggiore del normale) nonché F4BC-20M-CPSS-DFH-ECB-504 e SKF_W_6204-2RS1_UP311. Questa pagina riguarda i cuscinetti elencati, non un catalogo completo.",
+        "brand_intro_p2": "Richieda cuscinetti volventi tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è SKF",
+        "bx_about_text": "<p>SKF è un produttore svedese. Le fonti pubbliche citano la fondazione il 16 febbraio 1907 come Aktiebolaget Svenska Kullagerfabriken e Sven Wingquist come inventore del cuscinetto oscillante a due corone. La gamma pubblica comprende cuscinetti volventi, tenute, lubrificazione e monitoraggio di condizione. Il ricambio esatto segue dal numero di parte. Questa pagina riguarda i cuscinetti elencati, non un elenco completo di magazzino.</p><p>Richieste elencate: 6326/C3 e 6328/C3 come SKF BEARING. Le tabelle dimensionali pubbliche (serie ISO 63) indicano 6326 con foro 130 mm, diametro esterno 280 mm, larghezza 58 mm e 6328 con 140 × 300 × 62 mm. C3 significa gioco radiale interno maggiore del normale (CN). F4BC-20M-CPSS-DFH-ECB-504 figura come unità flangiata Food Line a quattro fori F4BC 20M-CPSS-DFH (foro 20 mm, alloggiamento composito, inserto inox; DFH = coperchio e tenuta posteriore; ECB 504 = tipo di coperchio). SKF_W_6204-2RS1_UP311 corrisponde al cuscinetto rigido inox W 6204-2RS1 (20 × 47 × 14 mm, 2RS1 = tenute a contatto su entrambi i lati). I cataloghi pubblici usano il suffisso VP311 (non UP311) per la variante Food Line. Se UP311 sia una trascrizione di VP311 non è confermato qui. L’esecuzione esatta segue il numero sul pezzo.</p>",
+        "bx_products_title": "Ricambi SKF richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Cuscinetti rigidi a sfere 63xx con gioco C3 (elenco: 6326/C3, 130 × 280 × 58 mm; 6328/C3, 140 × 300 × 62 mm)</li><li>Unità flangiata Food Line F4BC 20M-CPSS-DFH con coperchio ECB 504 (elenco: F4BC-20M-CPSS-DFH-ECB-504, foro 20 mm)</li><li>Cuscinetto rigido inox W 6204-2RS1 (elenco: SKF_W_6204-2RS1_UP311, 20 × 47 × 14 mm; suffisso UP311 vs VP311 pubblico incerto)</li>",
+        "bx_tech_title": "Cosa conta in una richiesta SKF",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> designazione completa con suffisso (C3, 2RS1, CPSS-DFH, VP311/UP311) dall’anello o dall’imballo.</li><li><strong>Dimensioni:</strong> foro × diametro esterno × larghezza; non confondere 6326 e 6328 (foro 130 mm vs 140 mm).</li><li><strong>Gioco e tenute:</strong> C3 è maggiore del normale; 2RS1 sono tenute a contatto su entrambi i lati; non confondere 63xx/C3 aperti con i cuscinetti W schermati.</li><li><strong>Foto:</strong> numero sull’anello e, se presente, tipo di alloggiamento o coperchio.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Motori elettrici e riduttori industriali (cuscinetti 63xx)</li><li>Supporti d’albero con gioco radiale aumentato (C3)</li><li>Impianti alimentari e bevande (unità flangiate Food Line, inox W 62xx)</li><li>Manutenzione di cuscinetti volventi e unità</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo con suffisso (una foto aiuta)</li><li>Foro e esecuzione (aperto, schermato, unità flangiata) se noti</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi SKF ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi SKF in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cosa sono 6326/C3 e 6328/C3?",
+        "brand_faq_a3": "Nelle richieste elencate 6326/C3 e 6328/C3 figurano come SKF BEARING. Le tabelle dimensionali pubbliche indicano cuscinetti rigidi a una corona: 6326 = 130 × 280 × 58 mm, 6328 = 140 × 300 × 62 mm. C3 significa gioco radiale interno maggiore del normale. L’esecuzione esatta segue il numero sul pezzo.",
+        "brand_faq_q4": "Quali altri numeri SKF sono in pagina?",
+        "brand_faq_a4": "F4BC-20M-CPSS-DFH-ECB-504 (flangia Food Line a quattro fori, foro 20 mm; ECB 504 = coperchio) e SKF_W_6204-2RS1_UP311 (W 6204-2RS1, 20 × 47 × 14 mm). I cataloghi pubblici scrivono VP311 anziché UP311 per la variante Food Line; l’associazione è incerta. Segua il numero sul pezzo.",
+        "brand_faq_q5": "Basta la serie 63xx senza numero completo?",
+        "brand_faq_a5": "Di solito no, perché misure, gioco (C3) e tenute differiscono per numero. Indichi il numero del pezzo fisico. Questa pagina riguarda i cuscinetti elencati, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sull’anello o sull’alloggiamento e, se presente, il suffisso (C3, 2RS1, VP311/UP311). Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "SKF è un nome di cuscinetti volventi (Svezia), compresi 6326/C3, 6328/C3, F4BC 20M-CPSS-DFH e W 6204-2RS1, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "SKF Recambios | ABCspareparts",
+        "meta_description": "SKF recambios: rodamientos rígidos 6326/C3 y 6328/C3 (juego C3) y unidades bridadas F4BC. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "SKF – recambios de rodamientos",
+        "brand_intro": "SKF es un fabricante sueco de rodamientos. Las fuentes públicas citan la fundación en 1907 (Aktiebolaget Svenska Kullagerfabriken) y el rodamiento oscilante de dos hileras de Sven Wingquist. Los códigos listados son 6326/C3 y 6328/C3 (rodamientos rígidos de bolas de una hilera; C3 = juego radial interno mayor que el normal) además de F4BC-20M-CPSS-DFH-ECB-504 y SKF_W_6204-2RS1_UP311. Esta página cubre los rodamientos listados, no un catálogo completo.",
+        "brand_intro_p2": "Solicite rodamientos a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre SKF",
+        "bx_about_text": "<p>SKF es un fabricante sueco. Las fuentes públicas citan la fundación el 16 de febrero de 1907 como Aktiebolaget Svenska Kullagerfabriken y a Sven Wingquist como inventor del rodamiento oscilante de dos hileras. La gama pública incluye rodamientos, obturaciones, lubricación y supervisión de estado. El recambio exacto se deduce del número de pieza. Esta página cubre los rodamientos listados, no un listado completo de stock.</p><p>Solicitudes listadas: 6326/C3 y 6328/C3 como SKF BEARING. Las tablas dimensionales públicas (serie ISO 63) indican 6326 con agujero 130 mm, diámetro exterior 280 mm, ancho 58 mm, y 6328 con 140 × 300 × 62 mm. C3 significa juego radial interno mayor que el normal (CN). F4BC-20M-CPSS-DFH-ECB-504 figura como unidad bridada Food Line de cuatro tornillos F4BC 20M-CPSS-DFH (agujero 20 mm, carcasa compuesta, inserto inoxidable; DFH = tapa y junta posterior; ECB 504 = tipo de tapa). SKF_W_6204-2RS1_UP311 corresponde al rígido inoxidable W 6204-2RS1 (20 × 47 × 14 mm, 2RS1 = obturaciones de contacto a ambos lados). Los catálogos públicos usan el sufijo VP311 (no UP311) para la variante Food Line. Si UP311 es una transcripción de VP311 no está confirmado aquí. El diseño exacto sigue el número de la pieza.</p>",
+        "bx_products_title": "Recambios SKF solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Rodamientos rígidos de bolas 63xx con juego C3 (listado: 6326/C3, 130 × 280 × 58 mm; 6328/C3, 140 × 300 × 62 mm)</li><li>Unidad bridada Food Line F4BC 20M-CPSS-DFH con tapa ECB 504 (listado: F4BC-20M-CPSS-DFH-ECB-504, agujero 20 mm)</li><li>Rodamiento rígido inoxidable W 6204-2RS1 (listado: SKF_W_6204-2RS1_UP311, 20 × 47 × 14 mm; sufijo UP311 vs VP311 público incierto)</li>",
+        "bx_tech_title": "Qué importa en una solicitud SKF",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> designación completa con sufijo (C3, 2RS1, CPSS-DFH, VP311/UP311) del anillo o del embalaje.</li><li><strong>Dimensiones:</strong> agujero × diámetro exterior × ancho; no mezclar 6326 y 6328 (agujero 130 mm vs 140 mm).</li><li><strong>Juego y obturaciones:</strong> C3 es mayor que el normal; 2RS1 son obturaciones de contacto a ambos lados; no confundir 63xx/C3 abiertos con rodamientos W obturados.</li><li><strong>Foto:</strong> número en el anillo y, si existe, tipo de carcasa o tapa.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Motores eléctricos y reductores industriales (rodamientos 63xx)</li><li>Apoyos de eje con juego radial aumentado (C3)</li><li>Equipos de alimentación y bebidas (unidades bridadas Food Line, inox W 62xx)</li><li>Mantenimiento de rodamientos y unidades</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo con sufijo (una foto ayuda)</li><li>Agujero y ejecución (abierto, obturado, unidad bridada) si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios SKF a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas SKF en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué son 6326/C3 y 6328/C3?",
+        "brand_faq_a3": "En las solicitudes listadas, 6326/C3 y 6328/C3 figuran como SKF BEARING. Las tablas dimensionales públicas indican rodamientos rígidos de una hilera: 6326 = 130 × 280 × 58 mm, 6328 = 140 × 300 × 62 mm. C3 significa juego radial interno mayor que el normal. El diseño exacto sigue el número de la pieza.",
+        "brand_faq_q4": "¿Qué otros números SKF hay en la página?",
+        "brand_faq_a4": "F4BC-20M-CPSS-DFH-ECB-504 (brida Food Line de cuatro tornillos, agujero 20 mm; ECB 504 = tapa) y SKF_W_6204-2RS1_UP311 (W 6204-2RS1, 20 × 47 × 14 mm). Los catálogos públicos escriben VP311 en lugar de UP311 para la variante Food Line; la correspondencia es incierta. Siga el número de la pieza.",
+        "brand_faq_q5": "¿Basta la serie 63xx sin número completo?",
+        "brand_faq_a5": "Suele no, porque tamaño, juego (C3) y obturaciones varían según el número. Indique el número de la pieza física. Esta página cubre los rodamientos listados, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en el anillo o la carcasa y, si existe, el sufijo (C3, 2RS1, VP311/UP311). Fotos borrosas sin números ayudan poco.",
+        "bx_note": "SKF es un nombre de rodamientos (Suecia), incluidos 6326/C3, 6328/C3, F4BC 20M-CPSS-DFH y W 6204-2RS1, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "SKF Pièces | ABCspareparts",
+        "meta_description": "SKF pièces : roulements à billes 6326/C3 et 6328/C3 (jeu C3) et unités à bride F4BC. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "SKF – pièces pour roulements",
+        "brand_intro": "SKF est un fabricant suédois de roulements. Les sources publiques citent la fondation en 1907 (Aktiebolaget Svenska Kullagerfabriken) et le roulement oscillant à deux rangées de Sven Wingquist. Les codes listés sont 6326/C3 et 6328/C3 (roulements à billes à une rangée ; C3 = jeu radial interne supérieur à Normal) ainsi que F4BC-20M-CPSS-DFH-ECB-504 et SKF_W_6204-2RS1_UP311. Cette page concerne les roulements listés, non un catalogue complet.",
+        "brand_intro_p2": "Demandez des roulements via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de SKF",
+        "bx_about_text": "<p>SKF est un fabricant suédois. Les sources publiques citent la fondation le 16 février 1907 sous le nom Aktiebolaget Svenska Kullagerfabriken et Sven Wingquist comme inventeur du roulement oscillant à deux rangées. La gamme publique comprend roulements, étanchéités, lubrification et surveillance d’état. La pièce exacte se déduit du numéro. Cette page concerne les roulements listés, non une liste complète de stock.</p><p>Demandes listées : 6326/C3 et 6328/C3 comme SKF BEARING. Les tables dimensionnelles publiques (série ISO 63) indiquent 6326 avec alésage 130 mm, diamètre extérieur 280 mm, largeur 58 mm, et 6328 avec 140 × 300 × 62 mm. C3 signifie jeu radial interne supérieur à Normal (CN). F4BC-20M-CPSS-DFH-ECB-504 figure comme unité à bride Food Line quatre trous F4BC 20M-CPSS-DFH (alésage 20 mm, palier composite, insert inox ; DFH = capot et joint arrière ; ECB 504 = type de capot). SKF_W_6204-2RS1_UP311 correspond au roulement inox W 6204-2RS1 (20 × 47 × 14 mm, 2RS1 = joints de contact des deux côtés). Les catalogues publics utilisent le suffixe VP311 (et non UP311) pour la variante Food Line. Si UP311 est une transcription de VP311 n’est pas confirmé ici. L’exécution exacte suit le numéro sur la pièce.</p>",
+        "bx_products_title": "Pièces SKF souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Roulements à billes 63xx à jeu C3 (listés : 6326/C3, 130 × 280 × 58 mm ; 6328/C3, 140 × 300 × 62 mm)</li><li>Unité à bride Food Line F4BC 20M-CPSS-DFH avec capot ECB 504 (listé : F4BC-20M-CPSS-DFH-ECB-504, alésage 20 mm)</li><li>Roulement inox W 6204-2RS1 (listé : SKF_W_6204-2RS1_UP311, 20 × 47 × 14 mm ; suffixe UP311 vs VP311 public incertain)</li>",
+        "bx_tech_title": "Ce qui compte dans une demande SKF",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> désignation complète avec suffixe (C3, 2RS1, CPSS-DFH, VP311/UP311) de la bague ou de l’emballage.</li><li><strong>Dimensions :</strong> alésage × diamètre extérieur × largeur ; ne pas confondre 6326 et 6328 (alésage 130 mm vs 140 mm).</li><li><strong>Jeu et étanchéité :</strong> C3 est supérieur à Normal ; 2RS1 sont des joints de contact des deux côtés ; ne pas confondre 63xx/C3 ouverts et roulements W étanches.</li><li><strong>Photo :</strong> numéro sur la bague et, s’il existe, type de palier ou de capot.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Moteurs électriques et réducteurs industriels (roulements 63xx)</li><li>Supports d’arbre à jeu radial accru (C3)</li><li>Équipements agroalimentaires (unités à bride Food Line, inox W 62xx)</li><li>Maintenance des roulements et unités</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet avec suffixe (une photo aide)</li><li>Alésage et exécution (ouvert, étanche, unité à bride) si connus</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces SKF à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte appareil via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces SKF en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désignent 6326/C3 et 6328/C3 ?",
+        "brand_faq_a3": "Dans les demandes listées, 6326/C3 et 6328/C3 figurent comme SKF BEARING. Les tables dimensionnelles publiques indiquent des roulements à billes à une rangée : 6326 = 130 × 280 × 58 mm, 6328 = 140 × 300 × 62 mm. C3 signifie jeu radial interne supérieur à Normal. L’exécution exacte suit le numéro sur la pièce.",
+        "brand_faq_q4": "Quels autres numéros SKF figurent sur la page ?",
+        "brand_faq_a4": "F4BC-20M-CPSS-DFH-ECB-504 (bride Food Line quatre trous, alésage 20 mm ; ECB 504 = capot) et SKF_W_6204-2RS1_UP311 (W 6204-2RS1, 20 × 47 × 14 mm). Les catalogues publics écrivent VP311 plutôt que UP311 pour la variante Food Line ; l’association est incertaine. Suivez le numéro sur la pièce.",
+        "brand_faq_q5": "La série 63xx suffit-elle sans numéro complet ?",
+        "brand_faq_a5": "Le plus souvent non, car dimensions, jeu (C3) et étanchéité diffèrent selon le numéro. Indiquez le numéro de la pièce physique. Cette page concerne les roulements listés, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la bague ou le palier et, s’il existe, le suffixe (C3, 2RS1, VP311/UP311). Des photos floues sans numéros aident peu.",
+        "bx_note": "SKF est un nom de roulements (Suède), dont 6326/C3, 6328/C3, F4BC 20M-CPSS-DFH et W 6204-2RS1, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "mueller-co-ax": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "asco",
+      "smc",
+      "festo"
+    ],
+    "related_labels": {
+      "asco": "ASCO",
+      "smc": "SMC",
+      "festo": "Festo"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "coax_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "coax-about",
+        "className": "brand-info",
+        "titleKey": "coax_about_title",
+        "bodyKey": "coax_about_text"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "coax-products",
+            "className": "brand-info",
+            "titleKey": "coax_products_title",
+            "listKey": "coax_products_list",
+            "listClass": "brand-list"
+          },
+          {
+            "type": "info",
+            "id": "coax-apps",
+            "className": "brand-info",
+            "titleKey": "coax_apps_title",
+            "listKey": "coax_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          }
+        ]
+      },
+      {
+        "type": "info",
+        "id": "coax-parts-id",
+        "className": "brand-info brand-info-accent",
+        "titleKey": "coax_parts_id_title",
+        "introKey": "coax_parts_id_intro",
+        "listKey": "coax_parts_id_list",
+        "listClass": "brand-list brand-list-check"
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/mueller-co-ax.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/mueller-co-ax.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/mueller-co-ax.html#brand",
+          "name": "Müller co-ax"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/mueller-co-ax.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/mueller-co-ax.html#brand"
+          },
+          "name": "Müller co-ax"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/mueller-co-ax.html#service",
+          "name": "Beschaffung von Müller co-ax Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/mueller-co-ax.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Müller co-ax Ersatzteile | ABCspareparts",
+        "meta_description": "Müller co-ax Ersatzteile für Koaxialventile MK 10, u. a. 70002 und 70375 (NC, 24 V DC, 0–40 bar). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Müller co-ax – Ersatzteile für Koaxialventile",
+        "brand_intro": "Müller co-ax ist ein deutscher Hersteller von Koaxialventilen. Öffentliche Angaben nennen die Gründung 1960 (damals Müller Steuergeräte, Gottfried Müller) und die Entwicklung der Koaxialventiltechnik in diesem Jahr. Gelistet sind 70002 und 70375 als Ventile der Reihe MK 10. Diese Seite betrifft die gelisteten MK-10-Ventile, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Koaxialventile über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "coax_about_title": "Über Müller co-ax",
+        "coax_about_text": "<p>Müller co-ax ist ein deutscher Hersteller. Öffentliche Quellen nennen die Gründung 1960 durch Gottfried Müller (damals Müller Steuergeräte) und die Entwicklung von Koaxialventilen in diesem Jahr. Zum öffentlichen Sortiment gehören 2/2-Wege-Koaxialventile der Reihe MK (direkt wirkend), außerdem Patronen-, Lateral- und Hochdruckventile sowie Druck- und Positionsregelventile. Die genaue Ausführung ergibt sich aus der Teilenummer. Diese Seite betrifft die gelisteten MK-10-Ventile, nicht eine vollständige Lagerliste.</p><p>Gelistete Anfragen: 70002 als MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4); 70375 als Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion, Article no. 70375, G 1/2, 24 V DC, 0-40 bar. Öffentliche MK-10-Daten nennen 2/2-Wege, direkt wirkend, Nennweite DN 10, Gewinde G 1/4 bis G 3/4, NC oder NO, 0–16 / 0–40 bar, Kv 2,5 m³/h, Medien gasförmig, flüssig, verschmutzt. Die Artikelnummern 70002 und 70375 wurden in den hier geprüften öffentlichen Katalogen nicht als eigenständige Typenschlüssel gefunden; die Typzeile MK 10 NC … entspricht der Reihe MK 10. Interne Token wie 14 und 10C1 sind nur aus der Artikelbeschreibung übernommen. Die genaue Ausführung folgt der Nummer am Ventil.</p>",
+        "coax_products_title": "Typische Müller co-ax Produktfamilien",
+        "coax_products_list": "<li>2/2-Wege-Koaxialventile MK, direkt wirkend (gelistet: MK 10, 70002 und 70375)</li><li>Weitere Koaxial-, Patronen- und Hochdruckventile, soweit die Teilenummer bekannt ist</li>",
+        "coax_apps_title": "Typische Einsatzbereiche",
+        "coax_apps_list": "<li>Steuerung gasförmiger, flüssiger oder verschmutzter Medien</li><li>Maschinen- und Anlagenbau</li><li>Instandhaltung von Magnet- und Koaxialventilen</li>",
+        "coax_parts_id_title": "So identifizieren Sie die richtige Teilenummer",
+        "coax_parts_id_intro": "Für ein schnelles Angebot senden Sie uns:",
+        "coax_parts_id_list": "<li>Teilenummer vom Typenschild oder aus der Dokumentation (z. B. 70002, 70375)</li><li>Typzeile MK 10 inklusive NC/NO, Anschluss (G 1/2 oder G 3/4) und Spannung</li><li>Foto des Schildes und des Ventils</li><li>Menge und gewünschter Liefertermin</li>",
+        "brand_faq_q1": "Wie frage ich Müller co-ax-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Anlagenkontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Müller co-ax-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür stehen 70002 und 70375?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 70002 als MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4) geführt und 70375 als Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion, G 1/2, 24 V DC, 0-40 bar. Öffentliche MK-10-Daten nennen 2/2-Wege, direkt wirkend, DN 10, 0–40 bar. Die Artikelnummern selbst sind in den geprüften Katalogen nicht als Typenschlüssel belegt. Die genaue Ausführung folgt der Nummer am Ventil.",
+        "brand_faq_q4": "Welche Müller co-ax-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Koaxialventile der Reihe MK 10 und zugehörige Magnetventile. Nennen Sie die volle Nummer und die Typzeile, nicht nur „MK 10“.",
+        "brand_faq_q5": "Reicht die Reihe MK 10 ohne Artikelnummer?",
+        "brand_faq_a5": "Meist nicht, weil Anschluss (G 1/2 vs. G 3/4), NC/NO und Spannung je nach Nummer differieren. Geben Sie die Nummer vom physischen Ventil an. Diese Seite betrifft die gelisteten MK-10-Ventile, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer und die Typzeile auf dem Schild sowie Anschluss und Spannung, falls angegeben. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "coax_note": "Müller co-ax ist eine Marke für Koaxialventile (Deutschland), einschließlich MK 10 / 70002 und 70375. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Müller co-ax spare parts | ABCspareparts",
+        "meta_description": "Müller co-ax spare parts for MK 10 coaxial valves, including 70002 and 70375 (NC, 24 V DC, 0–40 bar). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Müller co-ax – spare parts for coaxial valves",
+        "brand_intro": "Müller co-ax is a German manufacturer of coaxial valves. Public sources cite founding in 1960 (then Müller Steuergeräte, Gottfried Müller) and the development of coaxial valve technology that year. Listed items 70002 and 70375 are MK 10 valves. This page covers the listed MK 10 valves, not a full product catalogue.",
+        "brand_intro_p2": "Request coaxial valves through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "coax_about_title": "About Müller co-ax",
+        "coax_about_text": "<p>Müller co-ax is a German manufacturer. Public sources cite founding in 1960 by Gottfried Müller (then Müller Steuergeräte) and the development of coaxial valves that year. The public range includes 2/2-way coaxial valves of series MK (direct acting), plus cartridge, lateral and high-pressure valves and pressure and position control valves. The exact item follows from the part number. This page covers the listed MK 10 valves, not a full stock list.</p><p>Listed enquiries: 70002 as MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4); 70375 as Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion, Article no. 70375, G 1/2, 24 V DC, 0-40 bar. Public MK 10 data name 2/2-way, direct acting, DN 10, threads G 1/4 to G 3/4, NC or NO, 0–16 / 0–40 bar, Kv 2.5 m³/h, media gaseous, liquid, contaminated. Article numbers 70002 and 70375 were not found as stand-alone type keys in the public catalogues checked here; the MK 10 NC … type line matches series MK 10. Tokens such as 14 and 10C1 are taken only from the item description. The exact design follows the number on the valve.</p>",
+        "coax_products_title": "Typical Müller co-ax product families",
+        "coax_products_list": "<li>2/2-way coaxial valves MK, direct acting (listed: MK 10, 70002 and 70375)</li><li>Other coaxial, cartridge and high-pressure valves when the part number is known</li>",
+        "coax_apps_title": "Typical applications",
+        "coax_apps_list": "<li>Control of gaseous, liquid or contaminated media</li><li>Machinery and plant engineering</li><li>Maintenance of solenoid and coaxial valves</li>",
+        "coax_parts_id_title": "How to identify the correct part number",
+        "coax_parts_id_intro": "For a fast quote, send us:",
+        "coax_parts_id_list": "<li>Part number from the nameplate or documentation (e.g. 70002, 70375)</li><li>MK 10 type line including NC/NO, port (G 1/2 or G 3/4) and voltage</li><li>Photo of the nameplate and the valve</li><li>Quantity and required delivery date</li>",
+        "brand_faq_q1": "How do I request Müller co-ax spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and plant context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Müller co-ax parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What are 70002 and 70375?",
+        "brand_faq_a3": "Listed enquiries record 70002 as MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4) and 70375 as Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion, G 1/2, 24 V DC, 0-40 bar. Public MK 10 data name 2/2-way, direct acting, DN 10, 0–40 bar. The article numbers themselves are not documented as type keys in the catalogues checked. The exact design follows the number on the valve.",
+        "brand_faq_q4": "Which Müller co-ax parts are often requested?",
+        "brand_faq_a4": "Coaxial valves of series MK 10 and related solenoid valves. Give the full number and type line, not only “MK 10”.",
+        "brand_faq_q5": "Is series MK 10 enough without an article number?",
+        "brand_faq_a5": "Usually not, because port (G 1/2 vs G 3/4), NC/NO and voltage differ by number. State the number from the physical valve. This page covers the listed MK 10 valves, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number and type line on the nameplate, plus port and voltage if stated. Blurry photos without numbers help little.",
+        "coax_note": "Müller co-ax is a name for coaxial valves (Germany), including MK 10 / 70002 and 70375, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Müller co-ax Ricambi | ABCspareparts",
+        "meta_description": "Müller co-ax ricambi per valvole coassiali MK 10, tra cui 70002 e 70375 (NC, 24 V DC, 0–40 bar). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Müller co-ax – ricambi per valvole coassiali",
+        "brand_intro": "Müller co-ax è un produttore tedesco di valvole coassiali. Le fonti pubbliche citano la fondazione nel 1960 (allora Müller Steuergeräte, Gottfried Müller) e lo sviluppo della tecnica delle valvole coassiali in quell’anno. Gli articoli elencati 70002 e 70375 sono valvole MK 10. Questa pagina riguarda le valvole MK 10 elencate, non un catalogo completo.",
+        "brand_intro_p2": "Richieda valvole coassiali tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "coax_about_title": "Su Müller co-ax",
+        "coax_about_text": "<p>Müller co-ax è un produttore tedesco. Le fonti pubbliche citano la fondazione nel 1960 da Gottfried Müller (allora Müller Steuergeräte) e lo sviluppo di valvole coassiali in quell’anno. La gamma pubblica comprende valvole coassiali 2/2 vie della serie MK (ad azione diretta), oltre a valvole a cartuccia, laterali e ad alta pressione e valvole di regolazione di pressione e posizione. L’esecuzione esatta segue dal numero di parte. Questa pagina riguarda le valvole MK 10 elencate, non un elenco completo di magazzino.</p><p>Richieste elencate: 70002 come MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4); 70375 come Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion, Article no. 70375, G 1/2, 24 V DC, 0-40 bar. I dati pubblici MK 10 indicano 2/2 vie, ad azione diretta, DN 10, filetti G 1/4–G 3/4, NC o NO, 0–16 / 0–40 bar, Kv 2,5 m³/h, fluidi gassosi, liquidi, contaminati. I numeri articolo 70002 e 70375 non risultano come chiavi di tipo autonome nei cataloghi pubblici consultati; la riga tipo MK 10 NC … corrisponde alla serie MK 10. Token come 14 e 10C1 sono ripresi solo dalla descrizione articolo. L’esecuzione esatta segue il numero sulla valvola.</p>",
+        "coax_products_title": "Famiglie di prodotti Müller co-ax tipici",
+        "coax_products_list": "<li>Valvole coassiali 2/2 vie MK, ad azione diretta (elencate: MK 10, 70002 e 70375)</li><li>Altre valvole coassiali, a cartuccia e ad alta pressione quando il numero di parte è noto</li>",
+        "coax_apps_title": "Applicazioni tipiche",
+        "coax_apps_list": "<li>Controllo di fluidi gassosi, liquidi o contaminati</li><li>Costruzione di macchine e impianti</li><li>Manutenzione di elettrovalvole e valvole coassiali</li>",
+        "coax_parts_id_title": "Come identificare il numero di parte corretto",
+        "coax_parts_id_intro": "Per un preventivo rapido, inviateci:",
+        "coax_parts_id_list": "<li>Numero di parte dalla targhetta o dalla documentazione (es. 70002, 70375)</li><li>Riga tipo MK 10 con NC/NO, attacco (G 1/2 o G 3/4) e tensione</li><li>Foto della targhetta e della valvola</li><li>Quantità e data di consegna richiesta</li>",
+        "brand_faq_q1": "Come richiedo ricambi Müller co-ax ad ABCspareparts?",
+        "brand_faq_a1": "Inviate numero di parte, quantità e contesto impianto con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Müller co-ax in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cosa sono 70002 e 70375?",
+        "brand_faq_a3": "Nelle richieste elencate 70002 figura come MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4) e 70375 come Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion, G 1/2, 24 V DC, 0-40 bar. I dati pubblici MK 10 indicano 2/2 vie, ad azione diretta, DN 10, 0–40 bar. I numeri articolo non risultano come chiavi di tipo nei cataloghi consultati. L’esecuzione esatta segue il numero sulla valvola.",
+        "brand_faq_q4": "Quali ricambi Müller co-ax vengono chiesti di frequente?",
+        "brand_faq_a4": "Valvole coassiali della serie MK 10 e elettrovalvole correlate. Indichi il numero completo e la riga tipo, non solo «MK 10».",
+        "brand_faq_q5": "Basta la serie MK 10 senza numero articolo?",
+        "brand_faq_a5": "Di solito no, perché attacco (G 1/2 vs G 3/4), NC/NO e tensione differiscono per numero. Indichi il numero della valvola fisica. Questa pagina riguarda le valvole MK 10 elencate, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero e la riga tipo sulla targhetta, più attacco e tensione se indicati. Foto sfocate senza numeri aiutano poco.",
+        "coax_note": "Müller co-ax è un nome di valvole coassiali (Germania), comprese MK 10 / 70002 e 70375, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Müller co-ax Recambios | ABCspareparts",
+        "meta_description": "Müller co-ax recambios de válvulas coaxiales MK 10, p. ej. 70002 y 70375 (NC, 24 V DC, 0–40 bar). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Müller co-ax – recambios de válvulas coaxiales",
+        "brand_intro": "Müller co-ax es un fabricante alemán de válvulas coaxiales. Las fuentes públicas citan la fundación en 1960 (entonces Müller Steuergeräte, Gottfried Müller) y el desarrollo de la técnica de válvulas coaxiales ese año. Los artículos listados 70002 y 70375 son válvulas MK 10. Esta página cubre las válvulas MK 10 listadas, no un catálogo completo.",
+        "brand_intro_p2": "Solicite válvulas coaxiales a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "coax_about_title": "Sobre Müller co-ax",
+        "coax_about_text": "<p>Müller co-ax es un fabricante alemán. Las fuentes públicas citan la fundación en 1960 por Gottfried Müller (entonces Müller Steuergeräte) y el desarrollo de válvulas coaxiales ese año. La gama pública incluye válvulas coaxiales 2/2 vías de la serie MK (acción directa), además de válvulas de cartucho, laterales y de alta presión y válvulas de control de presión y posición. El recambio exacto se deduce del número de pieza. Esta página cubre las válvulas MK 10 listadas, no un listado completo de stock.</p><p>Solicitudes listadas: 70002 como MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4); 70375 como Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion, Article no. 70375, G 1/2, 24 V DC, 0-40 bar. Los datos públicos MK 10 indican 2/2 vías, acción directa, DN 10, roscas G 1/4 a G 3/4, NC o NO, 0–16 / 0–40 bar, Kv 2,5 m³/h, medios gaseosos, líquidos, contaminados. Los números de artículo 70002 y 70375 no aparecen como claves de tipo autónomas en los catálogos públicos consultados; la línea de tipo MK 10 NC … corresponde a la serie MK 10. Tokens como 14 y 10C1 se toman solo de la descripción del artículo. El diseño exacto sigue el número de la válvula.</p>",
+        "coax_products_title": "Familias de productos Müller co-ax típicos",
+        "coax_products_list": "<li>Válvulas coaxiales 2/2 vías MK, acción directa (listadas: MK 10, 70002 y 70375)</li><li>Otras válvulas coaxiales, de cartucho y de alta presión cuando se conoce el número de pieza</li>",
+        "coax_apps_title": "Aplicaciones típicas",
+        "coax_apps_list": "<li>Control de medios gaseosos, líquidos o contaminados</li><li>Construcción de maquinaria e instalaciones</li><li>Mantenimiento de electroválvulas y válvulas coaxiales</li>",
+        "coax_parts_id_title": "Cómo identificar el número de pieza correcto",
+        "coax_parts_id_intro": "Para un presupuesto rápido, envíenos:",
+        "coax_parts_id_list": "<li>Número de pieza de la placa o de la documentación (p. ej. 70002, 70375)</li><li>Línea de tipo MK 10 con NC/NO, conexión (G 1/2 o G 3/4) y tensión</li><li>Foto de la placa y de la válvula</li><li>Cantidad y fecha de entrega requerida</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Müller co-ax a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de planta con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Müller co-ax en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué son 70002 y 70375?",
+        "brand_faq_a3": "En las solicitudes listadas, 70002 figura como MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4) y 70375 como Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion, G 1/2, 24 V DC, 0-40 bar. Los datos públicos MK 10 indican 2/2 vías, acción directa, DN 10, 0–40 bar. Los números de artículo no constan como claves de tipo en los catálogos consultados. El diseño exacto sigue el número de la válvula.",
+        "brand_faq_q4": "¿Qué recambios Müller co-ax se solicitan con frecuencia?",
+        "brand_faq_a4": "Válvulas coaxiales de la serie MK 10 y electroválvulas asociadas. Indique el número completo y la línea de tipo, no solo «MK 10».",
+        "brand_faq_q5": "¿Basta la serie MK 10 sin número de artículo?",
+        "brand_faq_a5": "Suele no, porque la conexión (G 1/2 vs G 3/4), NC/NO y la tensión varían según el número. Indique el número de la válvula física. Esta página cubre las válvulas MK 10 listadas, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número y la línea de tipo en la placa, más conexión y tensión si constan. Fotos borrosas sin números ayudan poco.",
+        "coax_note": "Müller co-ax es un nombre de válvulas coaxiales (Alemania), incluidas MK 10 / 70002 y 70375, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Müller co-ax Pièces | ABCspareparts",
+        "meta_description": "Müller co-ax pièces pour vannes coaxiales MK 10, dont 70002 et 70375 (NC, 24 V DC, 0–40 bar). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Müller co-ax – pièces pour vannes coaxiales",
+        "brand_intro": "Müller co-ax est un fabricant allemand de vannes coaxiales. Les sources publiques citent la fondation en 1960 (alors Müller Steuergeräte, Gottfried Müller) et le développement de la technique des vannes coaxiales cette année-là. Les articles listés 70002 et 70375 sont des vannes MK 10. Cette page concerne les vannes MK 10 listées, non un catalogue complet.",
+        "brand_intro_p2": "Demandez des vannes coaxiales via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "coax_about_title": "À propos de Müller co-ax",
+        "coax_about_text": "<p>Müller co-ax est un fabricant allemand. Les sources publiques citent la fondation en 1960 par Gottfried Müller (alors Müller Steuergeräte) et le développement de vannes coaxiales cette année-là. La gamme publique comprend des vannes coaxiales 2/2 voies de la série MK (action directe), ainsi que des vannes cartouche, latérales et haute pression et des vannes de régulation de pression et de position. L’exécution exacte se déduit du numéro de pièce. Cette page concerne les vannes MK 10 listées, non une liste complète de stock.</p><p>Demandes listées : 70002 comme MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4) ; 70375 comme Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion, Article no. 70375, G 1/2, 24 V DC, 0-40 bar. Les données publiques MK 10 indiquent 2/2 voies, action directe, DN 10, filetages G 1/4 à G 3/4, NC ou NO, 0–16 / 0–40 bar, Kv 2,5 m³/h, fluides gazeux, liquides, contaminés. Les numéros d’article 70002 et 70375 n’apparaissent pas comme clés de type autonomes dans les catalogues publics consultés ; la ligne de type MK 10 NC … correspond à la série MK 10. Les jetons tels que 14 et 10C1 sont repris uniquement de la description d’article. L’exécution exacte suit le numéro sur la vanne.</p>",
+        "coax_products_title": "Familles de produits Müller co-ax typiques",
+        "coax_products_list": "<li>Vannes coaxiales 2/2 voies MK, action directe (listées : MK 10, 70002 et 70375)</li><li>Autres vannes coaxiales, cartouche et haute pression lorsque le numéro de pièce est connu</li>",
+        "coax_apps_title": "Applications typiques",
+        "coax_apps_list": "<li>Commande de fluides gazeux, liquides ou contaminés</li><li>Construction de machines et d’installations</li><li>Maintenance d’électrovannes et de vannes coaxiales</li>",
+        "coax_parts_id_title": "Comment identifier le bon numéro de pièce",
+        "coax_parts_id_intro": "Pour un devis rapide, envoyez-nous :",
+        "coax_parts_id_list": "<li>Numéro de pièce de la plaque ou de la documentation (p. ex. 70002, 70375)</li><li>Ligne de type MK 10 avec NC/NO, raccord (G 1/2 ou G 3/4) et tension</li><li>Photo de la plaque et de la vanne</li><li>Quantité et date de livraison souhaitée</li>",
+        "brand_faq_q1": "Comment demander des pièces Müller co-ax à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez le numéro de pièce, la quantité et le contexte installation via le formulaire. Nous examinons la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Müller co-ax en Europe ?",
+        "brand_faq_a2": "Oui. Parcours et délai dépendent de la pièce et de la destination. Les détails se confirment après votre demande.",
+        "brand_faq_q3": "Que désignent 70002 et 70375 ?",
+        "brand_faq_a3": "Dans les demandes listées, 70002 figure comme MK 10 NC 14 10C1 3/4DC 24P 40, Emulsion, art. no. 70002 (G 3/4) et 70375 comme Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion, G 1/2, 24 V DC, 0-40 bar. Les données publiques MK 10 indiquent 2/2 voies, action directe, DN 10, 0–40 bar. Les numéros d’article ne figurent pas comme clés de type dans les catalogues consultés. L’exécution exacte suit le numéro sur la vanne.",
+        "brand_faq_q4": "Quelles pièces Müller co-ax sont souvent demandées ?",
+        "brand_faq_a4": "Vannes coaxiales de la série MK 10 et électrovannes associées. Indiquez le numéro complet et la ligne de type, pas seulement « MK 10 ».",
+        "brand_faq_q5": "La série MK 10 suffit-elle sans numéro d’article ?",
+        "brand_faq_a5": "Le plus souvent non, car le raccord (G 1/2 vs G 3/4), NC/NO et la tension diffèrent selon le numéro. Indiquez le numéro de la vanne physique. Cette page concerne les vannes MK 10 listées, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro et la ligne de type sur la plaque, plus raccord et tension s’ils sont indiqués. Des photos floues sans numéros aident peu.",
+        "coax_note": "Müller co-ax est un nom de vannes coaxiales (Allemagne), dont MK 10 / 70002 et 70375, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
   }
 }
