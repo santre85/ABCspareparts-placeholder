@@ -4,6 +4,16 @@
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
+      "brand": "Aalborg",
+      "brand_slug": "aalborg",
+      "parts": [
+        {
+          "part_number": "261 1171",
+          "description": "SAFETY VALVE, FULL LIFT, TYPE 25.912, DN32/50, PN40/16 Aalborg Industries Mission OC Boiler - Composite boiler Aalborg…"
+        }
+      ]
+    },
+    {
       "brand": "ABB",
       "brand_slug": "abb",
       "parts": [
@@ -1258,6 +1268,16 @@
       ]
     },
     {
+      "brand": "Jcb",
+      "brand_slug": "jcb",
+      "parts": [
+        {
+          "part_number": "25/MM5000",
+          "description": "Solenoid Valve"
+        }
+      ]
+    },
+    {
       "brand": "Kacon",
       "brand_slug": "kacon",
       "parts": [
@@ -2077,7 +2097,7 @@
         },
         {
           "part_number": "70375",
-          "description": "Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion Article no.: 70375 G 1/2, 24 V DC, 0-40 bar"
+          "description": "Type: MK 10 NC 14 10C1 1/2DC 24P 40, Emulsion Article no.: 70375 G 1/2, 24 V DC, 0-40 bar WALTER part no.: 297528-03"
         }
       ]
     },
@@ -3562,6 +3582,10 @@
         {
           "part_number": "947944-004",
           "description": "TQC LCD Display"
+        },
+        {
+          "part_number": "951454-004",
+          "description": "964000 BOM RETROFIT TQC-EST WITH TQC-EIO"
         }
       ]
     },
@@ -3572,6 +3596,16 @@
         {
           "part_number": "3DIC08172 (Turcon-Variseal PVC100197-Z80S)",
           "description": "Turcon Variseal spring-energized seal"
+        }
+      ]
+    },
+    {
+      "brand": "Tsubaki",
+      "brand_slug": "tsubaki",
+      "parts": [
+        {
+          "part_number": "ED6M-1-LR-Y",
+          "description": "Gear Box"
         }
       ]
     },

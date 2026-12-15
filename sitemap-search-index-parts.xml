@@ -1132,7 +1132,19 @@ layout: none
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://abcspareparts.eu/parts/jcb/25-mm5000.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://abcspareparts.eu/parts/allen-bradley/25b-d4p0n104.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/parts/aalborg/261-1171.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
@@ -2818,6 +2830,12 @@ layout: none
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://abcspareparts.eu/parts/tokheim/951454-004.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://abcspareparts.eu/parts/herborner/97.10.08.00.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
@@ -3167,6 +3185,12 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/parts/norgren/dusb-100-100.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/parts/tsubaki/ed6m-1-lr-y.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
