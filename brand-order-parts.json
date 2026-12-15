@@ -1,8 +1,18 @@
 {
-  "source": "ORDINI_ARTICOLI_MARCHE.txt + OFFERTE_ARTICOLI_MARCHE.txt + listini/ + erp-items.json (hydac) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (hydac) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (radio-energie) + erp-items.json (kolbus) + erp-items.json (mulag) + erp-items.json (tld) + erp-items.json (sigloch) + erp-items.json (mst) + erp-items.json (fisher) + erp-items.json (phoenix-contact) + erp-items.json (siemens) + erp-items.json (tld) + erp-items.json (mulag) + erp-items.json (omec) + erp-items.json (siemens) + erp-items.json (phoenix-contact) + erp-items.json (viqua) + erp-items.json (pitco) + erp-items.json (m-and-s-armaturen) + erp-items.json (measurex) + erp-items.json (powasert) + erp-items.json (zetkama) + erp-items.json (parker) + erp-items.json (keystone) + erp-items.json (bosch-rexroth) + erp-items.json (woodward) + erp-items.json (kfm) + erp-items.json (caterpillar) + erp-items.json (nivus) + erp-items.json (siemens) + erp-items.json (woodward) + erp-items.json (novexx) + erp-items.json (fasco) + erp-items.json (smc) + erp-items.json (ascon-technologic) + erp-items.json (rickmeier) + erp-items.json (novexx) + erp-items.json (imi-norgren) + erp-items.json (biesse) + erp-items.json (powasert) + erp-items.json (meteor) + erp-items.json (sulzer) + erp-items.json (kockum-sonics) + erp-items.json (ebro) + erp-items.json (sauro) + erp-items.json (ice) + erp-items.json (zanardo) + erp-items.json (manitou) + erp-items.json (siemens) + erp-items.json (benz-hilgers) + erp-items.json (mac) + erp-items.json (versalift) + erp-items.json (m-and-s-armaturen) + erp-items.json (elumatec) + erp-items.json (imi-norgren) + erp-items.json (rinaldi) + erp-items.json (imi-norgren) + erp-items.json (siemens) + erp-items.json (deutz) + erp-items.json (atlas-filtri) + erp-items.json (sick) + erp-items.json (baumer) + erp-items.json (telemecanique) + erp-items.json (schmersal) + erp-items.json (handtmann) + erp-items.json (haberle) + erp-items.json (woodward) + erp-items.json (mtu) + erp-items.json (imi-norgren) + erp-items.json (westlock) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (deckel-maho) + erp-items.json (minimax) + erp-items.json (mtu) + erp-items.json (ter) + erp-items.json (viqua) + erp-items.json (ndw) + erp-items.json (ndw) + erp-items.json (berghof) + erp-items.json (handtmann) + erp-items.json (siemens) + erp-items.json (schneider-electric) + erp-items.json (schleuniger) + erp-items.json (kennametal) + erp-items.json (qualitrol) + erp-items.json (atr) + erp-items.json (norgren) + erp-items.json (dungs) + erp-items.json (kacon) + erp-items.json (oilquick) + erp-items.json (cembre) + erp-items.json (pepperl-plus-fuchs) + erp-items.json (leister) + erp-items.json (eaton) + erp-items.json (sandvik) + erp-items.json (siemens) + erp-items.json (mauser) + erp-items.json (m-and-s-armaturen) + erp-items.json (skf) + erp-items.json (bosch-rexroth) + erp-items.json (mueller-co-ax)",
+  "source": "ORDINI_ARTICOLI_MARCHE.txt + OFFERTE_ARTICOLI_MARCHE.txt + listini/ + erp-items.json (hydac) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (hydac) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (radio-energie) + erp-items.json (kolbus) + erp-items.json (mulag) + erp-items.json (tld) + erp-items.json (sigloch) + erp-items.json (mst) + erp-items.json (fisher) + erp-items.json (phoenix-contact) + erp-items.json (siemens) + erp-items.json (tld) + erp-items.json (mulag) + erp-items.json (omec) + erp-items.json (siemens) + erp-items.json (phoenix-contact) + erp-items.json (viqua) + erp-items.json (pitco) + erp-items.json (m-and-s-armaturen) + erp-items.json (measurex) + erp-items.json (powasert) + erp-items.json (zetkama) + erp-items.json (parker) + erp-items.json (keystone) + erp-items.json (bosch-rexroth) + erp-items.json (woodward) + erp-items.json (kfm) + erp-items.json (caterpillar) + erp-items.json (nivus) + erp-items.json (siemens) + erp-items.json (woodward) + erp-items.json (novexx) + erp-items.json (fasco) + erp-items.json (smc) + erp-items.json (ascon-technologic) + erp-items.json (rickmeier) + erp-items.json (novexx) + erp-items.json (imi-norgren) + erp-items.json (biesse) + erp-items.json (powasert) + erp-items.json (meteor) + erp-items.json (sulzer) + erp-items.json (kockum-sonics) + erp-items.json (ebro) + erp-items.json (sauro) + erp-items.json (ice) + erp-items.json (zanardo) + erp-items.json (manitou) + erp-items.json (siemens) + erp-items.json (benz-hilgers) + erp-items.json (mac) + erp-items.json (versalift) + erp-items.json (m-and-s-armaturen) + erp-items.json (elumatec) + erp-items.json (imi-norgren) + erp-items.json (rinaldi) + erp-items.json (imi-norgren) + erp-items.json (siemens) + erp-items.json (deutz) + erp-items.json (atlas-filtri) + erp-items.json (sick) + erp-items.json (baumer) + erp-items.json (telemecanique) + erp-items.json (schmersal) + erp-items.json (handtmann) + erp-items.json (haberle) + erp-items.json (woodward) + erp-items.json (mtu) + erp-items.json (imi-norgren) + erp-items.json (westlock) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (deckel-maho) + erp-items.json (minimax) + erp-items.json (mtu) + erp-items.json (ter) + erp-items.json (viqua) + erp-items.json (ndw) + erp-items.json (ndw) + erp-items.json (berghof) + erp-items.json (handtmann) + erp-items.json (siemens) + erp-items.json (schneider-electric) + erp-items.json (schleuniger) + erp-items.json (kennametal) + erp-items.json (qualitrol) + erp-items.json (atr) + erp-items.json (norgren) + erp-items.json (dungs) + erp-items.json (kacon) + erp-items.json (oilquick) + erp-items.json (cembre) + erp-items.json (pepperl-plus-fuchs) + erp-items.json (leister) + erp-items.json (eaton) + erp-items.json (sandvik) + erp-items.json (siemens) + erp-items.json (mauser) + erp-items.json (m-and-s-armaturen) + erp-items.json (skf) + erp-items.json (bosch-rexroth) + erp-items.json (mueller-co-ax) + erp-items.json (jcb) + erp-items.json (aalborg) + erp-items.json (tokheim) + erp-items.json (tsubaki)",
   "generated": "2026-12-15",
   "listini_files": 301648,
   "brands": [
+    {
+      "brand": "Aalborg",
+      "brand_slug": "aalborg",
+      "parts": [
+        {
+          "part_number": "261 1171",
+          "description": "SAFETY VALVE, FULL LIFT, TYPE 25.912, DN32/50, PN40/16 Aalborg Industries Mission OC Boiler - Composite boiler Aalborg…"
+        }
+      ]
+    },
     {
       "brand": "ABB",
       "brand_slug": "abb",
@@ -1335,6 +1345,16 @@
         {
           "part_number": "VHF28-12IO5",
           "description": "Bridge rectifier: half-controlled"
+        }
+      ]
+    },
+    {
+      "brand": "Jcb",
+      "brand_slug": "jcb",
+      "parts": [
+        {
+          "part_number": "25/MM5000",
+          "description": "Solenoid Valve"
         }
       ]
     },
@@ -3860,6 +3880,10 @@
         {
           "part_number": "947944-004",
           "description": "TQC LCD Display"
+        },
+        {
+          "part_number": "951454-004",
+          "description": "964000 BOM RETROFIT TQC-EST WITH TQC-EIO"
         }
       ]
     },
@@ -3870,6 +3894,16 @@
         {
           "part_number": "3DIC08172 (Turcon-Variseal PVC100197-Z80S)",
           "description": "Turcon Variseal spring-energized seal"
+        }
+      ]
+    },
+    {
+      "brand": "Tsubaki",
+      "brand_slug": "tsubaki",
+      "parts": [
+        {
+          "part_number": "ED6M-1-LR-Y",
+          "description": "Gear Box"
         }
       ]
     },
