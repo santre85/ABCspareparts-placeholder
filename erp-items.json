@@ -1,6 +1,6 @@
 {
-  "source": "erp-priced-items.tsv",
-  "imported": "2026-12-15",
+  "source": "erp-priced-items_fbe6.tsv",
+  "imported": "2026-12-16",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -28,6 +28,10 @@
         {
           "part_number": "1SDA074166R1",
           "description": "EKIP COM ACTUATOR"
+        },
+        {
+          "part_number": "3GBP131260-ASK",
+          "description": "ABB M3BP 132SMF 2 – three-phase cast iron motor for process industry, 5.5 kW, 2-pole (approx. 2900 rpm), 230/400 V D/Y,…"
         },
         {
           "part_number": "560PSR00",
@@ -539,6 +543,10 @@
       "brand": "Deutz",
       "brand_slug": "deutz",
       "parts": [
+        {
+          "part_number": "04231507",
+          "description": "Cylinder liner (previous number 04231226)"
+        },
         {
           "part_number": "13194",
           "description": "TWIN NIPPLE"

@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-188 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302329 part references.
+188 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302331 part references.
 
 - [Aalborg](https://abcspareparts.eu/marche/aalborg.html): 261 1171
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
@@ -54,7 +54,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Cognex](https://abcspareparts.eu/marche/cognex.html): DataMan 300 – 10.3mm Liquid Lens Kit, DMR-363X-1000
 - [DECKEL MAHO](https://abcspareparts.eu/marche/deckel-maho.html): 123687
 - [DESOUTTER](https://abcspareparts.eu/marche/desoutter.html): 6155680335
-- [Deutz](https://abcspareparts.eu/marche/deutz.html): 13194, 14772, 15269, 16501 (+6 more)
+- [Deutz](https://abcspareparts.eu/marche/deutz.html): 04231507, 13194, 14772, 15269 (+7 more)
 - [DNH](https://abcspareparts.eu/marche/dnh.html): DH30, DST100
 - [DUNGS](https://abcspareparts.eu/marche/dungs.html): 224925
 - [DUNKERMOTOREN](https://abcspareparts.eu/marche/dunkermotoren.html): BG 75x50
@@ -1364,6 +1364,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [ABB 1SDA038324R0001](https://abcspareparts.eu/marche/abb.html#quote=1SDA038324R0001) — Getriebemotor für ABB-SACE Leistungsschalter, M/1 mit (1) (11) M/2 ,220-250 V DC; 0,85 ... 1,1 Un; 500 W, 200 W
 - [ABB 1SDA074152R1](https://abcspareparts.eu/marche/abb.html#quote=1SDA074152R1) — EKIP COM PROFIBUS E1.2..E6.2
 - [ABB 1SDA074166R1](https://abcspareparts.eu/marche/abb.html#quote=1SDA074166R1) — EKIP COM ACTUATOR
+- [ABB 3GBP131260-ASK](https://abcspareparts.eu/marche/abb.html#quote=3GBP131260-ASK) — ABB M3BP 132SMF 2 – three-phase cast iron motor for process industry, 5.5 kW, 2-pole (approx. 2900 rpm), 230/400 V D/Y,…
 - [ABB 560PSR00](https://abcspareparts.eu/marche/abb.html#quote=560PSR00) — Power Supply Unit
 - [ABB XPCSG-17BG](https://abcspareparts.eu/marche/abb.html#quote=XPCSG-17BG) — Wellrohr
 - [Alfamatic AX09 165/10](https://abcspareparts.eu/marche/alfamatic.html#quote=AX09%20165%2F10) — PNEUMO-HYDRAULIC CYLINDER
@@ -1448,6 +1449,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Cognex DMR-363X-1000](https://abcspareparts.eu/marche/cognex.html#quote=DMR-363X-1000) — DataMatrix reader, fixed mount with PowerGrid
 - [DECKEL MAHO 123687](https://abcspareparts.eu/marche/deckel-maho.html#quote=123687) — Maho Doppelgreifer für MAHO MH 600 E inklusive Zubehör
 - [DESOUTTER 6155680335](https://abcspareparts.eu/marche/desoutter.html#quote=6155680335) — torque sensor
+- [Deutz 04231507](https://abcspareparts.eu/marche/deutz.html#quote=04231507) — Cylinder liner (previous number 04231226)
 - [Deutz 13194](https://abcspareparts.eu/marche/deutz.html#quote=13194) — TWIN NIPPLE
 - [Deutz 14772](https://abcspareparts.eu/marche/deutz.html#quote=14772) — O-SEAL
 - [Deutz 15269](https://abcspareparts.eu/marche/deutz.html#quote=15269) — SLOTTED PLUG
