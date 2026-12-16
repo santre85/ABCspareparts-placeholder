@@ -1531,6 +1531,10 @@
       {
         "q": "brand_faq_q6",
         "a": "brand_faq_a6"
+      },
+      {
+        "q": "brand_faq_q7",
+        "a": "brand_faq_a7"
       }
     ],
     "faq_note_key": "bx_note",
@@ -1552,6 +1556,14 @@
         "introKey": "bx_products_intro",
         "listKey": "bx_products_list",
         "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "kessel",
+        "headingId": "kessel-h",
+        "className": "brand-info",
+        "titleKey": "bx_boiler_title",
+        "bodyKey": "bx_boiler_text"
       },
       {
         "type": "info",
@@ -1656,6 +1668,10 @@
               {
                 "@type": "OfferCatalog",
                 "name": "Kalibrierservice"
+              },
+              {
+                "@type": "OfferCatalog",
+                "name": "Sicherheitsventile für Marine- und Industriekessel"
               }
             ]
           }
@@ -1668,9 +1684,9 @@
         "meta_description": "AALBORG Ersatzteile: Massendurchflussregler GFC, Massendurchflussmesser GFM, Rotameter, PTFE-Durchflussmesser, Nadelventile. Typ senden – Angebot oft in 24 h.",
         "brand_h1": "AALBORG – Massendurchflussregler, Durchflussmesser und Ventile als Ersatzteil",
         "brand_intro": "ABCspareparts beschafft Durchflussmesstechnik von AALBORG – Massendurchflussregler und -messer, Rotameter und Nadelventile – als Ersatzteil für Labore, Prozessanlagen und Maschinen in ganz Europa. Senden Sie uns Typbezeichnung und Menge – wir antworten in der Regel innerhalb von 24 Stunden.",
-        "brand_intro_p2": "Wir prüfen die Verfügbarkeit des Originalteils und, wo technisch sinnvoll, kompatible Alternativen oder Nachfolgemodelle. Diese Seite ersetzt keine Live-Bestandsliste: Nutzen Sie bitte die unverbindliche <a href=\"#contact\">Anfrage</a>.",
+        "brand_intro_p2": "Wir prüfen die Verfügbarkeit des angefragten Teils und, wo technisch sinnvoll, kompatible Alternativen oder Nachfolgemodelle. Diese Seite ersetzt keine Live-Bestandsliste: Nutzen Sie bitte die unverbindliche <a href=\"#contact\">Anfrage</a>.",
         "bx_about_title": "Über AALBORG",
-        "bx_about_text": "<p>Aalborg Instruments &amp; Controls, Inc. mit Sitz in Orangeburg, New York (USA), fertigt seit 1972 Durchflussmesstechnik.</p><p>Das Programm umfasst Massendurchflussregler, Schwebekörper-Durchflussmesser, Präzisions-Nadelventile und PTFE-Durchflussmesser. Eigene Labore bieten NIST-rückführbare Kalibrierungen an.</p>",
+        "bx_about_text": "<p>Aalborg Instruments &amp; Controls, Inc. (USA) fertigt seit 1972 Durchflussmesstechnik.</p><p>Das Programm umfasst Massendurchflussregler, Schwebekörper-Durchflussmesser, Präzisions-Nadelventile und PTFE-Durchflussmesser. Eigene Labore bieten NIST-rückführbare Kalibrierungen an.</p>",
         "bx_products_title": "AALBORG Produktgruppen, die wir beschaffen",
         "bx_products_intro": "Typische Anfragen betreffen folgende Produkte (Bezeichnungen laut Herstellerunterlagen):",
         "bx_products_list": "<li><strong>Massendurchflussregler</strong> – Serie GFC für Gase</li><li><strong>Massendurchflussmesser</strong> – Serie GFM</li><li><strong>Schwebekörper-Durchflussmesser (Rotameter)</strong> – z. B. Model P mit Einzelmessrohr</li><li><strong>PTFE-Durchflussmesser</strong> für aggressive Medien</li><li><strong>Präzisions-Nadelventile</strong></li><li><strong>Kalibrierung</strong> – NIST-rückführbare Kalibrierung von Rotametern und Massendurchflussreglern</li>",
@@ -1679,23 +1695,29 @@
         "bx_apps_title": "Typische Einsatzbereiche",
         "bx_apps_list": "<li>Labor und Analytik</li><li>Halbleiter- und Beschichtungstechnik</li><li>Gasmischung und Gasversorgung</li><li>Chemie und Pharma</li><li>Umwelt- und Emissionsmesstechnik</li><li>Forschung und Entwicklung</li>",
         "bx_request_title": "Diese Angaben beschleunigen Ihr Angebot",
-        "bx_request_list": "<li>Vollständige Typ- oder Artikelnummer vom Typenschild (ein Foto hilft)</li><li>Technische Eckdaten wie Spannung, Größe oder Leistung</li><li>Anlage oder Maschine, in der das Teil verbaut ist</li><li>Menge und gewünschter Liefertermin</li><li>Nur Original oder kompatible Alternative möglich</li>",
+        "bx_request_list": "<li>Vollständige Typ- oder Artikelnummer vom Typenschild (ein Foto hilft)</li><li>Technische Eckdaten wie Spannung, Größe oder Leistung</li><li>Anlage oder Maschine, in der das Teil verbaut ist</li><li>Menge und gewünschter Liefertermin</li><li>Gelistetes Teil oder kompatible Alternative möglich</li>",
         "brand_faq_q4": "Beschafft ABCspareparts auch ältere oder nicht mehr gelistete AALBORG Teile?",
-        "brand_faq_a4": "Ja. Wir fragen beim Hersteller sowie bei Distributoren und Brokern in Europa nach. Ist das Original nicht mehr erhältlich, schlagen wir nach Rücksprache ein Nachfolgemodell oder eine kompatible Alternative vor.",
+        "brand_faq_a4": "Ja. Wir fragen beim Hersteller sowie bei Distributoren und Brokern in Europa nach. Ist das angefragte Teil nicht mehr erhältlich, schlagen wir nach Rücksprache ein Nachfolgemodell oder eine kompatible Alternative vor.",
         "brand_faq_q5": "Welche Serien bietet AALBORG an?",
         "brand_faq_a5": "Bekannt sind vor allem die Massendurchflussregler GFC, die Massendurchflussmesser GFM und die Schwebekörper-Durchflussmesser wie Model P, dazu Nadelventile und PTFE-Durchflussmesser.",
         "brand_faq_q6": "Kann ein Massendurchflussregler für ein anderes Gas verwendet werden?",
         "brand_faq_a6": "Nur eingeschränkt: Die Kalibrierung gilt für ein bestimmtes Gas. Für andere Gase sind Umrechnungsfaktoren oder eine Neukalibrierung nötig. Nennen Sie uns Gas und Messbereich, dann prüfen wir das passende Gerät.",
-        "bx_note": "AALBORG ist ein Name bzw. eine Marke der Aalborg Instruments & Controls, Inc.. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Informationen. Stand: September 2026."
+        "bx_note": "AALBORG ist ein Name bzw. eine Marke der Aalborg Instruments & Controls, Inc.. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Informationen. Stand: September 2026.",
+        "bx_boiler_title": "Kesselsicherheitsventile unter dem Namen Aalborg (andere Produktlinie)",
+        "bx_boiler_text": "<p>Neben der Durchflussmesstechnik von Aalborg Instruments beschafft ABCspareparts auch Sicherheitsventile für Marine- und Industriekessel, die unter dem Namen Aalborg geführt werden. Das ist eine <strong>andere Produktlinie</strong> als die Massendurchflussregler und Rotameter von Aalborg Instruments &amp; Controls.</p><p>Öffentliche Angaben beschreiben Aalborg Industries als dänischen Hersteller von Marinekesseln (u. a. Verbundkessel der Reihe Mission OC, kombiniert öl- und abgasbeheizt). Die Übernahme durch Alfa Laval wurde 2011 abgeschlossen; die Kessellinie wird seither dem Alfa-Laval-Angebot zugeordnet. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Baureihe.</p><p>Gelistet ist 261 1171 als SAFETY VALVE, FULL LIFT, TYPE 25.912, DN32/50, PN40/16, Aalborg Industries Mission OC Boiler – Composite boiler. In öffentlichen Mission-OC-Listen erscheint ein Vollhub-Sicherheitsventil DN32/50, PN40/16 unter der Typbezeichnung 25.901; ob 25.912 dieselbe Ausführung ist, ist hier nicht anhand einer Herstellerstückliste bestätigt. Die genaue Ausführung folgt der Nummer am Teil.</p>",
+        "brand_faq_q7": "Sind Aalborg-Durchflussmesser und Aalborg-Kesselsicherheitsventile dasselbe?",
+        "brand_faq_a7": "Nein. Aalborg Instruments fertigt Durchflussmesstechnik. Das gelistete Teil 261 1171 ist laut Artikelbeschreibung ein Vollhub-Sicherheitsventil Typ 25.912, DN32/50, PN40/16, für einen Aalborg-Industries-Mission-OC-Verbundkessel – eine andere Produktlinie (Aalborg Industries, Kessel, heute Alfa Laval). Bitte geben Sie die Nummer vom Teil an.",
+        "brand_faq_q3": "Bieten Sie Alternativen zu dem gelisteten Teil an?",
+        "brand_faq_a3": "Wo technisch sinnvoll und geprüft, sind Alternativen möglich. Teilen Sie im Formular Ihre Präferenz (gelistetes Teil, Alternative oder beides) und den technischen Kontext mit."
       },
       "en": {
         "meta_title": "Aalborg spare parts | ABCspareparts",
         "meta_description": "AALBORG spare parts: GFC mass flow controllers, GFM mass flow meters, rotameters, PTFE flow meters, needle valves. Send the type – quote often in 24 h.",
         "brand_h1": "AALBORG – mass flow controllers, flow meters and valves as spare parts",
         "brand_intro": "ABCspareparts sources AALBORG flow instrumentation – mass flow controllers and meters, rotameters and needle valves – as spare parts for laboratories, process plants and machines across Europe. Send us the type and quantity – we usually reply within 24 hours.",
-        "brand_intro_p2": "We check availability of the original part and, where technically appropriate, compatible alternatives or successor models. This page is not a live stock list: please use the non-binding <a href=\"#contact\">request</a>.",
+        "brand_intro_p2": "We check availability of the requested part and, where technically appropriate, compatible alternatives or successor models. This page is not a live stock list: please use the non-binding <a href=\"#contact\">request</a>.",
         "bx_about_title": "About AALBORG",
-        "bx_about_text": "<p>Aalborg Instruments &amp; Controls, Inc., based in Orangeburg, New York (USA), has been manufacturing flow instrumentation since 1972.</p><p>The range includes mass flow controllers, variable area flow meters, precision needle valves and PTFE flow meters. In-house laboratories offer NIST-traceable calibrations.</p>",
+        "bx_about_text": "<p>Aalborg Instruments &amp; Controls, Inc. (USA) has been manufacturing flow instrumentation since 1972.</p><p>The range includes mass flow controllers, variable area flow meters, precision needle valves and PTFE flow meters. In-house laboratories offer NIST-traceable calibrations.</p>",
         "bx_products_title": "AALBORG product groups we source",
         "bx_products_intro": "Typical requests cover the following products (designations from manufacturer documentation):",
         "bx_products_list": "<li><strong>Mass flow controllers</strong> – GFC series for gases</li><li><strong>Mass flow meters</strong> – GFM series</li><li><strong>Variable area flow meters (rotameters)</strong> – e.g. Model P single flow tube meters</li><li><strong>PTFE flow meters</strong> for aggressive media</li><li><strong>Precision needle valves</strong></li><li><strong>Calibration</strong> – NIST-traceable calibration of rotameters and mass flow controllers</li>",
@@ -1704,23 +1726,29 @@
         "bx_apps_title": "Typical applications",
         "bx_apps_list": "<li>Laboratory and analytics</li><li>Semiconductor and coating technology</li><li>Gas mixing and supply</li><li>Chemicals and pharma</li><li>Environmental and emission monitoring</li><li>Research and development</li>",
         "bx_request_title": "This information speeds up your quote",
-        "bx_request_list": "<li>Full type or part number from the rating plate (a photo helps)</li><li>Key technical data such as voltage, size or rating</li><li>Plant or machine the part is installed in</li><li>Quantity and required delivery date</li><li>Original only, or compatible alternative acceptable</li>",
+        "bx_request_list": "<li>Full type or part number from the rating plate (a photo helps)</li><li>Key technical data such as voltage, size or rating</li><li>Plant or machine the part is installed in</li><li>Quantity and required delivery date</li><li>Listed part or compatible alternative acceptable</li>",
         "brand_faq_q4": "Does ABCspareparts also source older or no longer listed AALBORG parts?",
-        "brand_faq_a4": "Yes. We check with the manufacturer as well as distributors and brokers in Europe. If the original is no longer available, we propose – after consultation – a successor model or compatible alternative.",
+        "brand_faq_a4": "Yes. We check with the manufacturer as well as distributors and brokers in Europe. If the requested part is no longer available, we propose – after consultation – a successor model or compatible alternative.",
         "brand_faq_q5": "Which series does AALBORG offer?",
         "brand_faq_a5": "Best known are the GFC mass flow controllers, GFM mass flow meters and variable area flow meters such as Model P, plus needle valves and PTFE flow meters.",
         "brand_faq_q6": "Can a mass flow controller be used for a different gas?",
         "brand_faq_a6": "Only to a limited extent: the calibration applies to a specific gas. Other gases require conversion factors or recalibration. Tell us the gas and range and we will check the right device.",
-        "bx_note": "AALBORG is a name or trademark of Aalborg Instruments & Controls, Inc., mentioned solely to identify products. Information is based on publicly available sources. Last updated: September 2026."
+        "bx_note": "AALBORG is a name or trademark of Aalborg Instruments & Controls, Inc., mentioned solely to identify products. Information is based on publicly available sources. Last updated: September 2026.",
+        "bx_boiler_title": "Boiler safety valves under the Aalborg name (a different product line)",
+        "bx_boiler_text": "<p>Besides Aalborg Instruments flow instrumentation, ABCspareparts also sources safety valves for marine and industrial boilers sold under the Aalborg name. That is a <strong>different product line</strong> from the mass flow controllers and rotameters of Aalborg Instruments &amp; Controls.</p><p>Public sources describe Aalborg Industries as a Danish maker of marine boilers (including Mission OC composite boilers, combined oil- and exhaust-gas-fired). The acquisition by Alfa Laval was completed in 2011; the boiler line has since been associated with Alfa Laval’s offering. The exact spare part is identified by its part number, not by an assumed series.</p><p>Listed code 261 1171 is recorded as SAFETY VALVE, FULL LIFT, TYPE 25.912, DN32/50, PN40/16, Aalborg Industries Mission OC Boiler – Composite boiler. Public Mission OC lists name a full-lift safety valve DN32/50, PN40/16 as type 25.901; whether 25.912 is the same design is not confirmed here from a manufacturer bill of materials. The exact design follows the number on the part.</p>",
+        "brand_faq_q7": "Are Aalborg flow meters and Aalborg boiler safety valves the same products?",
+        "brand_faq_a7": "No. Aalborg Instruments makes flow instrumentation. Listed part 261 1171 is, per the item description, a full-lift safety valve type 25.912, DN32/50, PN40/16, for an Aalborg Industries Mission OC composite boiler — a different product line (Aalborg Industries boilers, now part of Alfa Laval). Please quote the number on the part.",
+        "brand_faq_q3": "Do you offer alternatives to the listed part?",
+        "brand_faq_a3": "Where technically suitable and verified, alternatives may be available. State your preference (listed part, alternative, or either) in the form."
       },
       "it": {
         "meta_title": "Aalborg Ricambi | ABCspareparts",
         "meta_description": "Aalborg ricambi per industria e MRO. Invii il codice – preventivo senza impegno, spesso entro 24 ore, consegna in Europa.",
         "brand_h1": "AALBORG – regolatori di portata massica, flussimetri e valvole come ricambio",
         "brand_intro": "ABCspareparts fornisce strumentazione di portata AALBORG – regolatori e misuratori di portata massica, rotametri e valvole a spillo – come ricambio per laboratori, impianti di processo e macchine in tutta Europa. Ci invii sigla e quantità – di solito rispondiamo entro 24 ore.",
-        "brand_intro_p2": "Verifichiamo la disponibilità del ricambio originale e, se tecnicamente adatto, alternative compatibili o modelli successori. Questa pagina non sostituisce un elenco live: usi la <a href=\"#contact\">richiesta senza impegno</a>.",
+        "brand_intro_p2": "Verifichiamo la disponibilità del ricambio richiesto e, se tecnicamente adatto, alternative compatibili o modelli successori. Questa pagina non sostituisce un elenco live: usi la <a href=\"#contact\">richiesta senza impegno</a>.",
         "bx_about_title": "Chi è AALBORG",
-        "bx_about_text": "<p>Aalborg Instruments &amp; Controls, Inc., con sede a Orangeburg, New York (USA), produce strumentazione di portata dal 1972.</p><p>La gamma comprende regolatori di portata massica, flussimetri ad area variabile, valvole a spillo di precisione e flussimetri in PTFE. I laboratori interni offrono tarature riferibili NIST.</p>",
+        "bx_about_text": "<p>Aalborg Instruments &amp; Controls, Inc. (USA) produce strumentazione di portata dal 1972.</p><p>La gamma comprende regolatori di portata massica, flussimetri ad area variabile, valvole a spillo di precisione e flussimetri in PTFE. I laboratori interni offrono tarature riferibili NIST.</p>",
         "bx_products_title": "Gruppi di prodotti AALBORG che forniamo",
         "bx_products_intro": "Le richieste tipiche riguardano i seguenti prodotti (sigle dalla documentazione del costruttore):",
         "bx_products_list": "<li><strong>Regolatori di portata massica</strong> – serie GFC per gas</li><li><strong>Misuratori di portata massica</strong> – serie GFM</li><li><strong>Flussimetri ad area variabile (rotametri)</strong> – es. Model P a tubo singolo</li><li><strong>Flussimetri in PTFE</strong> per fluidi aggressivi</li><li><strong>Valvole a spillo di precisione</strong></li><li><strong>Taratura</strong> – taratura riferibile NIST di rotametri e regolatori di portata massica</li>",
@@ -1729,23 +1757,29 @@
         "bx_apps_title": "Applicazioni tipiche",
         "bx_apps_list": "<li>Laboratorio e analisi</li><li>Semiconduttori e rivestimenti</li><li>Miscelazione e distribuzione gas</li><li>Chimica e farmaceutica</li><li>Monitoraggio ambientale ed emissioni</li><li>Ricerca e sviluppo</li>",
         "bx_request_title": "Questi dati accelerano il preventivo",
-        "bx_request_list": "<li>Sigla completa del tipo o codice articolo dalla targhetta (una foto aiuta)</li><li>Dati tecnici chiave come tensione, taglia o potenza</li><li>Impianto o macchina in cui è montato il pezzo</li><li>Quantità e data di consegna desiderata</li><li>Solo originale oppure alternativa compatibile ammessa</li>",
+        "bx_request_list": "<li>Sigla completa del tipo o codice articolo dalla targhetta (una foto aiuta)</li><li>Dati tecnici chiave come tensione, taglia o potenza</li><li>Impianto o macchina in cui è montato il pezzo</li><li>Quantità e data di consegna desiderata</li><li>Pezzo elencato oppure alternativa compatibile ammessa</li>",
         "brand_faq_q4": "ABCspareparts fornisce anche ricambi AALBORG datati o non più a listino?",
-        "brand_faq_a4": "Sì. Verifichiamo presso il costruttore e presso distributori e broker in Europa. Se l'originale non è più disponibile, proponiamo – previo accordo – un modello successore o un'alternativa compatibile.",
+        "brand_faq_a4": "Sì. Verifichiamo presso il costruttore e presso distributori e broker in Europa. Se il ricambio richiesto non è più disponibile, proponiamo – previo accordo – un modello successore o un’alternativa compatibile.",
         "brand_faq_q5": "Quali serie offre AALBORG?",
         "brand_faq_a5": "Le più note sono i regolatori di portata massica GFC, i misuratori GFM e i flussimetri ad area variabile come il Model P, oltre a valvole a spillo e flussimetri in PTFE.",
         "brand_faq_q6": "Un regolatore di portata massica può essere usato per un altro gas?",
         "brand_faq_a6": "Solo in parte: la taratura vale per un gas specifico. Per altri gas servono fattori di conversione o una nuova taratura. Ci indichi gas e campo e verifichiamo lo strumento adatto.",
-        "bx_note": "AALBORG è un nome o marchio di Aalborg Instruments & Controls, Inc., citato solo per identificare i prodotti. Le informazioni si basano su fonti pubbliche. Aggiornato: settembre 2026."
+        "bx_note": "AALBORG è un nome o marchio di Aalborg Instruments & Controls, Inc., citato solo per identificare i prodotti. Le informazioni si basano su fonti pubbliche. Aggiornato: settembre 2026.",
+        "bx_boiler_title": "Valvole di sicurezza per caldaie con il nome Aalborg (altra linea di prodotto)",
+        "bx_boiler_text": "<p>Oltre alla strumentazione di portata di Aalborg Instruments, ABCspareparts fornisce anche valvole di sicurezza per caldaie marine e industriali commercializzate con il nome Aalborg. Si tratta di una <strong>linea di prodotto diversa</strong> dai regolatori di portata massica e dai rotametri di Aalborg Instruments &amp; Controls.</p><p>Le fonti pubbliche descrivono Aalborg Industries come produttore danese di caldaie marine (tra cui caldaie composite della serie Mission OC, combinate olio e gas di scarico). L’acquisizione da parte di Alfa Laval è stata completata nel 2011; la linea caldaie è da allora associata all’offerta Alfa Laval. Il ricambio esatto si identifica con il numero di parte, non con una serie ipotizzata.</p><p>Il codice elencato 261 1171 figura come SAFETY VALVE, FULL LIFT, TYPE 25.912, DN32/50, PN40/16, Aalborg Industries Mission OC Boiler – Composite boiler. Nelle liste pubbliche Mission OC una valvola di sicurezza a pieno sollevamento DN32/50, PN40/16 compare come tipo 25.901; se 25.912 sia la stessa esecuzione non è confermato qui da una distinta del costruttore. L’esecuzione esatta segue il numero sul pezzo.</p>",
+        "brand_faq_q7": "I flussimetri Aalborg e le valvole di sicurezza per caldaie Aalborg sono gli stessi prodotti?",
+        "brand_faq_a7": "No. Aalborg Instruments produce strumentazione di portata. Il ricambio elencato 261 1171 è, secondo la descrizione articolo, una valvola di sicurezza a pieno sollevamento tipo 25.912, DN32/50, PN40/16, per una caldaia composite Aalborg Industries Mission OC — un’altra linea di prodotto (caldaie Aalborg Industries, oggi Alfa Laval). Indichi il numero sul pezzo.",
+        "brand_faq_q3": "Offrite alternative al ricambio elencato?",
+        "brand_faq_a3": "Se tecnicamente adatte e verificate, sì. Indichi in modulo l’esigenza (pezzo elencato, alternativa o indifferente)."
       },
       "es": {
         "meta_title": "Aalborg Recambios | ABCspareparts",
         "meta_description": "Aalborg recambios para industria y MRO. Envíe la referencia – presupuesto sin compromiso, a menudo en 24 horas, entrega en Europa.",
         "brand_h1": "AALBORG – controladores de caudal másico, caudalímetros y válvulas como repuesto",
         "brand_intro": "ABCspareparts suministra instrumentación de caudal AALBORG – controladores y medidores de caudal másico, rotámetros y válvulas de aguja – como repuesto para laboratorios, plantas de proceso y máquinas en toda Europa. Envíenos el tipo y la cantidad – normalmente respondemos en 24 horas.",
-        "brand_intro_p2": "Comprobamos la disponibilidad del repuesto original y, cuando es técnicamente adecuado, alternativas compatibles o modelos sucesores. Esta página no es un listado de stock en tiempo real: utilice la <a href=\"#contact\">solicitud sin compromiso</a>.",
+        "brand_intro_p2": "Comprobamos la disponibilidad de la pieza solicitada y, cuando es técnicamente adecuado, alternativas compatibles o modelos sucesores. Esta página no es un listado de stock en tiempo real: utilice la <a href=\"#contact\">solicitud sin compromiso</a>.",
         "bx_about_title": "Sobre AALBORG",
-        "bx_about_text": "<p>Aalborg Instruments &amp; Controls, Inc., con sede en Orangeburg, Nueva York (EE. UU.), fabrica instrumentación de caudal desde 1972.</p><p>La gama incluye controladores de caudal másico, caudalímetros de área variable, válvulas de aguja de precisión y caudalímetros de PTFE. Sus laboratorios ofrecen calibraciones trazables a NIST.</p>",
+        "bx_about_text": "<p>Aalborg Instruments &amp; Controls, Inc. (EE. UU.) fabrica instrumentación de caudal desde 1972.</p><p>La gama incluye controladores de caudal másico, caudalímetros de área variable, válvulas de aguja de precisión y caudalímetros de PTFE. Sus laboratorios ofrecen calibraciones trazables a NIST.</p>",
         "bx_products_title": "Grupos de productos AALBORG que suministramos",
         "bx_products_intro": "Las solicitudes habituales abarcan los siguientes productos (designaciones según la documentación del fabricante):",
         "bx_products_list": "<li><strong>Controladores de caudal másico</strong> – serie GFC para gases</li><li><strong>Caudalímetros másicos</strong> – serie GFM</li><li><strong>Caudalímetros de área variable (rotámetros)</strong> – p. ej. Model P de tubo único</li><li><strong>Caudalímetros de PTFE</strong> para medios agresivos</li><li><strong>Válvulas de aguja de precisión</strong></li><li><strong>Calibración</strong> – calibración trazable a NIST de rotámetros y controladores de caudal másico</li>",
@@ -1754,23 +1788,29 @@
         "bx_apps_title": "Aplicaciones típicas",
         "bx_apps_list": "<li>Laboratorio y análisis</li><li>Semiconductores y recubrimientos</li><li>Mezcla y suministro de gases</li><li>Química y farmacia</li><li>Medición ambiental y de emisiones</li><li>Investigación y desarrollo</li>",
         "bx_request_title": "Estos datos aceleran su oferta",
-        "bx_request_list": "<li>Designación completa del tipo o referencia en la placa (una foto ayuda)</li><li>Datos técnicos clave como tensión, tamaño o potencia</li><li>Instalación o máquina en la que está montada la pieza</li><li>Cantidad y fecha de entrega deseada</li><li>Solo original o alternativa compatible aceptada</li>",
+        "bx_request_list": "<li>Designación completa del tipo o referencia en la placa (una foto ayuda)</li><li>Datos técnicos clave como tensión, tamaño o potencia</li><li>Instalación o máquina en la que está montada la pieza</li><li>Cantidad y fecha de entrega deseada</li><li>Pieza listada o alternativa compatible aceptada</li>",
         "brand_faq_q4": "¿ABCspareparts también suministra repuestos AALBORG antiguos o fuera de catálogo?",
-        "brand_faq_a4": "Sí. Consultamos al fabricante y a distribuidores y brokers en Europa. Si el original ya no está disponible, proponemos – previa consulta – un modelo sucesor o una alternativa compatible.",
+        "brand_faq_a4": "Sí. Consultamos al fabricante y a distribuidores y brokers en Europa. Si la pieza solicitada ya no está disponible, proponemos – previa consulta – un modelo sucesor o una alternativa compatible.",
         "brand_faq_q5": "¿Qué series ofrece AALBORG?",
         "brand_faq_a5": "Las más conocidas son los controladores de caudal másico GFC, los caudalímetros másicos GFM y los caudalímetros de área variable como el Model P, además de válvulas de aguja y caudalímetros de PTFE.",
         "brand_faq_q6": "¿Puede usarse un controlador de caudal másico con otro gas?",
         "brand_faq_a6": "Solo de forma limitada: la calibración es válida para un gas concreto. Otros gases requieren factores de conversión o recalibración. Indíquenos gas y rango y comprobamos el equipo adecuado.",
-        "bx_note": "AALBORG es un nombre o marca de Aalborg Instruments & Controls, Inc., mencionado solo para identificar los productos. La información se basa en fuentes públicas. Actualizado: septiembre de 2026."
+        "bx_note": "AALBORG es un nombre o marca de Aalborg Instruments & Controls, Inc., mencionado solo para identificar los productos. La información se basa en fuentes públicas. Actualizado: septiembre de 2026.",
+        "bx_boiler_title": "Válvulas de seguridad de caldera con el nombre Aalborg (otra línea de producto)",
+        "bx_boiler_text": "<p>Además de la instrumentación de caudal de Aalborg Instruments, ABCspareparts también suministra válvulas de seguridad para calderas marinas e industriales comercializadas con el nombre Aalborg. Es una <strong>línea de producto distinta</strong> de los controladores de caudal másico y rotámetros de Aalborg Instruments &amp; Controls.</p><p>Las fuentes públicas describen Aalborg Industries como fabricante danés de calderas marinas (incluidas calderas mixtas de la serie Mission OC, combinadas aceite y gases de escape). La adquisición por Alfa Laval se completó en 2011; la línea de calderas se asocia desde entonces a la oferta de Alfa Laval. El recambio exacto se identifica por el número de pieza, no por una serie supuesta.</p><p>El código listado 261 1171 figura como SAFETY VALVE, FULL LIFT, TYPE 25.912, DN32/50, PN40/16, Aalborg Industries Mission OC Boiler – Composite boiler. En listas públicas Mission OC aparece una válvula de seguridad de elevación total DN32/50, PN40/16 como tipo 25.901; si 25.912 es el mismo diseño no está confirmado aquí con una lista de materiales del fabricante. El diseño exacto sigue el número de la pieza.</p>",
+        "brand_faq_q7": "¿Son lo mismo los caudalímetros Aalborg y las válvulas de seguridad de caldera Aalborg?",
+        "brand_faq_a7": "No. Aalborg Instruments fabrica instrumentación de caudal. El recambio listado 261 1171 es, según la descripción del artículo, una válvula de seguridad de elevación total tipo 25.912, DN32/50, PN40/16, para una caldera mixta Aalborg Industries Mission OC: otra línea de producto (calderas Aalborg Industries, hoy Alfa Laval). Indique el número de la pieza.",
+        "brand_faq_q3": "¿Ofrecen alternativas a la pieza listada?",
+        "brand_faq_a3": "Sí, cuando técnicamente tenga sentido y estén verificadas. Indique en el formulario su preferencia (pieza listada, alternativa o ambas)."
       },
       "fr": {
         "meta_title": "Aalborg Pièces | ABCspareparts",
         "meta_description": "Aalborg pièces pour industrie et MRO. Indiquez la référence – devis sans engagement, souvent sous 24 h, livraison en Europe.",
         "brand_h1": "AALBORG – régulateurs de débit massique, débitmètres et vannes en pièce de rechange",
         "brand_intro": "ABCspareparts fournit l'instrumentation de débit AALBORG – régulateurs et débitmètres massiques, rotamètres et vannes à pointeau – comme pièces de rechange pour laboratoires, installations de process et machines dans toute l'Europe. Envoyez-nous le type et la quantité – nous répondons généralement sous 24 heures.",
-        "brand_intro_p2": "Nous vérifions la disponibilité de la pièce d'origine et, lorsque c'est techniquement pertinent, des alternatives compatibles ou des modèles successeurs. Cette page ne remplace pas une liste de stock en temps réel : utilisez la <a href=\"#contact\">demande sans engagement</a>.",
+        "brand_intro_p2": "Nous vérifions la disponibilité de la pièce demandée et, lorsque c’est techniquement pertinent, des alternatives compatibles ou des modèles successeurs. Cette page ne remplace pas une liste de stock en temps réel : utilisez la <a href=\"#contact\">demande sans engagement</a>.",
         "bx_about_title": "À propos de AALBORG",
-        "bx_about_text": "<p>Aalborg Instruments &amp; Controls, Inc., basée à Orangeburg, New York (États-Unis), fabrique de l'instrumentation de débit depuis 1972.</p><p>La gamme comprend régulateurs de débit massique, débitmètres à section variable, vannes à pointeau de précision et débitmètres en PTFE. Ses laboratoires proposent des étalonnages raccordés NIST.</p>",
+        "bx_about_text": "<p>Aalborg Instruments &amp; Controls, Inc. (USA) fabrique de l’instrumentation de débit depuis 1972.</p><p>La gamme comprend régulateurs de débit massique, débitmètres à section variable, vannes à pointeau de précision et débitmètres en PTFE. Ses laboratoires proposent des étalonnages raccordés NIST.</p>",
         "bx_products_title": "Groupes de produits AALBORG que nous fournissons",
         "bx_products_intro": "Les demandes typiques concernent les produits suivants (désignations issues de la documentation du fabricant) :",
         "bx_products_list": "<li><strong>Régulateurs de débit massique</strong> – série GFC pour gaz</li><li><strong>Débitmètres massiques</strong> – série GFM</li><li><strong>Débitmètres à section variable (rotamètres)</strong> – p. ex. Model P à tube unique</li><li><strong>Débitmètres en PTFE</strong> pour fluides agressifs</li><li><strong>Vannes à pointeau de précision</strong></li><li><strong>Étalonnage</strong> – étalonnage raccordé NIST de rotamètres et régulateurs de débit massique</li>",
@@ -1779,14 +1819,20 @@
         "bx_apps_title": "Applications typiques",
         "bx_apps_list": "<li>Laboratoire et analyse</li><li>Semi-conducteurs et revêtements</li><li>Mélange et distribution de gaz</li><li>Chimie et pharmacie</li><li>Mesure environnementale et des émissions</li><li>Recherche et développement</li>",
         "bx_request_title": "Ces informations accélèrent votre devis",
-        "bx_request_list": "<li>Désignation complète du type ou référence sur la plaque (une photo aide)</li><li>Données techniques clés comme tension, taille ou puissance</li><li>Installation ou machine dans laquelle la pièce est montée</li><li>Quantité et date de livraison souhaitée</li><li>Original uniquement ou alternative compatible acceptée</li>",
+        "bx_request_list": "<li>Désignation complète du type ou référence sur la plaque (une photo aide)</li><li>Données techniques clés comme tension, taille ou puissance</li><li>Installation ou machine dans laquelle la pièce est montée</li><li>Quantité et date de livraison souhaitée</li><li>Pièce listée ou alternative compatible acceptée</li>",
         "brand_faq_q4": "ABCspareparts fournit-il aussi des pièces AALBORG anciennes ou plus au catalogue ?",
-        "brand_faq_a4": "Oui. Nous interrogeons le fabricant ainsi que des distributeurs et brokers en Europe. Si l'original n'est plus disponible, nous proposons – après concertation – un modèle successeur ou une alternative compatible.",
+        "brand_faq_a4": "Oui. Nous interrogeons le fabricant ainsi que des distributeurs et brokers en Europe. Si la pièce demandée n’est plus disponible, nous proposons – après concertation – un modèle successeur ou une alternative compatible.",
         "brand_faq_q5": "Quelles séries AALBORG propose-t-il ?",
         "brand_faq_a5": "Les plus connues sont les régulateurs de débit massique GFC, les débitmètres massiques GFM et les débitmètres à section variable comme le Model P, ainsi que des vannes à pointeau et des débitmètres en PTFE.",
         "brand_faq_q6": "Un régulateur de débit massique peut-il servir pour un autre gaz ?",
         "brand_faq_a6": "De façon limitée : l'étalonnage vaut pour un gaz donné. D'autres gaz nécessitent des facteurs de conversion ou un réétalonnage. Indiquez-nous le gaz et la plage et nous vérifions l'appareil adapté.",
-        "bx_note": "AALBORG est un nom ou une marque de Aalborg Instruments & Controls, Inc., cité uniquement pour identifier les produits. Les informations reposent sur des sources publiques. Mise à jour : septembre 2026."
+        "bx_note": "AALBORG est un nom ou une marque de Aalborg Instruments & Controls, Inc., cité uniquement pour identifier les produits. Les informations reposent sur des sources publiques. Mise à jour : septembre 2026.",
+        "bx_boiler_title": "Soupapes de sûreté de chaudière sous le nom Aalborg (autre ligne de produits)",
+        "bx_boiler_text": "<p>Outre l’instrumentation de débit d’Aalborg Instruments, ABCspareparts fournit aussi des soupapes de sûreté pour chaudières marines et industrielles commercialisées sous le nom Aalborg. Il s’agit d’une <strong>ligne de produits distincte</strong> des régulateurs de débit massique et rotamètres d’Aalborg Instruments &amp; Controls.</p><p>Les sources publiques décrivent Aalborg Industries comme un fabricant danois de chaudières marines (notamment les chaudières composites de la série Mission OC, combinées fioul et gaz d’échappement). L’acquisition par Alfa Laval a été close en 2011 ; la ligne chaudières est depuis associée à l’offre Alfa Laval. La pièce exacte s’identifie par son numéro, non par une série supposée.</p><p>Le code listé 261 1171 figure comme SAFETY VALVE, FULL LIFT, TYPE 25.912, DN32/50, PN40/16, Aalborg Industries Mission OC Boiler – Composite boiler. Dans des listes publiques Mission OC, une soupape de sûreté à pleine levée DN32/50, PN40/16 apparaît comme type 25.901 ; si 25.912 est la même exécution n’est pas confirmé ici à partir d’une nomenclature constructeur. L’exécution exacte suit le numéro sur la pièce.</p>",
+        "brand_faq_q7": "Les débitmètres Aalborg et les soupapes de sûreté de chaudière Aalborg sont-ils les mêmes produits ?",
+        "brand_faq_a7": "Non. Aalborg Instruments fabrique de l’instrumentation de débit. La pièce listée 261 1171 est, selon la description d’article, une soupape de sûreté à pleine levée type 25.912, DN32/50, PN40/16, pour une chaudière composite Aalborg Industries Mission OC — une autre ligne de produits (chaudières Aalborg Industries, désormais Alfa Laval). Indiquez le numéro sur la pièce.",
+        "brand_faq_q3": "Proposez-vous des alternatives à la pièce listée ?",
+        "brand_faq_a3": "Oui, lorsque c’est techniquement cohérent et vérifié. Indiquez votre préférence (pièce listée, alternative ou les deux) dans le formulaire."
       }
     }
   },
@@ -17318,6 +17364,298 @@
       }
     }
   },
+  "jcb": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "caterpillar",
+      "komatsu",
+      "liebherr",
+      "oilquick",
+      "sandvik",
+      "hydac",
+      "palazzani",
+      "manitou"
+    ],
+    "related_labels": {
+      "caterpillar": "Caterpillar",
+      "komatsu": "Komatsu",
+      "liebherr": "Liebherr",
+      "oilquick": "OILQUICK",
+      "sandvik": "SANDVIK",
+      "hydac": "Hydac",
+      "palazzani": "PALAZZANI",
+      "manitou": "Manitou"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/jcb.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/jcb.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/jcb.html#brand",
+          "name": "JCB"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/jcb.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/jcb.html#brand"
+          },
+          "name": "JCB"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/jcb.html#service",
+          "name": "Beschaffung von JCB Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/jcb.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Jcb Ersatzteile | ABCspareparts",
+        "meta_description": "Jcb Ersatzteile für Bau- und Landmaschinen, u. a. Magnetventil 25/MM5000. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "JCB – Ersatzteile für Bau- und Landmaschinen",
+        "brand_intro": "JCB ist ein britischer Hersteller von Bau- und Landmaschinen. Öffentliche Angaben nennen die Gründung 1945 durch Joseph Cyril Bamford sowie Baggerlader, Hydraulikbagger, Teleskoplader (Loadall), Dumper und Landmaschinen. Das gelistete Teil 25/MM5000 ist als Solenoid Valve geführt. Öffentliche Ersatzteillisten nennen 25/MM5000 als 12-V-Doppelmagnetventil (twin solenoid valve). Typische Anfragen betreffen Hydraulikkomponenten, Magnetventile und Filter. Diese Seite betrifft Baumaschinen-Ersatzteile, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Hydraulik- und Maschinenteile über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über JCB",
+        "bx_about_text": "<p>JCB ist ein britischer Hersteller. Öffentliche Quellen nennen Bau- und Landmaschinen: Baggerlader, Hydraulikbagger, Teleskoplader, Dumper, Radlader und landwirtschaftliche Maschinen. Die Gründung wird mit 1945 angegeben (Joseph Cyril Bamford). 1953 erschien der erste JCB-Baggerlader; 1977 der Teleskoplader Loadall. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Baureihe. Diese Seite betrifft Maschinenersatzteile, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen 25/MM5000 als Solenoid Valve. Öffentliche Ersatzteillisten führen 25/MM5000 als 12-V-Doppelmagnetventil (twin solenoid valve) für Hydrauliksysteme. Eine Herstellerstückliste mit Maschinenbindung wurde hier nicht herangezogen. Die genaue Ausführung folgt der Nummer am Teil, nicht einer angenommenen Maschinentype.</p>",
+        "bx_products_title": "JCB-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Magnetventile (z. B. 25/MM5000, laut Artikelbeschreibung Solenoid Valve; in öffentlichen Listen 12-V-Doppelmagnetventil)</li><li>Weitere Hydraulikkomponenten und Filter mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei JCB-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Ventil oder aus der Stückliste (z. B. 25/MM5000), einschließlich Schrägstrich.</li><li><strong>Elektrik:</strong> Spannung so wie am Teil gekennzeichnet (in öffentlichen Listen zu 25/MM5000: 12 V); 12-V- und 24-V-Spulen nicht tauschen.</li><li><strong>Hydraulik:</strong> Anschlussbild und Funktion (einfach/doppelt) nicht aus der Baureihe ableiten.</li><li><strong>Foto:</strong> Nummer am Teil und, falls vorhanden, Typenschild der Maschine.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Baggerlader und Hydraulikbagger</li><li>Teleskoplader (Loadall)</li><li>Dumper, Radlader, Kompaktmaschinen</li><li>Landmaschinen</li><li>Instandhaltung von Hydraulikventilen und Filtern</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Maschinentype oder Serie, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich JCB-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Maschinenkontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts JCB-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die JCB-Nummer 25/MM5000?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 25/MM5000 als Solenoid Valve geführt. Öffentliche Ersatzteillisten nennen 25/MM5000 als 12-V-Doppelmagnetventil (twin solenoid valve). Eine Maschinenbindung aus einer Herstellerstückliste liegt hier nicht vor. Die genaue Ausführung folgt der Nummer am Teil.",
+        "brand_faq_q4": "Welche JCB-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Hydraulikkomponenten, Magnetventile und Filter sowie weitere Maschinenteile. Nennen Sie die volle Nummer, nicht nur „JCB-Ventil“ oder „Magnetventil“.",
+        "brand_faq_q5": "Reicht die Maschinentype ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Ventile und Filter je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Maschinenersatzteile, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Teil und, wenn vorhanden, Typenschild der Maschine. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "JCB ist eine Marke für Bau- und Landmaschinen (Vereinigtes Königreich), einschließlich Baggerlader, Hydraulikbagger, Teleskoplader und Magnetventil 25/MM5000. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Jcb spare parts | ABCspareparts",
+        "meta_description": "Jcb spare parts for construction and farm machines, incl. solenoid valve 25/MM5000. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "JCB – spare parts for construction and agricultural machinery",
+        "brand_intro": "JCB is a British manufacturer of construction and agricultural machinery. Public sources cite a 1945 founding by Joseph Cyril Bamford and backhoe loaders, excavators, telescopic handlers (Loadall), dumpers and agricultural machines. Listed part 25/MM5000 is recorded as Solenoid Valve. Public spare-part lists name 25/MM5000 as a 12 V twin solenoid valve. Typical requests cover hydraulic components, solenoid valves and filters. This page covers machine spare parts, not a full product catalogue.",
+        "brand_intro_p2": "Request hydraulic and machine parts through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About JCB",
+        "bx_about_text": "<p>JCB is a British manufacturer. Public sources cite construction and agricultural machinery: backhoe loaders, excavators, telescopic handlers, dumpers, wheel loaders and agricultural machines. Founding is given as 1945 (Joseph Cyril Bamford). The first JCB backhoe loader appeared in 1953; the Loadall telescopic handler in 1977. The exact spare part is identified by its part number, not by an assumed series. This page covers machine parts, not a full stock list.</p><p>Listed enquiries include 25/MM5000 as Solenoid Valve. Public spare-part lists record 25/MM5000 as a 12 V twin solenoid valve for hydraulic systems. No manufacturer bill of materials assigning a machine type was consulted here. The exact design follows the number on the part, not an assumed machine type.</p>",
+        "bx_products_title": "JCB parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Solenoid valves (e.g. 25/MM5000, Solenoid Valve in the item description; 12 V twin solenoid valve in public lists)</li><li>Other hydraulic components and filters with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a JCB enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the valve or bill of materials (e.g. 25/MM5000), including the slash.</li><li><strong>Electrics:</strong> voltage as marked on the part (public lists for 25/MM5000: 12 V); do not mix 12 V and 24 V coils.</li><li><strong>Hydraulics:</strong> port layout and function (single/twin) cannot be inferred from the machine range alone.</li><li><strong>Photo:</strong> number on the part and, if present, the machine nameplate.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Backhoe loaders and excavators</li><li>Telescopic handlers (Loadall)</li><li>Dumpers, wheel loaders, compact machines</li><li>Agricultural machinery</li><li>Maintenance of hydraulic valves and filters</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Machine type or series if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request JCB spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and machine context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship JCB parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is JCB part 25/MM5000?",
+        "brand_faq_a3": "Listed enquiries record 25/MM5000 as Solenoid Valve. Public spare-part lists name 25/MM5000 as a 12 V twin solenoid valve. No manufacturer bill of materials assigning a machine type is on file here. The exact design follows the number on the part.",
+        "brand_faq_q4": "Which JCB parts are often requested?",
+        "brand_faq_a4": "Hydraulic components, solenoid valves and filters, plus other machine parts. Give the full number, not only “JCB valve” or “solenoid”.",
+        "brand_faq_q5": "Is the machine type enough without a part number?",
+        "brand_faq_a5": "Usually not, because valves and filters differ by number. State the number from the physical part. This page covers machine parts, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the part and, if present, the machine nameplate. Blurry photos without numbers help little.",
+        "bx_note": "JCB is a name for construction and agricultural machinery (United Kingdom), including backhoe loaders, excavators, telescopic handlers and solenoid valve 25/MM5000, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Jcb Ricambi | ABCspareparts",
+        "meta_description": "Jcb ricambi per macchine edili e agricole, tra cui elettrovalvola 25/MM5000. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "JCB – ricambi per macchine edili e agricole",
+        "brand_intro": "JCB è un costruttore britannico di macchine per edilizia e agricoltura. Le fonti pubbliche citano la fondazione nel 1945 da Joseph Cyril Bamford e terne, escavatori, sollevatori telescopici (Loadall), dumper e macchine agricole. Il ricambio elencato 25/MM5000 figura come Solenoid Valve. Le liste ricambi pubbliche indicano 25/MM5000 come elettrovalvola doppia 12 V (twin solenoid valve). Le richieste tipiche riguardano componenti idraulici, elettrovalvole e filtri. Questa pagina riguarda ricambi macchina, non un catalogo completo.",
+        "brand_intro_p2": "Richieda ricambi idraulici e di macchina tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è JCB",
+        "bx_about_text": "<p>JCB è un costruttore britannico. Le fonti pubbliche citano macchine edili e agricole: terne, escavatori, sollevatori telescopici, dumper, pale gommate e macchine agricole. La fondazione è indicata nel 1945 (Joseph Cyril Bamford). La prima terna JCB è del 1953; il sollevatore telescopico Loadall del 1977. Il ricambio esatto si identifica con il numero di parte, non con una serie ipotizzata. Questa pagina riguarda ricambi macchina, non un elenco completo di magazzino.</p><p>Le richieste elencate riguardano 25/MM5000 come Solenoid Valve. Le liste ricambi pubbliche indicano 25/MM5000 come elettrovalvola doppia 12 V per impianti idraulici. Non è stata consultata una distinta del costruttore con assegnazione di macchina. L’esecuzione esatta segue il numero sul pezzo, non un tipo di macchina ipotizzato.</p>",
+        "bx_products_title": "Ricambi JCB richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Elettrovalvole (es. 25/MM5000, Solenoid Valve nella descrizione articolo; elettrovalvola doppia 12 V nelle liste pubbliche)</li><li>Altri componenti idraulici e filtri con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta JCB",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dalla valvola o dalla distinta (es. 25/MM5000), compreso il trattino obliquo.</li><li><strong>Elettrica:</strong> tensione come sul pezzo (liste pubbliche per 25/MM5000: 12 V); non scambiare bobine 12 V e 24 V.</li><li><strong>Idraulica:</strong> schema attacchi e funzione (semplice/doppia) non si deducono dalla gamma macchina.</li><li><strong>Foto:</strong> numero sul pezzo e, se presente, targhetta della macchina.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Terne ed escavatori</li><li>Sollevatori telescopici (Loadall)</li><li>Dumper, pale gommate, macchine compatte</li><li>Macchine agricole</li><li>Manutenzione di valvole idrauliche e filtri</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Tipo o serie di macchina se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi JCB ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto macchina con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi JCB in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice JCB 25/MM5000?",
+        "brand_faq_a3": "Nelle richieste elencate 25/MM5000 figura come Solenoid Valve. Le liste ricambi pubbliche indicano 25/MM5000 come elettrovalvola doppia 12 V. Non è disponibile qui una distinta del costruttore con assegnazione di macchina. L’esecuzione esatta segue il numero sul pezzo.",
+        "brand_faq_q4": "Quali ricambi JCB vengono chiesti di frequente?",
+        "brand_faq_a4": "Componenti idraulici, elettrovalvole e filtri e altri ricambi macchina. Indichi il numero completo, non solo «valvola JCB» o «elettrovalvola».",
+        "brand_faq_q5": "Basta il tipo di macchina senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché valvole e filtri differiscono per numero. Indichi il numero del pezzo fisico. Questa pagina riguarda ricambi macchina, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul pezzo e, se presente, la targhetta della macchina. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "JCB è un nome di macchine edili e agricole (Regno Unito), comprese terne, escavatori, sollevatori telescopici e l’elettrovalvola 25/MM5000, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Jcb Recambios | ABCspareparts",
+        "meta_description": "Jcb recambios para maquinaria de obra y agrícola, p. ej. electroválvula 25/MM5000. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "JCB – recambios para maquinaria de construcción y agrícola",
+        "brand_intro": "JCB es un fabricante británico de maquinaria de construcción y agrícola. Las fuentes públicas citan la fundación en 1945 por Joseph Cyril Bamford y retroexcavadoras, excavadoras, manipuladores telescópicos (Loadall), dumpers y máquinas agrícolas. El recambio listado 25/MM5000 figura como Solenoid Valve. Las listas públicas de recambios indican 25/MM5000 como electroválvula doble de 12 V (twin solenoid valve). Las solicitudes habituales abarcan componentes hidráulicos, electroválvulas y filtros. Esta página cubre recambios de máquina, no un catálogo completo.",
+        "brand_intro_p2": "Solicite recambios hidráulicos y de máquina a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre JCB",
+        "bx_about_text": "<p>JCB es un fabricante británico. Las fuentes públicas citan maquinaria de construcción y agrícola: retroexcavadoras, excavadoras, manipuladores telescópicos, dumpers, palas de ruedas y máquinas agrícolas. La fundación se indica en 1945 (Joseph Cyril Bamford). La primera retroexcavadora JCB es de 1953; el manipulador telescópico Loadall de 1977. El recambio exacto se identifica por el número de pieza, no por una serie supuesta. Esta página cubre recambios de máquina, no un listado completo de stock.</p><p>Las solicitudes listadas cubren 25/MM5000 como Solenoid Valve. Las listas públicas de recambios indican 25/MM5000 como electroválvula doble de 12 V para sistemas hidráulicos. No se ha consultado una lista de materiales del fabricante con asignación de máquina. El diseño exacto sigue el número de la pieza, no un tipo de máquina supuesto.</p>",
+        "bx_products_title": "Recambios JCB solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Electroválvulas (p. ej. 25/MM5000, Solenoid Valve en la descripción; electroválvula doble 12 V en listas públicas)</li><li>Otros componentes hidráulicos y filtros con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud JCB",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo de la válvula o de la lista (p. ej. 25/MM5000), incluida la barra inclinada.</li><li><strong>Eléctrica:</strong> tensión según la pieza (listas públicas para 25/MM5000: 12 V); no mezclar bobinas 12 V y 24 V.</li><li><strong>Hidráulica:</strong> esquema de conexiones y función (simple/doble) no se deducen de la gama de máquinas.</li><li><strong>Foto:</strong> número en la pieza y, si existe, placa de la máquina.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Retroexcavadoras y excavadoras</li><li>Manipuladores telescópicos (Loadall)</li><li>Dumpers, palas de ruedas, máquinas compactas</li><li>Maquinaria agrícola</li><li>Mantenimiento de válvulas hidráulicas y filtros</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Tipo o serie de máquina si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios JCB a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de máquina con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas JCB en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código JCB 25/MM5000?",
+        "brand_faq_a3": "En las solicitudes listadas, 25/MM5000 figura como Solenoid Valve. Las listas públicas de recambios indican 25/MM5000 como electroválvula doble de 12 V. No hay aquí una lista de materiales del fabricante con asignación de máquina. El diseño exacto sigue el número de la pieza.",
+        "brand_faq_q4": "¿Qué recambios JCB se solicitan con frecuencia?",
+        "brand_faq_a4": "Componentes hidráulicos, electroválvulas y filtros y otros recambios de máquina. Indique el número completo, no solo «válvula JCB» o «electroválvula».",
+        "brand_faq_q5": "¿Basta el tipo de máquina sin número de pieza?",
+        "brand_faq_a5": "Suele no bastar, porque válvulas y filtros difieren según el número. Indique el número de la pieza física. Esta página cubre recambios de máquina, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la pieza y, si existe, la placa de la máquina. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "JCB es un nombre de maquinaria de construcción y agrícola (Reino Unido), incluidas retroexcavadoras, excavadoras, manipuladores telescópicos y la electroválvula 25/MM5000, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Jcb Pièces | ABCspareparts",
+        "meta_description": "Jcb pièces pour engins de chantier et agricoles, dont l’électrovanne 25/MM5000. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "JCB – pièces pour engins de chantier et agricoles",
+        "brand_intro": "JCB est un constructeur britannique d’engins de chantier et agricoles. Les sources publiques citent la fondation en 1945 par Joseph Cyril Bamford ainsi que les chargeuses-pelleteuses, pelles hydrauliques, chariots télescopiques (Loadall), dumpers et machines agricoles. La pièce listée 25/MM5000 figure comme Solenoid Valve. Les listes publiques de pièces indiquent 25/MM5000 comme électrovanne double 12 V (twin solenoid valve). Les demandes typiques portent sur des composants hydrauliques, électrovannes et filtres. Cette page concerne des pièces d’engins, non un catalogue complet.",
+        "brand_intro_p2": "Demandez des pièces hydrauliques et d’engins via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de JCB",
+        "bx_about_text": "<p>JCB est un constructeur britannique. Les sources publiques citent les engins de chantier et agricoles : chargeuses-pelleteuses, pelles hydrauliques, chariots télescopiques, dumpers, chargeuses sur pneus et machines agricoles. La fondation est indiquée en 1945 (Joseph Cyril Bamford). La première chargeuse-pelleteuse JCB date de 1953 ; le chariot télescopique Loadall de 1977. La pièce exacte s’identifie par son numéro, non par une série supposée. Cette page concerne des pièces d’engins, non une liste de stock complète.</p><p>Les demandes listées concernent 25/MM5000 comme Solenoid Valve. Les listes publiques de pièces indiquent 25/MM5000 comme électrovanne double 12 V pour systèmes hydrauliques. Aucune nomenclature constructeur attribuant un type d’engin n’a été consultée ici. L’exécution exacte suit le numéro sur la pièce, non un type d’engin supposé.</p>",
+        "bx_products_title": "Pièces JCB souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Électrovannes (ex. 25/MM5000, Solenoid Valve dans la description ; électrovanne double 12 V dans les listes publiques)</li><li>Autres composants hydrauliques et filtres avec numéro complet issu de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande JCB",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet de la vanne ou de la nomenclature (ex. 25/MM5000), y compris la barre oblique.</li><li><strong>Électricité :</strong> tension telle que marquée sur la pièce (listes publiques pour 25/MM5000 : 12 V) ; ne pas mélanger bobines 12 V et 24 V.</li><li><strong>Hydraulique :</strong> schéma de raccordement et fonction (simple/double) ne se déduisent pas de la gamme d’engins.</li><li><strong>Photo :</strong> numéro sur la pièce et, s’il existe, plaque de l’engin.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Chargeuses-pelleteuses et pelles hydrauliques</li><li>Chariots télescopiques (Loadall)</li><li>Dumpers, chargeuses sur pneus, engins compact</li><li>Machines agricoles</li><li>Maintenance de vannes hydrauliques et de filtres</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Type ou série d’engin si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces JCB à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez le numéro de pièce, la quantité et le contexte engin via le formulaire. Nous examinons la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces JCB en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne le code JCB 25/MM5000 ?",
+        "brand_faq_a3": "Dans les demandes listées, 25/MM5000 figure comme Solenoid Valve. Les listes publiques de pièces indiquent 25/MM5000 comme électrovanne double 12 V. Aucune nomenclature constructeur attribuant un type d’engin n’est disponible ici. L’exécution exacte suit le numéro sur la pièce.",
+        "brand_faq_q4": "Quelles pièces JCB sont souvent demandées ?",
+        "brand_faq_a4": "Composants hydrauliques, électrovannes et filtres, ainsi que d’autres pièces d’engins. Indiquez le numéro complet, pas seulement « vanne JCB » ou « électrovanne ».",
+        "brand_faq_q5": "Le type d’engin suffit-il sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car vannes et filtres diffèrent selon le numéro. Indiquez le numéro de la pièce physique. Cette page concerne des pièces d’engins, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur la pièce et, s’il existe, la plaque de l’engin. Des photos floues sans numéros aident peu.",
+        "bx_note": "JCB est un nom d’engins de chantier et agricoles (Royaume-Uni), y compris chargeuses-pelleteuses, pelles, chariots télescopiques et l’électrovanne 25/MM5000, cité uniquement pour identifier les produits. Informations issues de sources publiques et des descriptions d’article en dossier. Mise à jour : décembre 2026."
+      }
+    }
+  },
   "joest": {
     "blocks": [
       {
@@ -30178,6 +30516,576 @@
         "brand_faq_q6": "Pièces TITGEMEYER par numéro ?",
         "brand_faq_a6": "Oui. Envoyez le numéro par formulaire ou email. Nous vérifions disponibilité et prix.",
         "titgemeyer_note": "TITGEMEYER est une marque de Titgemeyer GmbH & Co. KG, Osnabrück, Deutschland. Citée pour identifier les produits. Octobre 2026."
+      }
+    }
+  },
+  "tokheim": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "gilbarco",
+      "wayne"
+    ],
+    "related_labels": {
+      "gilbarco": "Gilbarco",
+      "wayne": "Wayne"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/tokheim.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/tokheim.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/tokheim.html#brand",
+          "name": "Tokheim"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/tokheim.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/tokheim.html#brand"
+          },
+          "name": "Tokheim"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/tokheim.html#service",
+          "name": "Beschaffung von Tokheim Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/tokheim.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "TOKHEIM Ersatzteile | ABCspareparts",
+        "meta_description": "TOKHEIM Ersatzteile für Zapfsäulen, u. a. 951454-004 (Nachrüstung TQC-EST/TQC-EIO). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Tokheim – Ersatzteile für Zapfsäulen und Tankstellentechnik",
+        "brand_intro": "Tokheim ist eine US-amerikanische Marke für Zapfsäulen und Tankstellentechnik. Öffentliche Angaben nennen die Gründung 1901 sowie Kraftstoffdispenser, Zählwerke, Elektronik und Nachrüstsätze. Die Baureihe Quantium ist als Tokheim-Dispenser dokumentiert. TQC ist in öffentlichen Unterlagen als Tokheim Quality Calculator (Dispenser-Elektronik) beschrieben; TQC-EST und TQC-EIO als I/O-Platinen-Varianten. Gelistete Codes: 902254 (WWC LON-IFSF/COM ECHELON), 941828 (LCD-Anzeige Quantium / WWC mit LED-Hintergrundbeleuchtung), 947944-004 (TQC LCD Display), 951454-004 (964000 BOM RETROFIT TQC-EST WITH TQC-EIO). Diese Seite betrifft Dispenser-Elektronik und Nachrüstung, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Zapfsäulen-Elektronik und Nachrüstsätze über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über Tokheim",
+        "bx_about_text": "<p>Tokheim ist eine US-amerikanische Marke. Öffentliche Quellen nennen Zapfsäulen und Tankstellenausrüstung: Dispenser und Pumpen, Zählwerke, Bezahlterminals, Ersatzteile und Upgrade-Kits. Die Gründung wird mit 1901 angegeben. Später wird Tokheim öffentlichen Angaben zufolge Dover Fueling Solutions zugeordnet. Die Baureihe Quantium ist als Tokheim-Kraftstoffdispenser dokumentiert. TQC (Tokheim Quality Calculator) ist in öffentlichen Wartungsunterlagen die Rechner-/Elektronikeinheit des Dispensers; TQC-EST (European Single Twin I/O) und TQC-EIO (European I/O) sind dort als I/O-Platinen-Varianten unterschieden. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Baureihe. Diese Seite betrifft Dispenser-Elektronik, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen: 902254 als WWC LON-IFSF/COM ECHELON (nur Artikelbeschreibung; keine öffentliche Stückliste hierzu herangezogen). 941828 als LCD-Anzeige Quantium / WWC mit LED-Hintergrundbeleuchtung; öffentliche Quantium-310-Listen nennen 941828 als Customer-Sales-LCD (in einer Liste: Germany Non MID – Sealing Option). 947944-004 als TQC LCD Display (auch in öffentlichen TQC-Komponentenlisten). 951454-004 als 964000 BOM RETROFIT TQC-EST WITH TQC-EIO – nur so in der Artikelbeschreibung belegt, ohne weitere öffentliche Zuordnung des BOM-Codes 964000. Die genaue Ausführung folgt der Nummer am Teil.</p>",
+        "bx_products_title": "Tokheim-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Dispenser-Elektronik und Rechner (TQC, WWC), inkl. 902254 WWC LON-IFSF/COM ECHELON</li><li>LCD-Anzeigen: 941828 (Quantium / WWC, LED-Hintergrundbeleuchtung), 947944-004 (TQC LCD Display)</li><li>Nachrüstsätze: 951454-004 (964000 BOM RETROFIT TQC-EST WITH TQC-EIO)</li><li>Weitere Zählwerke, Düsen und Nachrüstkits mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei Tokheim-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer inkl. Suffix (z. B. 951454-004, 947944-004), nicht nur „TQC“ oder „Quantium“.</li><li><strong>Rechner-Generation:</strong> TQC und WWC nicht tauschen; EST- und EIO-Platinen nur mit der Nummer vom Gerät zuordnen.</li><li><strong>Anzeige:</strong> Quantium- und TQC-Displays nach Nummer unterscheiden (941828 vs. 947944-004).</li><li><strong>Foto:</strong> Nummer am Modul und, falls vorhanden, Typenschild des Dispensers.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Kraftstoffdispenser an Tankstellen</li><li>Dispenser-Elektronik und Kundendisplays</li><li>Nachrüstung von TQC-I/O (EST/EIO laut Artikelbeschreibung)</li><li>Instandhaltung von Zählwerken und Zapftechnik</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Dispenser-Baureihe (z. B. Quantium) oder Rechner (TQC/WWC), falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Tokheim-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Tokheim-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die Tokheim-Nummer 951454-004?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist 951454-004 als 964000 BOM RETROFIT TQC-EST WITH TQC-EIO geführt. Öffentliche TQC-Unterlagen unterscheiden TQC-EST und TQC-EIO als I/O-Platinen; eine darüber hinausgehende öffentliche Zuordnung des Codes 951454-004 oder von BOM 964000 liegt hier nicht vor. Die genaue Ausführung folgt der Nummer am Teil.",
+        "brand_faq_q4": "Welche Tokheim-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Dispenser-Elektronik, LCD-Anzeigen, Zählwerke, Düsen und Nachrüstsätze. Nennen Sie die volle Nummer, nicht nur „TQC-Display“ oder „Quantium-LCD“.",
+        "brand_faq_q5": "Reicht TQC oder Quantium ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Platinen und Displays je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Dispenser-Elektronik, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Modul und, wenn vorhanden, Dispenser-Typ und Rechnerkennzeichnung (TQC/WWC, EST/EIO). Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Tokheim ist eine Marke für Zapfsäulen und Tankstellentechnik (Vereinigte Staaten), einschließlich Quantium, TQC und der gelisteten Codes 902254, 941828, 947944-004 und 951454-004. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "TOKHEIM spare parts | ABCspareparts",
+        "meta_description": "TOKHEIM spare parts for fuel dispensers, incl. 951454-004 (TQC-EST/TQC-EIO). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Tokheim – spare parts for fuel dispensers and forecourt equipment",
+        "brand_intro": "Tokheim is a US brand for fuel dispensers and petrol-station equipment. Public sources cite a 1901 founding and fuel dispensers, meters, electronics and retrofit kits. The Quantium range is documented as a Tokheim dispenser. TQC is described in public documents as the Tokheim Quality Calculator (dispenser electronics); TQC-EST and TQC-EIO as I/O-board variants. Listed codes: 902254 (WWC LON-IFSF/COM ECHELON), 941828 (LCD display Quantium / WWC with LED backlight), 947944-004 (TQC LCD Display), 951454-004 (964000 BOM RETROFIT TQC-EST WITH TQC-EIO). This page covers dispenser electronics and retrofits, not a full product catalogue.",
+        "brand_intro_p2": "Request dispenser electronics and retrofit kits through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About Tokheim",
+        "bx_about_text": "<p>Tokheim is a US brand. Public sources cite fuel dispensers and forecourt equipment: dispensers and pumps, meters, payment terminals, spare parts and upgrade kits. Founding is given as 1901. Later sources associate Tokheim with Dover Fueling Solutions. The Quantium range is documented as a Tokheim fuel dispenser. TQC (Tokheim Quality Calculator) is, in public maintenance documents, the dispenser calculator/electronics unit; TQC-EST (European Single Twin I/O) and TQC-EIO (European I/O) are distinguished there as I/O-board variants. The exact spare part is identified by its part number, not by an assumed series. This page covers dispenser electronics, not a full stock list.</p><p>Listed enquiries: 902254 as WWC LON-IFSF/COM ECHELON (item description only; no public bill of materials consulted for this code). 941828 as LCD display Quantium / WWC with LED backlight; public Quantium 310 lists name 941828 as a customer sales LCD (in one list: Germany Non MID – Sealing Option). 947944-004 as TQC LCD Display (also in public TQC component lists). 951454-004 as 964000 BOM RETROFIT TQC-EST WITH TQC-EIO — recorded that way in the item description only, with no further public assignment of BOM code 964000. The exact design follows the number on the part.</p>",
+        "bx_products_title": "Tokheim parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Dispenser electronics and calculators (TQC, WWC), including 902254 WWC LON-IFSF/COM ECHELON</li><li>LCD displays: 941828 (Quantium / WWC, LED backlight), 947944-004 (TQC LCD Display)</li><li>Retrofit kits: 951454-004 (964000 BOM RETROFIT TQC-EST WITH TQC-EIO)</li><li>Other meters, nozzles and retrofit kits with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a Tokheim enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number including suffix (e.g. 951454-004, 947944-004), not only “TQC” or “Quantium”.</li><li><strong>Calculator generation:</strong> do not mix TQC and WWC; assign EST and EIO boards only with the number on the unit.</li><li><strong>Display:</strong> distinguish Quantium and TQC displays by number (941828 vs. 947944-004).</li><li><strong>Photo:</strong> number on the module and, if present, the dispenser nameplate.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Fuel dispensers at petrol stations</li><li>Dispenser electronics and customer displays</li><li>TQC I/O retrofit (EST/EIO per the item description)</li><li>Maintenance of meters and dispensing equipment</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Dispenser range (e.g. Quantium) or calculator (TQC/WWC) if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Tokheim spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Tokheim parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is Tokheim part 951454-004?",
+        "brand_faq_a3": "Listed enquiries record 951454-004 as 964000 BOM RETROFIT TQC-EST WITH TQC-EIO. Public TQC documents distinguish TQC-EST and TQC-EIO as I/O boards; no further public assignment of code 951454-004 or of BOM 964000 is on file here. The exact design follows the number on the part.",
+        "brand_faq_q4": "Which Tokheim parts are often requested?",
+        "brand_faq_a4": "Dispenser electronics, LCD displays, meters, nozzles and retrofit kits. Give the full number, not only “TQC display” or “Quantium LCD”.",
+        "brand_faq_q5": "Is TQC or Quantium enough without a part number?",
+        "brand_faq_a5": "Usually not, because boards and displays differ by number. State the number from the physical part. This page covers dispenser electronics, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the module and, if present, dispenser type and calculator marking (TQC/WWC, EST/EIO). Blurry photos without numbers help little.",
+        "bx_note": "Tokheim is a name for fuel dispensers and forecourt equipment (United States), including Quantium, TQC and listed codes 902254, 941828, 947944-004 and 951454-004, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "TOKHEIM Ricambi | ABCspareparts",
+        "meta_description": "TOKHEIM ricambi per erogatori carburante, tra cui 951454-004 (TQC-EST/TQC-EIO). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Tokheim – ricambi per erogatori e attrezzature di stazione di servizio",
+        "brand_intro": "Tokheim è un marchio statunitense di erogatori di carburante e attrezzature per stazioni di servizio. Le fonti pubbliche citano la fondazione nel 1901 e dispenser, misuratori, elettronica e kit di retrofit. La gamma Quantium è documentata come dispenser Tokheim. TQC è descritto nei documenti pubblici come Tokheim Quality Calculator (elettronica dell’erogatore); TQC-EST e TQC-EIO come varianti di scheda I/O. Codici elencati: 902254 (WWC LON-IFSF/COM ECHELON), 941828 (display LCD Quantium / WWC con retroilluminazione LED), 947944-004 (TQC LCD Display), 951454-004 (964000 BOM RETROFIT TQC-EST WITH TQC-EIO). Questa pagina riguarda elettronica di dispenser e retrofit, non un catalogo completo.",
+        "brand_intro_p2": "Richieda elettronica di erogatore e kit di retrofit tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è Tokheim",
+        "bx_about_text": "<p>Tokheim è un marchio statunitense. Le fonti pubbliche citano erogatori e attrezzature di stazione: dispenser e pompe, misuratori, terminali di pagamento, ricambi e kit di aggiornamento. La fondazione è indicata nel 1901. Fonti successive associano Tokheim a Dover Fueling Solutions. La gamma Quantium è documentata come dispenser Tokheim. TQC (Tokheim Quality Calculator) è, nei documenti di manutenzione pubblici, l’unità calcolatore/elettronica dell’erogatore; TQC-EST (European Single Twin I/O) e TQC-EIO (European I/O) vi sono distinti come varianti di scheda I/O. Il ricambio esatto si identifica con il numero di parte, non con una serie ipotizzata. Questa pagina riguarda l’elettronica di dispenser, non un elenco completo di magazzino.</p><p>Richieste elencate: 902254 come WWC LON-IFSF/COM ECHELON (solo descrizione articolo; nessuna distinta pubblica consultata per questo codice). 941828 come display LCD Quantium / WWC con retroilluminazione LED; le liste pubbliche Quantium 310 indicano 941828 come LCD customer sales (in una lista: Germany Non MID – Sealing Option). 947944-004 come TQC LCD Display (anche in liste pubbliche di componenti TQC). 951454-004 come 964000 BOM RETROFIT TQC-EST WITH TQC-EIO — così solo nella descrizione articolo, senza ulteriore assegnazione pubblica del codice BOM 964000. L’esecuzione esatta segue il numero sul pezzo.</p>",
+        "bx_products_title": "Ricambi Tokheim richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Elettronica e calcolatori di dispenser (TQC, WWC), incluso 902254 WWC LON-IFSF/COM ECHELON</li><li>Display LCD: 941828 (Quantium / WWC, retroilluminazione LED), 947944-004 (TQC LCD Display)</li><li>Kit di retrofit: 951454-004 (964000 BOM RETROFIT TQC-EST WITH TQC-EIO)</li><li>Altri misuratori, pistole e kit di retrofit con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Tokheim",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo con suffisso (es. 951454-004, 947944-004), non solo «TQC» o «Quantium».</li><li><strong>Generazione calcolatore:</strong> non scambiare TQC e WWC; assegnare schede EST ed EIO solo con il numero sull’unità.</li><li><strong>Display:</strong> distinguere i display Quantium e TQC dal numero (941828 vs. 947944-004).</li><li><strong>Foto:</strong> numero sul modulo e, se presente, targhetta dell’erogatore.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Erogatori di carburante nelle stazioni di servizio</li><li>Elettronica di dispenser e display cliente</li><li>Retrofit I/O TQC (EST/EIO secondo la descrizione articolo)</li><li>Manutenzione di misuratori e attrezzature di erogazione</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Gamma dispenser (es. Quantium) o calcolatore (TQC/WWC) se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Tokheim ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Tokheim in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice Tokheim 951454-004?",
+        "brand_faq_a3": "Nelle richieste elencate 951454-004 figura come 964000 BOM RETROFIT TQC-EST WITH TQC-EIO. I documenti TQC pubblici distinguono TQC-EST e TQC-EIO come schede I/O; non è disponibile qui un’ulteriore assegnazione pubblica del codice 951454-004 o del BOM 964000. L’esecuzione esatta segue il numero sul pezzo.",
+        "brand_faq_q4": "Quali ricambi Tokheim vengono chiesti di frequente?",
+        "brand_faq_a4": "Elettronica di dispenser, display LCD, misuratori, pistole e kit di retrofit. Indichi il numero completo, non solo «display TQC» o «LCD Quantium».",
+        "brand_faq_q5": "Bastano TQC o Quantium senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché schede e display differiscono per numero. Indichi il numero del pezzo fisico. Questa pagina riguarda l’elettronica di dispenser, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul modulo e, se presente, tipo di erogatore e marcatura del calcolatore (TQC/WWC, EST/EIO). Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Tokheim è un nome di erogatori e attrezzature di stazione (Stati Uniti), compresi Quantium, TQC e i codici 902254, 941828, 947944-004 e 951454-004, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "TOKHEIM Recambios | ABCspareparts",
+        "meta_description": "TOKHEIM recambios para surtidores, p. ej. 951454-004 (TQC-EST/TQC-EIO). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Tokheim – recambios para surtidores y equipo de estación de servicio",
+        "brand_intro": "Tokheim es una marca estadounidense de surtidores de combustible y equipo de estación de servicio. Las fuentes públicas citan la fundación en 1901 y dispensadores, caudalímetros, electrónica y kits de retrofit. La gama Quantium está documentada como surtidor Tokheim. TQC se describe en documentos públicos como Tokheim Quality Calculator (electrónica del surtidor); TQC-EST y TQC-EIO como variantes de placa I/O. Códigos listados: 902254 (WWC LON-IFSF/COM ECHELON), 941828 (pantalla LCD Quantium / WWC con retroiluminación LED), 947944-004 (TQC LCD Display), 951454-004 (964000 BOM RETROFIT TQC-EST WITH TQC-EIO). Esta página cubre electrónica de surtidor y retrofit, no un catálogo completo.",
+        "brand_intro_p2": "Solicite electrónica de surtidor y kits de retrofit a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre Tokheim",
+        "bx_about_text": "<p>Tokheim es una marca estadounidense. Las fuentes públicas citan surtidores y equipo de estación: dispensadores y bombas, caudalímetros, terminales de pago, recambios y kits de actualización. La fundación se indica en 1901. Fuentes posteriores asocian Tokheim a Dover Fueling Solutions. La gama Quantium está documentada como surtidor Tokheim. TQC (Tokheim Quality Calculator) es, en documentos públicos de mantenimiento, la unidad calculadora/electrónica del surtidor; TQC-EST (European Single Twin I/O) y TQC-EIO (European I/O) se distinguen allí como variantes de placa I/O. El recambio exacto se identifica por el número de pieza, no por una serie supuesta. Esta página cubre electrónica de surtidor, no un listado completo de stock.</p><p>Solicitudes listadas: 902254 como WWC LON-IFSF/COM ECHELON (solo descripción de artículo; no se ha consultado una lista de materiales pública para este código). 941828 como pantalla LCD Quantium / WWC con retroiluminación LED; las listas públicas Quantium 310 indican 941828 como LCD de venta al cliente (en una lista: Germany Non MID – Sealing Option). 947944-004 como TQC LCD Display (también en listas públicas de componentes TQC). 951454-004 como 964000 BOM RETROFIT TQC-EST WITH TQC-EIO — así solo en la descripción del artículo, sin asignación pública adicional del código BOM 964000. El diseño exacto sigue el número de la pieza.</p>",
+        "bx_products_title": "Recambios Tokheim solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Electrónica y calculadoras de surtidor (TQC, WWC), incluido 902254 WWC LON-IFSF/COM ECHELON</li><li>Pantallas LCD: 941828 (Quantium / WWC, retroiluminación LED), 947944-004 (TQC LCD Display)</li><li>Kits de retrofit: 951454-004 (964000 BOM RETROFIT TQC-EST WITH TQC-EIO)</li><li>Otros caudalímetros, pistolas y kits de retrofit con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud Tokheim",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo con sufijo (p. ej. 951454-004, 947944-004), no solo «TQC» o «Quantium».</li><li><strong>Generación de calculadora:</strong> no mezclar TQC y WWC; asignar placas EST y EIO solo con el número de la unidad.</li><li><strong>Pantalla:</strong> distinguir displays Quantium y TQC por número (941828 vs. 947944-004).</li><li><strong>Foto:</strong> número en el módulo y, si existe, placa del surtidor.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Surtidores de combustible en estaciones de servicio</li><li>Electrónica de surtidor y pantallas de cliente</li><li>Retrofit I/O TQC (EST/EIO según la descripción del artículo)</li><li>Mantenimiento de caudalímetros y equipo de dispensado</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Gama de surtidor (p. ej. Quantium) o calculadora (TQC/WWC) si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Tokheim a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Tokheim en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código Tokheim 951454-004?",
+        "brand_faq_a3": "En las solicitudes listadas, 951454-004 figura como 964000 BOM RETROFIT TQC-EST WITH TQC-EIO. Los documentos TQC públicos distinguen TQC-EST y TQC-EIO como placas I/O; no hay aquí una asignación pública adicional del código 951454-004 ni del BOM 964000. El diseño exacto sigue el número de la pieza.",
+        "brand_faq_q4": "¿Qué recambios Tokheim se solicitan con frecuencia?",
+        "brand_faq_a4": "Electrónica de surtidor, pantallas LCD, caudalímetros, pistolas y kits de retrofit. Indique el número completo, no solo «display TQC» o «LCD Quantium».",
+        "brand_faq_q5": "¿Basta TQC o Quantium sin número de pieza?",
+        "brand_faq_a5": "Suele no bastar, porque placas y pantallas difieren según el número. Indique el número de la pieza física. Esta página cubre electrónica de surtidor, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en el módulo y, si existe, el tipo de surtidor y el marcado de la calculadora (TQC/WWC, EST/EIO). Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Tokheim es un nombre de surtidores y equipo de estación (Estados Unidos), incluidos Quantium, TQC y los códigos 902254, 941828, 947944-004 y 951454-004, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "TOKHEIM Pièces | ABCspareparts",
+        "meta_description": "TOKHEIM pièces pour distributeurs de carburant, dont 951454-004 (TQC-EST/TQC-EIO). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Tokheim – pièces pour distributeurs et équipements de station-service",
+        "brand_intro": "Tokheim est une marque américaine de distributeurs de carburant et d’équipements de station-service. Les sources publiques citent la fondation en 1901 ainsi que distributeurs, compteurs, électronique et kits de rétrofit. La gamme Quantium est documentée comme distributeur Tokheim. TQC est décrit dans des documents publics comme Tokheim Quality Calculator (électronique du distributeur) ; TQC-EST et TQC-EIO comme variantes de carte I/O. Codes listés : 902254 (WWC LON-IFSF/COM ECHELON), 941828 (afficheur LCD Quantium / WWC à rétroéclairage LED), 947944-004 (TQC LCD Display), 951454-004 (964000 BOM RETROFIT TQC-EST WITH TQC-EIO). Cette page concerne l’électronique de distributeur et le rétrofit, non un catalogue complet.",
+        "brand_intro_p2": "Demandez électronique de distributeur et kits de rétrofit via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de Tokheim",
+        "bx_about_text": "<p>Tokheim est une marque américaine. Les sources publiques citent les distributeurs et l’équipement de station : distributeurs et pompes, compteurs, terminaux de paiement, pièces et kits d’évolution. La fondation est indiquée en 1901. Des sources ultérieures associent Tokheim à Dover Fueling Solutions. La gamme Quantium est documentée comme distributeur de carburant Tokheim. TQC (Tokheim Quality Calculator) est, dans des documents de maintenance publics, l’unité calculateur/électronique du distributeur ; TQC-EST (European Single Twin I/O) et TQC-EIO (European I/O) y sont distingués comme variantes de carte I/O. La pièce exacte s’identifie par son numéro, non par une série supposée. Cette page concerne l’électronique de distributeur, non une liste de stock complète.</p><p>Demandes listées : 902254 comme WWC LON-IFSF/COM ECHELON (description d’article uniquement ; aucune nomenclature publique consultée pour ce code). 941828 comme afficheur LCD Quantium / WWC à rétroéclairage LED ; des listes publiques Quantium 310 indiquent 941828 comme LCD customer sales (dans une liste : Germany Non MID – Sealing Option). 947944-004 comme TQC LCD Display (aussi dans des listes publiques de composants TQC). 951454-004 comme 964000 BOM RETROFIT TQC-EST WITH TQC-EIO — ainsi uniquement dans la description d’article, sans autre affectation publique du code BOM 964000. L’exécution exacte suit le numéro sur la pièce.</p>",
+        "bx_products_title": "Pièces Tokheim souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Électronique et calculateurs de distributeur (TQC, WWC), dont 902254 WWC LON-IFSF/COM ECHELON</li><li>Afficheurs LCD : 941828 (Quantium / WWC, rétroéclairage LED), 947944-004 (TQC LCD Display)</li><li>Kits de rétrofit : 951454-004 (964000 BOM RETROFIT TQC-EST WITH TQC-EIO)</li><li>Autres compteurs, pistolets et kits de rétrofit avec numéro complet issu de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Tokheim",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet avec suffixe (ex. 951454-004, 947944-004), pas seulement « TQC » ou « Quantium ».</li><li><strong>Génération de calculateur :</strong> ne pas mélanger TQC et WWC ; n’attribuer les cartes EST et EIO qu’avec le numéro sur l’unité.</li><li><strong>Afficheur :</strong> distinguer les écrans Quantium et TQC par le numéro (941828 vs. 947944-004).</li><li><strong>Photo :</strong> numéro sur le module et, s’il existe, plaque du distributeur.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Distributeurs de carburant en station-service</li><li>Électronique de distributeur et afficheurs client</li><li>Rétrofit I/O TQC (EST/EIO selon la description d’article)</li><li>Maintenance de compteurs et d’équipements de distribution</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Gamme de distributeur (ex. Quantium) ou calculateur (TQC/WWC) si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Tokheim à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez le numéro de pièce, la quantité et le contexte équipement via le formulaire. Nous examinons la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Tokheim en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne le code Tokheim 951454-004 ?",
+        "brand_faq_a3": "Dans les demandes listées, 951454-004 figure comme 964000 BOM RETROFIT TQC-EST WITH TQC-EIO. Les documents TQC publics distinguent TQC-EST et TQC-EIO comme cartes I/O ; aucune autre affectation publique du code 951454-004 ou du BOM 964000 n’est disponible ici. L’exécution exacte suit le numéro sur la pièce.",
+        "brand_faq_q4": "Quelles pièces Tokheim sont souvent demandées ?",
+        "brand_faq_a4": "Électronique de distributeur, afficheurs LCD, compteurs, pistolets et kits de rétrofit. Indiquez le numéro complet, pas seulement « afficheur TQC » ou « LCD Quantium ».",
+        "brand_faq_q5": "TQC ou Quantium suffisent-ils sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car cartes et afficheurs diffèrent selon le numéro. Indiquez le numéro de la pièce physique. Cette page concerne l’électronique de distributeur, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur le module et, s’il existe, le type de distributeur et le marquage du calculateur (TQC/WWC, EST/EIO). Des photos floues sans numéros aident peu.",
+        "bx_note": "Tokheim est un nom de distributeurs et d’équipements de station (États-Unis), y compris Quantium, TQC et les codes 902254, 941828, 947944-004 et 951454-004, cité uniquement pour identifier les produits. Informations issues de sources publiques et des descriptions d’article en dossier. Mise à jour : décembre 2026."
+      }
+    }
+  },
+  "tsubaki": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "skf",
+      "sew-eurodrive",
+      "nord",
+      "sumitomo",
+      "lovejoy",
+      "dodge",
+      "fenner"
+    ],
+    "related_labels": {
+      "skf": "SKF",
+      "sew-eurodrive": "SEW-EURODRIVE",
+      "nord": "NORD",
+      "sumitomo": "Sumitomo",
+      "lovejoy": "Lovejoy",
+      "dodge": "Dodge",
+      "fenner": "Fenner"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/tsubaki.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/tsubaki.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/tsubaki.html#brand",
+          "name": "Tsubaki"
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/tsubaki.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/tsubaki.html#brand"
+          },
+          "name": "Tsubakimoto Chain"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/tsubaki.html#service",
+          "name": "Beschaffung von Tsubaki Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/tsubaki.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Tsubaki Ersatzteile | ABCspareparts",
+        "meta_description": "Tsubaki Ersatzteile für Antriebstechnik, u. a. Winkelgetriebe ED6M-1-LR-Y. Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Tsubaki – Ersatzteile für Antriebstechnik",
+        "brand_intro": "Tsubaki (Tsubakimoto Chain) ist ein japanischer Hersteller von Antriebstechnik. Öffentliche Angaben nennen die Gründung 1917 sowie Rollenketten, Kettenräder, Getriebe/Reduziergetriebe, Kupplungen und Nockenfreiläufe (Cam Clutch). Das gelistete Teil ED6M-1-LR-Y ist als Gear Box geführt. Öffentliche Kataloge nennen ED6M-1-LR-Y als Tsubaki-Winkelgetriebe (Miter Gear Box): Lateral-1-Wellen-Typ, Größe 6, Übersetzung 1:1, Wellenanordnung 1-LR; Y = Bodenmontage. Diese Seite betrifft Getriebe und Antriebskomponenten, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Getriebe- und Antriebsteile über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "bx_about_title": "Über Tsubaki",
+        "bx_about_text": "<p>Tsubaki ist die Marke von Tsubakimoto Chain, einem japanischen Hersteller. Öffentliche Quellen nennen Antriebstechnik: Rollenketten, Kettenräder, Reduzier- und Winkelgetriebe, Wellenkupplungen und Nockenfreiläufe. Die Gründung wird mit 1917 angegeben (Setsuzo Tsubakimoto). Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Baureihe. Diese Seite betrifft Getriebe, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen ED6M-1-LR-Y als Gear Box. Öffentliche Kataloge führen ED6M-1-LR-Y als Miter Gear Box der Reihe ED: Lateral-1-Wellen-Typ, Größe 6, Übersetzung 1:1, Wellenanordnung 1-LR, Montagekennzeichen Y (Bodenmontage). Leistungsangaben aus nahe verwandten Varianten mit anderem Suffix (z. B. -O-) wurden hier nicht übernommen. Die genaue Ausführung folgt der Nummer am Teil, nicht einer angenommenen Baugröße.</p>",
+        "bx_products_title": "Tsubaki-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Winkelgetriebe der Reihe ED (z. B. ED6M-1-LR-Y, laut Artikelbeschreibung Gear Box; in Katalogen Miter Gear Box 1:1, Größe 6, 1-LR, Montage Y)</li><li>Rollenketten, Kettenräder, Kupplungen und Nockenfreiläufe mit vollständiger Nummer aus der Dokumentation</li>",
+        "bx_tech_title": "Worauf es bei Tsubaki-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Typbezeichnung inkl. Wellenanordnung und Montagebuchstabe (z. B. ED6M-1-LR-Y), nicht nur „ED6M“.</li><li><strong>Getriebe:</strong> Übersetzung (gelistet: 1:1), Wellenbild 1-LR und Montage Y so wie am Typenschild.</li><li><strong>Baugröße:</strong> Größe 6 nicht mit ED4M oder ED7M verwechseln.</li><li><strong>Foto:</strong> Nummer am Gehäuse und, falls vorhanden, Typenschild.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Rechtwinkelige Kraftumlenkung in Maschinenantrieben</li><li>Rollenkettenantriebe mit Kettenrädern</li><li>Wellenverbindungen (Kupplungen)</li><li>Freilauf- und Indexierantriebe (Cam Clutch)</li><li>Instandhaltung von Getrieben und Ketten</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Wellenanordnung oder Montageart, falls bekannt</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Tsubaki-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Gerätekontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Tsubaki-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht die Tsubaki-Nummer ED6M-1-LR-Y?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist ED6M-1-LR-Y als Gear Box geführt. Öffentliche Kataloge nennen ED6M-1-LR-Y als Winkelgetriebe (Miter Gear Box), Lateral-1-Wellen-Typ, Größe 6, Übersetzung 1:1, Wellenanordnung 1-LR, Montage Y (Boden). Die genaue Ausführung folgt der Nummer am Teil.",
+        "brand_faq_q4": "Welche Tsubaki-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Getriebe und Winkelgetriebe, Rollenketten, Kettenräder, Kupplungen und Nockenfreiläufe. Nennen Sie die volle Nummer, nicht nur „Tsubaki-Getriebe“ oder „ED6M“.",
+        "brand_faq_q5": "Reicht die Baureihe ED ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Größe, Wellenbild und Montage je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Getriebe, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Gehäuse und, wenn vorhanden, Wellenanordnung und Montagekennzeichen. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Tsubaki ist eine Marke für Antriebstechnik von Tsubakimoto Chain (Japan), einschließlich Rollenketten, Kettenräder, Getriebe und Winkelgetriebe ED6M-1-LR-Y. Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Tsubaki spare parts | ABCspareparts",
+        "meta_description": "Tsubaki spare parts for power transmission, incl. miter gearbox ED6M-1-LR-Y. Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Tsubaki – spare parts for power transmission",
+        "brand_intro": "Tsubaki (Tsubakimoto Chain) is a Japanese manufacturer of power-transmission products. Public sources cite a 1917 founding and roller chains, sprockets, reducers/gearboxes, couplings and cam clutches. Listed part ED6M-1-LR-Y is recorded as Gear Box. Public catalogues name ED6M-1-LR-Y as a Tsubaki miter gear box: lateral one-shaft type, size 6, ratio 1:1, shaft arrangement 1-LR; Y = floor mounting. This page covers gearboxes and drive components, not a full product catalogue.",
+        "brand_intro_p2": "Request gearbox and drive parts through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "bx_about_title": "About Tsubaki",
+        "bx_about_text": "<p>Tsubaki is the brand of Tsubakimoto Chain, a Japanese manufacturer. Public sources cite power transmission: roller chains, sprockets, reducers and miter gearboxes, shaft couplings and cam clutches. Founding is given as 1917 (Setsuzo Tsubakimoto). The exact spare part is identified by its part number, not by an assumed series. This page covers gearboxes, not a full stock list.</p><p>Listed enquiries include ED6M-1-LR-Y as Gear Box. Public catalogues list ED6M-1-LR-Y as an ED-series miter gear box: lateral one-shaft type, size 6, ratio 1:1, shaft arrangement 1-LR, mounting code Y (floor mounting). Power ratings from nearby variants with a different suffix (e.g. -O-) are not used here. The exact design follows the number on the part, not an assumed size.</p>",
+        "bx_products_title": "Tsubaki parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>ED-series miter gearboxes (e.g. ED6M-1-LR-Y, Gear Box in the item description; catalogues: miter gear box 1:1, size 6, 1-LR, mounting Y)</li><li>Roller chains, sprockets, couplings and cam clutches with a full number from the documentation</li>",
+        "bx_tech_title": "What matters in a Tsubaki enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full type including shaft arrangement and mounting letter (e.g. ED6M-1-LR-Y), not only “ED6M”.</li><li><strong>Gearbox:</strong> ratio (listed: 1:1), shaft layout 1-LR and mounting Y as on the nameplate.</li><li><strong>Size:</strong> size 6; do not confuse with ED4M or ED7M.</li><li><strong>Photo:</strong> number on the housing and, if present, the nameplate.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Right-angle power take-off in machine drives</li><li>Roller-chain drives with sprockets</li><li>Shaft connections (couplings)</li><li>Overrunning and indexing drives (cam clutch)</li><li>Maintenance of gearboxes and chains</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Shaft arrangement or mounting style if known</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Tsubaki spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Tsubaki parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is Tsubaki part ED6M-1-LR-Y?",
+        "brand_faq_a3": "Listed enquiries record ED6M-1-LR-Y as Gear Box. Public catalogues name ED6M-1-LR-Y as a miter gear box, lateral one-shaft type, size 6, ratio 1:1, shaft arrangement 1-LR, mounting Y (floor). The exact design follows the number on the part.",
+        "brand_faq_q4": "Which Tsubaki parts are often requested?",
+        "brand_faq_a4": "Gearboxes and miter gear boxes, roller chains, sprockets, couplings and cam clutches. Give the full number, not only “Tsubaki gearbox” or “ED6M”.",
+        "brand_faq_q5": "Is the ED series enough without a part number?",
+        "brand_faq_a5": "Usually not, because size, shaft layout and mounting differ by number. State the number from the physical part. This page covers gearboxes, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the housing and, if present, shaft arrangement and mounting code. Blurry photos without numbers help little.",
+        "bx_note": "Tsubaki is a name for power transmission from Tsubakimoto Chain (Japan), including roller chains, sprockets, gearboxes and miter gear box ED6M-1-LR-Y, mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Tsubaki Ricambi | ABCspareparts",
+        "meta_description": "Tsubaki ricambi per trasmissione di potenza, tra cui riduttore ED6M-1-LR-Y. Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Tsubaki – ricambi per trasmissione di potenza",
+        "brand_intro": "Tsubaki (Tsubakimoto Chain) è un produttore giapponese di trasmissione di potenza. Le fonti pubbliche citano la fondazione nel 1917 e catene a rulli, pignoni, riduttori/scatole ingranaggi, giunti e cam clutch. Il ricambio elencato ED6M-1-LR-Y figura come Gear Box. I cataloghi pubblici indicano ED6M-1-LR-Y come scatola ingranaggi conici Tsubaki (miter gear box): tipo laterale a un albero, taglia 6, rapporto 1:1, disposizione alberi 1-LR; Y = montaggio a pavimento. Questa pagina riguarda riduttori e componenti di trasmissione, non un catalogo completo.",
+        "brand_intro_p2": "Richieda ricambi per riduttori e trasmissioni tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "bx_about_title": "Chi è Tsubaki",
+        "bx_about_text": "<p>Tsubaki è il marchio di Tsubakimoto Chain, produttore giapponese. Le fonti pubbliche citano la trasmissione di potenza: catene a rulli, pignoni, riduttori e scatole ad angolo, giunti e cam clutch. La fondazione è indicata nel 1917 (Setsuzo Tsubakimoto). Il ricambio esatto si identifica con il numero di parte, non con una serie ipotizzata. Questa pagina riguarda i riduttori, non un elenco completo di magazzino.</p><p>Le richieste elencate riguardano ED6M-1-LR-Y come Gear Box. I cataloghi pubblici indicano ED6M-1-LR-Y come miter gear box della serie ED: tipo laterale a un albero, taglia 6, rapporto 1:1, disposizione 1-LR, codice di montaggio Y (pavimento). Non si riportano qui potenze di varianti vicine con altro suffisso (es. -O-). L’esecuzione esatta segue il numero sul pezzo, non una taglia ipotizzata.</p>",
+        "bx_products_title": "Ricambi Tsubaki richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Scatole ingranaggi conici serie ED (es. ED6M-1-LR-Y, Gear Box nella descrizione; nei cataloghi miter gear box 1:1, taglia 6, 1-LR, montaggio Y)</li><li>Catene a rulli, pignoni, giunti e cam clutch con numero completo dalla documentazione</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Tsubaki",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> sigla completa con disposizione alberi e lettera di montaggio (es. ED6M-1-LR-Y), non solo «ED6M».</li><li><strong>Riduttore:</strong> rapporto (elenco: 1:1), schema 1-LR e montaggio Y come sulla targhetta.</li><li><strong>Taglia:</strong> taglia 6; non confondere con ED4M o ED7M.</li><li><strong>Foto:</strong> numero sulla cassa e, se presente, targhetta.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Rinvio ad angolo in azionamenti di macchina</li><li>Trasmissioni a catena a rulli con pignoni</li><li>Collegamenti di albero (giunti)</li><li>Ruote libere e indicizzazione (cam clutch)</li><li>Manutenzione di riduttori e catene</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Disposizione alberi o tipo di montaggio se noto</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Tsubaki ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto apparecchio con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Tsubaki in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è il codice Tsubaki ED6M-1-LR-Y?",
+        "brand_faq_a3": "Nelle richieste elencate ED6M-1-LR-Y figura come Gear Box. I cataloghi pubblici indicano ED6M-1-LR-Y come scatola ingranaggi conici (miter gear box), tipo laterale a un albero, taglia 6, rapporto 1:1, disposizione 1-LR, montaggio Y (pavimento). L’esecuzione esatta segue il numero sul pezzo.",
+        "brand_faq_q4": "Quali ricambi Tsubaki vengono chiesti di frequente?",
+        "brand_faq_a4": "Riduttori e scatole ad angolo, catene a rulli, pignoni, giunti e cam clutch. Indichi il numero completo, non solo «riduttore Tsubaki» o «ED6M».",
+        "brand_faq_q5": "Basta la serie ED senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché taglia, schema alberi e montaggio differiscono per numero. Indichi il numero del pezzo fisico. Questa pagina riguarda i riduttori, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sulla cassa e, se presente, disposizione alberi e codice di montaggio. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Tsubaki è un nome di trasmissione di potenza di Tsubakimoto Chain (Giappone), comprese catene a rulli, pignoni, riduttori e la scatola ED6M-1-LR-Y, citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Tsubaki Recambios | ABCspareparts",
+        "meta_description": "Tsubaki recambios de transmisión de potencia, p. ej. caja ED6M-1-LR-Y. Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Tsubaki – recambios para transmisión de potencia",
+        "brand_intro": "Tsubaki (Tsubakimoto Chain) es un fabricante japonés de transmisión de potencia. Las fuentes públicas citan la fundación en 1917 y cadenas de rodillos, piñones, reductores/cajas de engranajes, acoplamientos y cam clutches. El recambio listado ED6M-1-LR-Y figura como Gear Box. Los catálogos públicos indican ED6M-1-LR-Y como caja de engranajes cónicos Tsubaki (miter gear box): tipo lateral de un eje, tamaño 6, relación 1:1, disposición de ejes 1-LR; Y = montaje en suelo. Esta página cubre cajas de engranajes y componentes de accionamiento, no un catálogo completo.",
+        "brand_intro_p2": "Solicite recambios de reductor y accionamiento a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "bx_about_title": "Sobre Tsubaki",
+        "bx_about_text": "<p>Tsubaki es la marca de Tsubakimoto Chain, fabricante japonés. Las fuentes públicas citan transmisión de potencia: cadenas de rodillos, piñones, reductores y cajas angulares, acoplamientos y cam clutches. La fundación se indica en 1917 (Setsuzo Tsubakimoto). El recambio exacto se identifica por el número de pieza, no por una serie supuesta. Esta página cubre cajas de engranajes, no un listado completo de stock.</p><p>Las solicitudes listadas cubren ED6M-1-LR-Y como Gear Box. Los catálogos públicos indican ED6M-1-LR-Y como miter gear box de la serie ED: tipo lateral de un eje, tamaño 6, relación 1:1, disposición 1-LR, código de montaje Y (suelo). No se usan aquí potencias de variantes próximas con otro sufijo (p. ej. -O-). El diseño exacto sigue el número de la pieza, no un tamaño supuesto.</p>",
+        "bx_products_title": "Recambios Tsubaki solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Cajas de engranajes cónicos serie ED (p. ej. ED6M-1-LR-Y, Gear Box en la descripción; en catálogos miter gear box 1:1, tamaño 6, 1-LR, montaje Y)</li><li>Cadenas de rodillos, piñones, acoplamientos y cam clutches con número completo de la documentación</li>",
+        "bx_tech_title": "Qué importa en una solicitud Tsubaki",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> tipo completo con disposición de ejes y letra de montaje (p. ej. ED6M-1-LR-Y), no solo «ED6M».</li><li><strong>Caja:</strong> relación (listado: 1:1), esquema 1-LR y montaje Y según la placa.</li><li><strong>Tamaño:</strong> tamaño 6; no confundir con ED4M o ED7M.</li><li><strong>Foto:</strong> número en la carcasa y, si existe, placa de características.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Desvío en ángulo recto en accionamientos de máquina</li><li>Accionamientos de cadena de rodillos con piñones</li><li>Uniones de eje (acoplamientos)</li><li>Rueda libre e indexación (cam clutch)</li><li>Mantenimiento de reductores y cadenas</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Disposición de ejes o tipo de montaje si se conoce</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Tsubaki a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Tsubaki en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es el código Tsubaki ED6M-1-LR-Y?",
+        "brand_faq_a3": "En las solicitudes listadas, ED6M-1-LR-Y figura como Gear Box. Los catálogos públicos indican ED6M-1-LR-Y como caja de engranajes cónicos (miter gear box), tipo lateral de un eje, tamaño 6, relación 1:1, disposición 1-LR, montaje Y (suelo). El diseño exacto sigue el número de la pieza.",
+        "brand_faq_q4": "¿Qué recambios Tsubaki se solicitan con frecuencia?",
+        "brand_faq_a4": "Reductores y cajas angulares, cadenas de rodillos, piñones, acoplamientos y cam clutches. Indique el número completo, no solo «reductor Tsubaki» o «ED6M».",
+        "brand_faq_q5": "¿Basta la serie ED sin número de pieza?",
+        "brand_faq_a5": "Suele no bastar, porque tamaño, esquema de ejes y montaje difieren según el número. Indique el número de la pieza física. Esta página cubre cajas de engranajes, no un listado completo.",
+        "brand_faq_q6": "¿Qué debe verse en las fotos?",
+        "brand_faq_a6": "El número en la carcasa y, si existe, la disposición de ejes y el código de montaje. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Tsubaki es un nombre de transmisión de potencia de Tsubakimoto Chain (Japón), incluidas cadenas de rodillos, piñones, reductores y la caja ED6M-1-LR-Y, mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Tsubaki Pièces | ABCspareparts",
+        "meta_description": "Tsubaki pièces de transmission de puissance, dont boîte d’engrenages ED6M-1-LR-Y. Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Tsubaki – pièces pour transmission de puissance",
+        "brand_intro": "Tsubaki (Tsubakimoto Chain) est un fabricant japonais de transmission de puissance. Les sources publiques citent la fondation en 1917 ainsi que chaînes à rouleaux, pignons, réducteurs/boîtes d’engrenages, accouplements et cam clutches. La pièce listée ED6M-1-LR-Y figure comme Gear Box. Les catalogues publics indiquent ED6M-1-LR-Y comme boîte d’engrenages coniques Tsubaki (miter gear box) : type latéral un arbre, taille 6, rapport 1:1, disposition d’arbres 1-LR ; Y = montage au sol. Cette page concerne réducteurs et composants d’entraînement, non un catalogue complet.",
+        "brand_intro_p2": "Demandez des pièces de réducteur et d’entraînement via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "bx_about_title": "À propos de Tsubaki",
+        "bx_about_text": "<p>Tsubaki est la marque de Tsubakimoto Chain, fabricant japonais. Les sources publiques citent la transmission de puissance : chaînes à rouleaux, pignons, réducteurs et boîtes d’angle, accouplements et cam clutches. La fondation est indiquée en 1917 (Setsuzo Tsubakimoto). La pièce exacte s’identifie par son numéro, non par une série supposée. Cette page concerne les réducteurs, non une liste de stock complète.</p><p>Les demandes listées concernent ED6M-1-LR-Y comme Gear Box. Les catalogues publics indiquent ED6M-1-LR-Y comme miter gear box de la série ED : type latéral un arbre, taille 6, rapport 1:1, disposition 1-LR, code de montage Y (sol). Les puissances de variantes proches avec un autre suffixe (ex. -O-) ne sont pas reprises ici. L’exécution exacte suit le numéro sur la pièce, non une taille supposée.</p>",
+        "bx_products_title": "Pièces Tsubaki souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Boîtes d’engrenages coniques série ED (ex. ED6M-1-LR-Y, Gear Box dans la description ; catalogues : miter gear box 1:1, taille 6, 1-LR, montage Y)</li><li>Chaînes à rouleaux, pignons, accouplements et cam clutches avec numéro complet issu de la documentation</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Tsubaki",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> type complet avec disposition d’arbres et lettre de montage (ex. ED6M-1-LR-Y), pas seulement « ED6M ».</li><li><strong>Boîte :</strong> rapport (listé : 1:1), schéma 1-LR et montage Y tels que sur la plaque.</li><li><strong>Taille :</strong> taille 6 ; ne pas confondre avec ED4M ou ED7M.</li><li><strong>Photo :</strong> numéro sur le carter et, s’il existe, plaque signalétique.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Renvoi d’angle dans les entraînements de machine</li><li>Entraînements à chaîne à rouleaux avec pignons</li><li>Liaisons d’arbre (accouplements)</li><li>Roue libre et indexage (cam clutch)</li><li>Maintenance de réducteurs et de chaînes</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Disposition d’arbres ou type de montage si connu</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Tsubaki à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez le numéro de pièce, la quantité et le contexte équipement via le formulaire. Nous examinons la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Tsubaki en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne le code Tsubaki ED6M-1-LR-Y ?",
+        "brand_faq_a3": "Dans les demandes listées, ED6M-1-LR-Y figure comme Gear Box. Les catalogues publics indiquent ED6M-1-LR-Y comme boîte d’engrenages coniques (miter gear box), type latéral un arbre, taille 6, rapport 1:1, disposition 1-LR, montage Y (sol). L’exécution exacte suit le numéro sur la pièce.",
+        "brand_faq_q4": "Quelles pièces Tsubaki sont souvent demandées ?",
+        "brand_faq_a4": "Réducteurs et boîtes d’angle, chaînes à rouleaux, pignons, accouplements et cam clutches. Indiquez le numéro complet, pas seulement « réducteur Tsubaki » ou « ED6M ».",
+        "brand_faq_q5": "La série ED suffit-elle sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car taille, schéma d’arbres et montage diffèrent selon le numéro. Indiquez le numéro de la pièce physique. Cette page concerne les réducteurs, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur le carter et, s’il existe, la disposition d’arbres et le code de montage. Des photos floues sans numéros aident peu.",
+        "bx_note": "Tsubaki est un nom de transmission de puissance de Tsubakimoto Chain (Japon), y compris chaînes à rouleaux, pignons, réducteurs et la boîte ED6M-1-LR-Y, cité uniquement pour identifier les produits. Informations issues de sources publiques et des descriptions d’article en dossier. Mise à jour : décembre 2026."
       }
     }
   },
