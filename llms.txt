@@ -22,12 +22,12 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-188 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302331 part references.
+188 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302370 part references.
 
 - [Aalborg](https://abcspareparts.eu/marche/aalborg.html): 261 1171
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
-- [Allen Bradley](https://abcspareparts.eu/marche/allen-bradley.html): 150-F43NBD, 1734-MB, 1734-OE2C, 1756-EN2T (+4 more)
+- [Allen Bradley](https://abcspareparts.eu/marche/allen-bradley.html): 150-F43NBD, 1734-AENTR, 1734-IB8, 1734-IB8S (+21 more)
 - [Alwitco](https://abcspareparts.eu/marche/alwitco.html): 2DEPFE000216
 - [Anton Paar](https://abcspareparts.eu/marche/anton-paar.html): 104453
 - [ASCON TECHNOLOGIC](https://abcspareparts.eu/marche/ascon-technologic.html): M100063
@@ -112,7 +112,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Kunpeng](https://abcspareparts.eu/marche/kunpeng.html): KP22580HA2BL-C
 - [LEG](https://abcspareparts.eu/marche/leg.html): EM1-1-1
 - [Leister](https://abcspareparts.eu/marche/leister.html): 157.879
-- [Leuze](https://abcspareparts.eu/marche/leuze.html): 53800105, 53800117, RSL410-M
+- [Leuze](https://abcspareparts.eu/marche/leuze.html): 50040097, 50104363, 50109295, 50109701 (+9 more)
 - [M&S Armaturen](https://abcspareparts.eu/marche/m-and-s-armaturen.html): 03052-2001010, 03052-2002010, 03052-2003010, 56040-0250300 (+15 more)
 - [M+S Hydraulic](https://abcspareparts.eu/marche/m-plus-s-hydraulic.html): MMS50C
 - [MAC](https://abcspareparts.eu/marche/mac.html): 26A-11-G01-BD-BKR0-1PN Mod. 8484
@@ -155,7 +155,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [RAEL](https://abcspareparts.eu/marche/rael.html): RAEL-MIA-71A-0.37kW-Ex-B3, RAEL-MIA-90L4-1.1kW-Ex-B3
 - [Rafi](https://abcspareparts.eu/marche/rafi.html): 1.69507.105/1502
 - [Renishaw](https://abcspareparts.eu/marche/renishaw.html): A-5191-0049
-- [Rexroth](https://abcspareparts.eu/marche/rexroth.html): 1PV2V5‑22/08REC‑1MC70A1, A10VSO28DFR1/31L-PPA12N, MDK041B-144-GP0-KN
+- [Rexroth](https://abcspareparts.eu/marche/rexroth.html): 1PV2V5‑22/08REC‑1MC70A1, 350LE0150-PWR10A00-V5,0-M-R5, 4WE 10 J5X/EG24N9K4/M, 4WE 6 H6X/EG24N9K4 (+10 more)
 - [RICKMEIER](https://abcspareparts.eu/marche/rickmeier.html): 466155, 466255
 - [RINALDI](https://abcspareparts.eu/marche/rinaldi.html): 031.033, 18.00.00.072, 18.01.01.030, 60.00.06205 (+2 more)
 - [Rittal](https://abcspareparts.eu/marche/rittal.html): SK 3305500
@@ -1369,13 +1369,30 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [ABB XPCSG-17BG](https://abcspareparts.eu/marche/abb.html#quote=XPCSG-17BG) — Wellrohr
 - [Alfamatic AX09 165/10](https://abcspareparts.eu/marche/alfamatic.html#quote=AX09%20165%2F10) — PNEUMO-HYDRAULIC CYLINDER
 - [Allen Bradley 150-F43NBD](https://abcspareparts.eu/marche/allen-bradley.html#quote=150-F43NBD) — Allen Bradley 150-F43NBDAllen Bradley · Drive SMC Flex Alen Bradley 150-F43NBD B · 150-F43NBD
+- [Allen Bradley 1734-AENTR](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-AENTR) — POINT I/O Ethernet adapter module, 2 Ethernet ports
+- [Allen Bradley 1734-IB8](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-IB8) — POINT I/O 8-channel sinking digital input module
+- [Allen Bradley 1734-IB8S](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-IB8S) — POINT I/O 8-channel safety digital input module
+- [Allen Bradley 1734-IE8C](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-IE8C) — POINT I/O 8-channel high-density analog current input module
+- [Allen Bradley 1734-IR2](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-IR2) — POINT I/O 2-channel RTD input module
+- [Allen Bradley 1734-IT2I](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-IT2I) — POINT I/O 2-channel thermocouple input module
 - [Allen Bradley 1734-MB](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-MB) — Allen Bradley 1734-MBAllen Bradley · Teminal Base Point I/O Allen Br 1734-MB · 1734-MB
+- [Allen Bradley 1734-OB8](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-OB8) — POINT I/O 8-channel digital output module
+- [Allen Bradley 1734-OB8S](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-OB8S) — POINT I/O 8-channel safety digital output module
 - [Allen Bradley 1734-OE2C](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-OE2C) — Allen Bradley 1734-OE2CAllen Bradley · Analogue Output 4-2mA Allen B 1734-OE2C · 1734-OE2C
+- [Allen Bradley 1734-OE4C](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-OE4C) — POINT I/O 4-channel analog current output module
+- [Allen Bradley 1734-TBCJC](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-TBCJC) — POINT I/O terminal base with cold-junction compensation (CJC)
+- [Allen Bradley 1734-TOP](https://abcspareparts.eu/marche/allen-bradley.html#quote=1734-TOP) — POINT I/O terminal base with screw clamp, 8 terminations
 - [Allen Bradley 1756-EN2T](https://abcspareparts.eu/marche/allen-bradley.html#quote=1756-EN2T) — Allen Bradley 1756-EN2TAllen Bradley · Module Bridge Ethernet I/PAB 1756-EN2T/C · 1756-EN2T
+- [Allen Bradley 1783-US16T](https://abcspareparts.eu/marche/allen-bradley.html#quote=1783-US16T) — Stratix 2000 16-port unmanaged switch
+- [Allen Bradley 1783-US8T](https://abcspareparts.eu/marche/allen-bradley.html#quote=1783-US8T) — Stratix 2000 8T-port unmanaged switch
 - [Allen Bradley 1794-IB16](https://abcspareparts.eu/marche/allen-bradley.html#quote=1794-IB16) — Allen Bradley 1794-IB16Allen Bradley · Flex 16 Point Digital Input Module · 1794-IB16
 - [Allen Bradley 20AC030A0AYNANC0](https://abcspareparts.eu/marche/allen-bradley.html#quote=20AC030A0AYNANC0) — Allen Bradley 20AC030A0AYNANC0Allen Bradley · PowerFlex 70 AC Drive 30 A at 15 kW 20A · 20AC030A0AYNANC0
 - [Allen Bradley 25B-D4P0N104](https://abcspareparts.eu/marche/allen-bradley.html#quote=25B-D4P0N104) — Allen Bradley 25B-D4P0N104Allen Bradley · Drive Frequency 1.5KW Powerflex 525 · 25B-D4P0N104
+- [Allen Bradley 2711P-T12W22D9P](https://abcspareparts.eu/marche/allen-bradley.html#quote=2711P-T12W22D9P) — PanelView Plus 7 graphic terminal
 - [Allen Bradley 2711P-T6C20D8](https://abcspareparts.eu/marche/allen-bradley.html#quote=2711P-T6C20D8) — Allen Bradley 2711P-T6C20D8Allen Bradley · Panel View 600 Color Allen 2711P-T6C20D8 · 2711P-T6C20D8
+- [Allen Bradley 5069-L320ERMS3](https://abcspareparts.eu/marche/allen-bradley.html#quote=5069-L320ERMS3) — Compact GuardLogix SIL3 2.0/1.0M Motion
+- [Allen Bradley 5069-L320ERS2](https://abcspareparts.eu/marche/allen-bradley.html#quote=5069-L320ERS2) — PLC CPU unit, 1 MB memory, dual Ethernet ports, USB
+- [Allen Bradley 5069-RTB64-SCREW](https://abcspareparts.eu/marche/allen-bradley.html#quote=5069-RTB64-SCREW) — Compact 5000 screw RTB
 - [Alwitco 2DEPFE000216](https://abcspareparts.eu/marche/alwitco.html#quote=2DEPFE000216) — 216 PFD - FILTERNDE ELEMENT
 - [Anton Paar 104453](https://abcspareparts.eu/marche/anton-paar.html#quote=104453) — Schraubkappe HVT (montiert)
 - [ASCON TECHNOLOGIC M100063](https://abcspareparts.eu/marche/ascon-technologic.html#quote=M100063) — Steuerungsplatine
@@ -1644,8 +1661,18 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Kunpeng KP22580HA2BL-C](https://abcspareparts.eu/marche/kunpeng.html#quote=KP22580HA2BL-C) — Hochleistungs-Axiallüfter für industrielle Anwendungen.Technische Daten:Spannung: 220V AC (50/60Hz)Leistung: 42W / 52WN…
 - [LEG EM1-1-1](https://abcspareparts.eu/marche/leg.html#quote=EM1-1-1) — Effektivwertmesser mit Grenzwertschalter 1w,Versorgung 24VDCEingang: 0...10VACAusgang: 0...10VDCStat. commodity no.: 85…
 - [Leister 157.879](https://abcspareparts.eu/marche/leister.html#quote=157.879) — Saum- und Kederführung für schwere Materialien
+- [Leuze 50040097](https://abcspareparts.eu/marche/leuze.html#quote=50040097) — 5-pin A-coded M12 female connector
+- [Leuze 50104363](https://abcspareparts.eu/marche/leuze.html#quote=50104363) — Reflective tape, 749 x 914 mm-S
+- [Leuze 50109295](https://abcspareparts.eu/marche/leuze.html#quote=50109295) — Optical distance sensor, 10 m
+- [Leuze 50109701](https://abcspareparts.eu/marche/leuze.html#quote=50109701) — Inductive switch M18
+- [Leuze 50112155](https://abcspareparts.eu/marche/leuze.html#quote=50112155) — Connector for AMS358
+- [Leuze 50113726](https://abcspareparts.eu/marche/leuze.html#quote=50113726) — Optical distance sensor
+- [Leuze 50130652](https://abcspareparts.eu/marche/leuze.html#quote=50130652) — Sensor connection cable M12, 4-pin, 5 m
+- [Leuze 50132079](https://abcspareparts.eu/marche/leuze.html#quote=50132079) — 5-pin M12 female connection cable
+- [Leuze 50133521](https://abcspareparts.eu/marche/leuze.html#quote=50133521) — Inductive switch, 40 mm
 - [Leuze 53800105](https://abcspareparts.eu/parts/leuze/53800105.html) — RSL410-M Laserscanner
 - [Leuze 53800117](https://abcspareparts.eu/parts/leuze/53800117.html) — Connection unit
+- [Leuze PRK46C/4P-M12](https://abcspareparts.eu/marche/leuze.html#quote=PRK46C%2F4P-M12) — Reflective photoelectric sensor
 - [Leuze RSL410-M](https://abcspareparts.eu/parts/leuze/rsl410-m.html)
 - [M&S Armaturen 03052-2001010](https://abcspareparts.eu/marche/m-and-s-armaturen.html#quote=03052-2001010) — M&S Armaturen 03052-2001010
 - [M&S Armaturen 03052-2002010](https://abcspareparts.eu/marche/m-and-s-armaturen.html#quote=03052-2002010) — M&S Armaturen 03052-2002010
@@ -1866,8 +1893,19 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Rafi 1.69507.105/1502](https://abcspareparts.eu/marche/rafi.html#quote=1.69507.105%2F1502) — INDICATOR, BRAND RAFI, 24V, GREEN
 - [Renishaw A-5191-0049](https://abcspareparts.eu/parts/renishaw/a-5191-0049.html) — OMI-2 - optical machine interface
 - [Rexroth 1PV2V5‑22/08REC‑1MC70A1](https://abcspareparts.eu/marche/rexroth.html#quote=1PV2V5%E2%80%9122%2F08REC%E2%80%911MC70A1) — Pump
+- [Rexroth 350LE0150-PWR10A00-V5,0-M-R5](https://abcspareparts.eu/marche/rexroth.html#quote=350LE0150-PWR10A00-V5%2C0-M-R5) — Pressure filter
+- [Rexroth 4WE 10 J5X/EG24N9K4/M](https://abcspareparts.eu/marche/rexroth.html#quote=4WE%2010%20J5X%2FEG24N9K4%2FM) — Directional control valve
+- [Rexroth 4WE 6 H6X/EG24N9K4](https://abcspareparts.eu/marche/rexroth.html#quote=4WE%206%20H6X%2FEG24N9K4) — Directional control valve
+- [Rexroth 4WRKE16W000L-3X/6EG24K31/A1M-909](https://abcspareparts.eu/marche/rexroth.html#quote=4WRKE16W000L-3X%2F6EG24K31%2FA1M-909) — Proportional directional control valve
 - [Rexroth A10VSO28DFR1/31L-PPA12N](https://abcspareparts.eu/parts/rexroth/a10vso28dfr1-31l-ppa12n.html)
+- [Rexroth ABZMS-41-1X](https://abcspareparts.eu/marche/rexroth.html#quote=ABZMS-41-1X) — Floating level switch
+- [Rexroth AZPG-22-036RDC15MB](https://abcspareparts.eu/marche/rexroth.html#quote=AZPG-22-036RDC15MB) — Gear pump
+- [Rexroth DB 20 K1-1X/350XY](https://abcspareparts.eu/marche/rexroth.html#quote=DB%2020%20K1-1X%2F350XY) — Pressure safety valve
+- [Rexroth DBDS 20 K1X/315](https://abcspareparts.eu/marche/rexroth.html#quote=DBDS%2020%20K1X%2F315) — Pressure relief valve
+- [Rexroth DBDS 6 K1X/315](https://abcspareparts.eu/marche/rexroth.html#quote=DBDS%206%20K1X%2F315) — Pressure relief valve
+- [Rexroth HM 20-2X/400-C-K35-N](https://abcspareparts.eu/marche/rexroth.html#quote=HM%2020-2X%2F400-C-K35-N) — Pressure transmitter
 - [Rexroth MDK041B-144-GP0-KN](https://abcspareparts.eu/marche/rexroth.html#quote=MDK041B-144-GP0-KN) — Servoantrieb
+- [Rexroth WE-1SP-M12X1](https://abcspareparts.eu/marche/rexroth.html#quote=WE-1SP-M12X1) — Filter clogging switch
 - [RICKMEIER 466155](https://abcspareparts.eu/marche/rickmeier.html#quote=466155) — Spare set R65/400...630 FL-Z-FKM-P10Net weight: 0,60 kg / pc.customs tariff code: 84139100
 - [RICKMEIER 466255](https://abcspareparts.eu/marche/rickmeier.html#quote=466255) — Set of gearshafts R65/500 ZNet weight: 13,10 kg / pc.customs tariff code: 84139100
 - [RINALDI 031.033](https://abcspareparts.eu/marche/rinaldi.html#quote=031.033)
@@ -2054,6 +2092,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Siemens 6SL3055-0AA00-5CA2 (NEW)](https://abcspareparts.eu/parts/siemens/6sl3055-0aa00-5ca2-new.html) — Sensor Module
 - [Siemens 6SL3210-1PE34-8AL0](https://abcspareparts.eu/parts/siemens/6sl3210-1pe34-8al0.html) — SINAMICS G120/S120 POWER MODULE PM240-2 FSG C2 WITH BUILT IN BRAKING CHOPPER 3AC380-480V+10/-10% 47-63Hz OUTPUT HIGH OV…
 - [Siemens 6SL51201UE230SC1](https://abcspareparts.eu/marche/siemens.html#quote=6SL51201UE230SC1) — SINAMICS S220 Motor Module
+- [Siemens 7MF0340-1DM01-5AF2-Z A00+B11+E01+H01](https://abcspareparts.eu/marche/siemens.html#quote=7MF0340-1DM01-5AF2-Z%20A00%2BB11%2BE01%2BH01) — Furnace pressure transmitter, 4–20 mA
 - [Siemens 7MH7114 - 1BA10](https://abcspareparts.eu/marche/siemens.html#quote=7MH7114%20-%201BA10) — Sensing Plate
 - [Siemens 7MH7114-1AA10](https://abcspareparts.eu/marche/siemens.html#quote=7MH7114-1AA10) — Sensing Plate
 - [Siemens S54310-F18-A1](https://abcspareparts.eu/marche/siemens.html#quote=S54310-F18-A1) — Smoke Detector

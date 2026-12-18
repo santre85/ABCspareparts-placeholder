@@ -1,6 +1,6 @@
 {
-  "source": "ORDINI_ARTICOLI_MARCHE.txt + OFFERTE_ARTICOLI_MARCHE.txt + listini/ + erp-items.json (hydac) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (hydac) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (radio-energie) + erp-items.json (kolbus) + erp-items.json (mulag) + erp-items.json (tld) + erp-items.json (sigloch) + erp-items.json (mst) + erp-items.json (fisher) + erp-items.json (phoenix-contact) + erp-items.json (siemens) + erp-items.json (tld) + erp-items.json (mulag) + erp-items.json (omec) + erp-items.json (siemens) + erp-items.json (phoenix-contact) + erp-items.json (viqua) + erp-items.json (pitco) + erp-items.json (m-and-s-armaturen) + erp-items.json (measurex) + erp-items.json (powasert) + erp-items.json (zetkama) + erp-items.json (parker) + erp-items.json (keystone) + erp-items.json (bosch-rexroth) + erp-items.json (woodward) + erp-items.json (kfm) + erp-items.json (caterpillar) + erp-items.json (nivus) + erp-items.json (siemens) + erp-items.json (woodward) + erp-items.json (novexx) + erp-items.json (fasco) + erp-items.json (smc) + erp-items.json (ascon-technologic) + erp-items.json (rickmeier) + erp-items.json (novexx) + erp-items.json (imi-norgren) + erp-items.json (biesse) + erp-items.json (powasert) + erp-items.json (meteor) + erp-items.json (sulzer) + erp-items.json (kockum-sonics) + erp-items.json (ebro) + erp-items.json (sauro) + erp-items.json (ice) + erp-items.json (zanardo) + erp-items.json (manitou) + erp-items.json (siemens) + erp-items.json (benz-hilgers) + erp-items.json (mac) + erp-items.json (versalift) + erp-items.json (m-and-s-armaturen) + erp-items.json (elumatec) + erp-items.json (imi-norgren) + erp-items.json (rinaldi) + erp-items.json (imi-norgren) + erp-items.json (siemens) + erp-items.json (deutz) + erp-items.json (atlas-filtri) + erp-items.json (sick) + erp-items.json (baumer) + erp-items.json (telemecanique) + erp-items.json (schmersal) + erp-items.json (handtmann) + erp-items.json (haberle) + erp-items.json (woodward) + erp-items.json (mtu) + erp-items.json (imi-norgren) + erp-items.json (westlock) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (deckel-maho) + erp-items.json (minimax) + erp-items.json (mtu) + erp-items.json (ter) + erp-items.json (viqua) + erp-items.json (ndw) + erp-items.json (ndw) + erp-items.json (berghof) + erp-items.json (handtmann) + erp-items.json (siemens) + erp-items.json (schneider-electric) + erp-items.json (schleuniger) + erp-items.json (kennametal) + erp-items.json (qualitrol) + erp-items.json (atr) + erp-items.json (norgren) + erp-items.json (dungs) + erp-items.json (kacon) + erp-items.json (oilquick) + erp-items.json (cembre) + erp-items.json (pepperl-plus-fuchs) + erp-items.json (leister) + erp-items.json (eaton) + erp-items.json (sandvik) + erp-items.json (siemens) + erp-items.json (mauser) + erp-items.json (m-and-s-armaturen) + erp-items.json (skf) + erp-items.json (bosch-rexroth) + erp-items.json (mueller-co-ax) + erp-items.json (jcb) + erp-items.json (aalborg) + erp-items.json (tokheim) + erp-items.json (tsubaki) + erp-items.json (deutz) + erp-items.json (abb)",
-  "generated": "2026-12-16",
+  "source": "ORDINI_ARTICOLI_MARCHE.txt + OFFERTE_ARTICOLI_MARCHE.txt + listini/ + erp-items.json (hydac) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (all matched brands) + erp-items.json (hydac) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (radio-energie) + erp-items.json (kolbus) + erp-items.json (mulag) + erp-items.json (tld) + erp-items.json (sigloch) + erp-items.json (mst) + erp-items.json (fisher) + erp-items.json (phoenix-contact) + erp-items.json (siemens) + erp-items.json (tld) + erp-items.json (mulag) + erp-items.json (omec) + erp-items.json (siemens) + erp-items.json (phoenix-contact) + erp-items.json (viqua) + erp-items.json (pitco) + erp-items.json (m-and-s-armaturen) + erp-items.json (measurex) + erp-items.json (powasert) + erp-items.json (zetkama) + erp-items.json (parker) + erp-items.json (keystone) + erp-items.json (bosch-rexroth) + erp-items.json (woodward) + erp-items.json (kfm) + erp-items.json (caterpillar) + erp-items.json (nivus) + erp-items.json (siemens) + erp-items.json (woodward) + erp-items.json (novexx) + erp-items.json (fasco) + erp-items.json (smc) + erp-items.json (ascon-technologic) + erp-items.json (rickmeier) + erp-items.json (novexx) + erp-items.json (imi-norgren) + erp-items.json (biesse) + erp-items.json (powasert) + erp-items.json (meteor) + erp-items.json (sulzer) + erp-items.json (kockum-sonics) + erp-items.json (ebro) + erp-items.json (sauro) + erp-items.json (ice) + erp-items.json (zanardo) + erp-items.json (manitou) + erp-items.json (siemens) + erp-items.json (benz-hilgers) + erp-items.json (mac) + erp-items.json (versalift) + erp-items.json (m-and-s-armaturen) + erp-items.json (elumatec) + erp-items.json (imi-norgren) + erp-items.json (rinaldi) + erp-items.json (imi-norgren) + erp-items.json (siemens) + erp-items.json (deutz) + erp-items.json (atlas-filtri) + erp-items.json (sick) + erp-items.json (baumer) + erp-items.json (telemecanique) + erp-items.json (schmersal) + erp-items.json (handtmann) + erp-items.json (haberle) + erp-items.json (woodward) + erp-items.json (mtu) + erp-items.json (imi-norgren) + erp-items.json (westlock) + erp-items.json (mtu) + erp-items.json (siemens) + erp-items.json (deckel-maho) + erp-items.json (minimax) + erp-items.json (mtu) + erp-items.json (ter) + erp-items.json (viqua) + erp-items.json (ndw) + erp-items.json (ndw) + erp-items.json (berghof) + erp-items.json (handtmann) + erp-items.json (siemens) + erp-items.json (schneider-electric) + erp-items.json (schleuniger) + erp-items.json (kennametal) + erp-items.json (qualitrol) + erp-items.json (atr) + erp-items.json (norgren) + erp-items.json (dungs) + erp-items.json (kacon) + erp-items.json (oilquick) + erp-items.json (cembre) + erp-items.json (pepperl-plus-fuchs) + erp-items.json (leister) + erp-items.json (eaton) + erp-items.json (sandvik) + erp-items.json (siemens) + erp-items.json (mauser) + erp-items.json (m-and-s-armaturen) + erp-items.json (skf) + erp-items.json (bosch-rexroth) + erp-items.json (mueller-co-ax) + erp-items.json (jcb) + erp-items.json (aalborg) + erp-items.json (tokheim) + erp-items.json (tsubaki) + erp-items.json (deutz) + erp-items.json (abb) + erp-items.json (allen-bradley) + erp-items.json (leuze) + erp-items.json (rexroth) + erp-items.json (siemens)",
+  "generated": "2026-12-18",
   "listini_files": 301648,
   "brands": [
     {
@@ -100,16 +100,68 @@
           "description": "Allen Bradley 150-F43NBDAllen Bradley · Drive SMC Flex Alen Bradley 150-F43NBD B · 150-F43NBD"
         },
         {
+          "part_number": "1734-AENTR",
+          "description": "POINT I/O Ethernet adapter module, 2 Ethernet ports"
+        },
+        {
+          "part_number": "1734-IB8",
+          "description": "POINT I/O 8-channel sinking digital input module"
+        },
+        {
+          "part_number": "1734-IB8S",
+          "description": "POINT I/O 8-channel safety digital input module"
+        },
+        {
+          "part_number": "1734-IE8C",
+          "description": "POINT I/O 8-channel high-density analog current input module"
+        },
+        {
+          "part_number": "1734-IR2",
+          "description": "POINT I/O 2-channel RTD input module"
+        },
+        {
+          "part_number": "1734-IT2I",
+          "description": "POINT I/O 2-channel thermocouple input module"
+        },
+        {
           "part_number": "1734-MB",
           "description": "Allen Bradley 1734-MBAllen Bradley · Teminal Base Point I/O Allen Br 1734-MB · 1734-MB"
+        },
+        {
+          "part_number": "1734-OB8",
+          "description": "POINT I/O 8-channel digital output module"
+        },
+        {
+          "part_number": "1734-OB8S",
+          "description": "POINT I/O 8-channel safety digital output module"
         },
         {
           "part_number": "1734-OE2C",
           "description": "Allen Bradley 1734-OE2CAllen Bradley · Analogue Output 4-2mA Allen B 1734-OE2C · 1734-OE2C"
         },
         {
+          "part_number": "1734-OE4C",
+          "description": "POINT I/O 4-channel analog current output module"
+        },
+        {
+          "part_number": "1734-TBCJC",
+          "description": "POINT I/O terminal base with cold-junction compensation (CJC)"
+        },
+        {
+          "part_number": "1734-TOP",
+          "description": "POINT I/O terminal base with screw clamp, 8 terminations"
+        },
+        {
           "part_number": "1756-EN2T",
           "description": "Allen Bradley 1756-EN2TAllen Bradley · Module Bridge Ethernet I/PAB 1756-EN2T/C · 1756-EN2T"
+        },
+        {
+          "part_number": "1783-US16T",
+          "description": "Stratix 2000 16-port unmanaged switch"
+        },
+        {
+          "part_number": "1783-US8T",
+          "description": "Stratix 2000 8T-port unmanaged switch"
         },
         {
           "part_number": "1794-IB16",
@@ -124,8 +176,24 @@
           "description": "Allen Bradley 25B-D4P0N104Allen Bradley · Drive Frequency 1.5KW Powerflex 525 · 25B-D4P0N104"
         },
         {
+          "part_number": "2711P-T12W22D9P",
+          "description": "PanelView Plus 7 graphic terminal"
+        },
+        {
           "part_number": "2711P-T6C20D8",
           "description": "Allen Bradley 2711P-T6C20D8Allen Bradley · Panel View 600 Color Allen 2711P-T6C20D8 · 2711P-T6C20D8"
+        },
+        {
+          "part_number": "5069-L320ERMS3",
+          "description": "Compact GuardLogix SIL3 2.0/1.0M Motion"
+        },
+        {
+          "part_number": "5069-L320ERS2",
+          "description": "PLC CPU unit, 1 MB memory, dual Ethernet ports, USB"
+        },
+        {
+          "part_number": "5069-RTB64-SCREW",
+          "description": "Compact 5000 screw RTB"
         }
       ]
     },
@@ -1653,12 +1721,52 @@
       "brand_slug": "leuze",
       "parts": [
         {
+          "part_number": "50040097",
+          "description": "5-pin A-coded M12 female connector"
+        },
+        {
+          "part_number": "50104363",
+          "description": "Reflective tape, 749 x 914 mm-S"
+        },
+        {
+          "part_number": "50109295",
+          "description": "Optical distance sensor, 10 m"
+        },
+        {
+          "part_number": "50109701",
+          "description": "Inductive switch M18"
+        },
+        {
+          "part_number": "50112155",
+          "description": "Connector for AMS358"
+        },
+        {
+          "part_number": "50113726",
+          "description": "Optical distance sensor"
+        },
+        {
+          "part_number": "50130652",
+          "description": "Sensor connection cable M12, 4-pin, 5 m"
+        },
+        {
+          "part_number": "50132079",
+          "description": "5-pin M12 female connection cable"
+        },
+        {
+          "part_number": "50133521",
+          "description": "Inductive switch, 40 mm"
+        },
+        {
           "part_number": "53800105",
           "description": "RSL410-M Laserscanner"
         },
         {
           "part_number": "53800117",
           "description": "Connection unit"
+        },
+        {
+          "part_number": "PRK46C/4P-M12",
+          "description": "Reflective photoelectric sensor"
         },
         {
           "part_number": "RSL410-M",
@@ -2803,13 +2911,57 @@
           "description": "Pump"
         },
         {
+          "part_number": "350LE0150-PWR10A00-V5,0-M-R5",
+          "description": "Pressure filter"
+        },
+        {
+          "part_number": "4WE 10 J5X/EG24N9K4/M",
+          "description": "Directional control valve"
+        },
+        {
+          "part_number": "4WE 6 H6X/EG24N9K4",
+          "description": "Directional control valve"
+        },
+        {
+          "part_number": "4WRKE16W000L-3X/6EG24K31/A1M-909",
+          "description": "Proportional directional control valve"
+        },
+        {
           "part_number": "A10VSO28DFR1/31L-PPA12N",
           "description": "A10VSO28DFR1/31L-PPA12N",
           "case_slug": "rexroth-pump-a10vso28dfr1-ppa12n"
         },
         {
+          "part_number": "ABZMS-41-1X",
+          "description": "Floating level switch"
+        },
+        {
+          "part_number": "AZPG-22-036RDC15MB",
+          "description": "Gear pump"
+        },
+        {
+          "part_number": "DB 20 K1-1X/350XY",
+          "description": "Pressure safety valve"
+        },
+        {
+          "part_number": "DBDS 20 K1X/315",
+          "description": "Pressure relief valve"
+        },
+        {
+          "part_number": "DBDS 6 K1X/315",
+          "description": "Pressure relief valve"
+        },
+        {
+          "part_number": "HM 20-2X/400-C-K35-N",
+          "description": "Pressure transmitter"
+        },
+        {
           "part_number": "MDK041B-144-GP0-KN",
           "description": "Servoantrieb"
+        },
+        {
+          "part_number": "WE-1SP-M12X1",
+          "description": "Filter clogging switch"
         }
       ]
     },
@@ -3451,6 +3603,10 @@
         {
           "part_number": "6SL51201UE230SC1",
           "description": "SINAMICS S220 Motor Module"
+        },
+        {
+          "part_number": "7MF0340-1DM01-5AF2-Z A00+B11+E01+H01",
+          "description": "Furnace pressure transmitter, 4–20 mA"
         },
         {
           "part_number": "7MH7114 - 1BA10",
