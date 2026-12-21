@@ -46009,5 +46009,326 @@
         "coax_note": "Müller co-ax est un nom de vannes coaxiales (Allemagne), dont MK 10 / 70002 et 70375, cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
       }
     }
+  },
+  "pentair": {
+    "intro": "",
+    "products": [],
+    "applications": [],
+    "faq": [],
+    "related_slugs": [
+      "nocchi",
+      "grundfos",
+      "atlas-filtri",
+      "viqua",
+      "ksb",
+      "wilo"
+    ],
+    "related_labels": {
+      "nocchi": "Nocchi",
+      "grundfos": "Grundfos",
+      "atlas-filtri": "Atlas Filtri",
+      "viqua": "Viqua",
+      "ksb": "KSB",
+      "wilo": "Wilo"
+    },
+    "faq_after": [
+      {
+        "q": "brand_faq_q4",
+        "a": "brand_faq_a4"
+      },
+      {
+        "q": "brand_faq_q5",
+        "a": "brand_faq_a5"
+      },
+      {
+        "q": "brand_faq_q6",
+        "a": "brand_faq_a6"
+      }
+    ],
+    "faq_note_key": "bx_note",
+    "blocks": [
+      {
+        "type": "info",
+        "id": "ueber-marke",
+        "headingId": "ueber-marke-h",
+        "className": "brand-info",
+        "titleKey": "bx_about_title",
+        "bodyKey": "bx_about_text"
+      },
+      {
+        "type": "info",
+        "id": "produkte",
+        "headingId": "produkte-h",
+        "className": "brand-info",
+        "titleKey": "bx_products_title",
+        "introKey": "bx_products_intro",
+        "listKey": "bx_products_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "info",
+        "id": "technik",
+        "headingId": "technik-h",
+        "className": "brand-info",
+        "titleKey": "bx_tech_title",
+        "listKey": "bx_tech_list",
+        "listClass": "brand-list"
+      },
+      {
+        "type": "grid",
+        "className": "brand-info-grid",
+        "items": [
+          {
+            "type": "info",
+            "id": "anwendungen",
+            "headingId": "anwendungen-h",
+            "className": "brand-info",
+            "titleKey": "bx_apps_title",
+            "listKey": "bx_apps_list",
+            "listClass": "brand-list brand-list-compact"
+          },
+          {
+            "type": "info",
+            "id": "anfrage",
+            "headingId": "anfrage-h",
+            "className": "brand-info brand-info-accent",
+            "titleKey": "bx_request_title",
+            "listKey": "bx_request_list",
+            "listClass": "brand-list brand-list-check"
+          }
+        ]
+      }
+    ],
+    "schema": {
+      "name_from": "meta_title",
+      "date_modified": true,
+      "about": {
+        "@id": "https://abcspareparts.eu/marche/pentair.html#brand"
+      },
+      "mentions": {
+        "@id": "https://abcspareparts.eu/marche/pentair.html#manufacturer"
+      },
+      "extra": [
+        {
+          "@type": "Brand",
+          "@id": "https://abcspareparts.eu/marche/pentair.html#brand",
+          "name": "Pentair",
+          "alternateName": [
+            "Pentair Water",
+            "Nocchi",
+            "Sta-Rite"
+          ]
+        },
+        {
+          "@type": "Organization",
+          "@id": "https://abcspareparts.eu/marche/pentair.html#manufacturer",
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/pentair.html#brand"
+          },
+          "name": "Pentair",
+          "foundingDate": "1966"
+        },
+        {
+          "@type": "Service",
+          "@id": "https://abcspareparts.eu/marche/pentair.html#service",
+          "name": "Beschaffung von Pentair Ersatzteilen",
+          "serviceType": "MRO-Ersatzteilbeschaffung",
+          "provider": {
+            "@id": "https://abcspareparts.eu/#organization"
+          },
+          "brand": {
+            "@id": "https://abcspareparts.eu/marche/pentair.html#brand"
+          },
+          "areaServed": {
+            "@type": "Place",
+            "name": "Europa"
+          },
+          "hasOfferCatalog": {
+            "@type": "OfferCatalog",
+            "name": "Pentair Wassertechnik und Transferpumpen",
+            "itemListElement": [
+              {
+                "@type": "OfferCatalog",
+                "name": "Selbstansaugende Diesel-Transferpumpen (PGA 60-40 M / N6232130)"
+              },
+              {
+                "@type": "OfferCatalog",
+                "name": "Industrie- und Transferpumpen (Pentair Water, Nocchi, Sta-Rite)"
+              },
+              {
+                "@type": "OfferCatalog",
+                "name": "Wasseraufbereitung und Filtration"
+              },
+              {
+                "@type": "OfferCatalog",
+                "name": "Fluid Handling"
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "i18n": {
+      "de": {
+        "meta_title": "Pentair Ersatzteile | ABCspareparts",
+        "meta_description": "Pentair Ersatzteile für Wassertechnik und Transferpumpen, u. a. PGA 60-40 M (N6232130). Teilenummer senden – Anfrage oft in 24 Stunden.",
+        "brand_h1": "Pentair – Wassertechnik, Filtration und Transferpumpen",
+        "brand_intro": "Pentair ist ein US-amerikanischer Hersteller für Wassertechnik. Öffentliche Angaben nennen die Gründung 1966 sowie Wasseraufbereitung, Filtration, Fluid Handling und Industrie- sowie Transferpumpen, einschließlich der Linien Pentair Water, Nocchi und Sta-Rite. Das gelistete Teil PGA 60-40 M ist als Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130 geführt. Diese Seite betrifft Transferpumpen und Wassertechnik-Teile, nicht eine vollständige Produktliste.",
+        "brand_intro_p2": "Pumpen, Filter und Fluid-Handling-Teile über ABCspareparts anfragen: Nummer vom Teil angeben, Angebot oft in 24 Stunden, Lieferung in Europa.",
+        "related_intro": "Weitere Marken für Pumpen, Wasseraufbereitung und Filtration:",
+        "bx_about_title": "Über Pentair",
+        "bx_about_text": "<p>Pentair ist ein US-amerikanischer Hersteller. Öffentliche Quellen nennen Wasseraufbereitung, Filtration, Fluid Handling sowie Industrie- und Transferpumpen. Die Gründung wird mit 1966 angegeben; der Name verbindet laut öffentlichen Angaben die fünf Gründer (penta) mit den damals geplanten Luftprodukten (air). Später lag der Schwerpunkt auf Wassertechnik. 2004 übernahm Pentair Wicor Industries, einschließlich der Marke Sta-Rite (Pumpen und Filter). Sta-Rite wird öffentlich mit der Gründung 1934 (USA) geführt. Nocchi ist ein italienischer Pumpenhersteller (Gründung öffentlich 1977); Sta-Rite übernahm Nocchi 1992. 2018 trennte Pentair das Elektrotechnik-Geschäft (nVent) ab und blieb als Wassertechnik-Unternehmen. Öffentliche Angaben nennen, dass Frischwasserpumpen der Marke Nocchi ab 1. Oktober 2018 in Europa unter Sta-Rite geführt wurden. Die genaue Ersatzteilausführung ergibt sich aus der Teilenummer, nicht aus einer angenommenen Baureihe. Diese Seite betrifft Transferpumpen und Wassertechnik-Teile, nicht das gesamte Sortiment als Lagerliste.</p><p>Gelistete Anfragen betreffen PGA 60-40 M als Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. Öffentliche Produktdaten zur Reihe PGA beschreiben selbstansaugende Flüssigkeitsringpumpen für Dieseltransfer: Gehäuse aus Gusseisen, Messinglaufrad, Gleitringdichtung Graphit/Keramik, max. Medientemperatur 50 °C, empfohlene Saughöhe 5 m mit Fußventil, max. Betriebsdruck 6 bar, Drehzahl 2850 min⁻¹. Öffentliche Kataloge führen N6232130 als PGA 60-40 M (einphasig) und N6232140 als PGA 60-40 T (dreiphasig). Förderstrom, Förderhöhe, Anschlussweite und Motorleistung differieren in öffentlichen Listen; sie werden hier nicht als feststehende Werte übernommen. Die genaue Ausführung folgt der Nummer am Teil.</p>",
+        "bx_products_title": "Pentair-Teile, nach denen häufig gefragt wird",
+        "bx_products_intro": "Typische Anfragen betreffen:",
+        "bx_products_list": "<li>Selbstansaugende Diesel-Transferpumpen der Reihe PGA (gelistet: PGA 60-40 M, P/N N6232130, Nocchi / Pentair Water (Sta-Rite); in der Artikelbeschreibung Self-priming electric diesel transfer pump for diesel and other light hydrocarbons)</li><li>Weitere Industrie- und Transferpumpen der Linien Pentair Water, Nocchi und Sta-Rite mit vollständiger Nummer aus der Dokumentation</li><li>Teile für Wasseraufbereitung, Filtration und Fluid Handling, wenn die Nummer bekannt ist</li>",
+        "bx_tech_title": "Worauf es bei Pentair-Anfragen ankommt",
+        "bx_tech_list": "<li><strong>Teilenummer:</strong> vollständige Nummer vom Typenschild oder aus der Stückliste (z. B. PGA 60-40 M und P/N N6232130), nicht nur „Pentair-Pumpe“ oder „PGA“.</li><li><strong>Ausführung:</strong> M (in öffentlichen Katalogen einphasig) nicht mit T (dreiphasig, öffentlich N6232140) tauschen.</li><li><strong>Medium:</strong> gelistet für Diesel und andere leichte Kohlenwasserstoffe; nicht als Wasserpumpe annehmen.</li><li><strong>Foto:</strong> Nummer am Teil und, falls vorhanden, Typenschild der Pumpe.</li>",
+        "bx_apps_title": "Typische Einsatzbereiche",
+        "bx_apps_list": "<li>Dieseltransfer und Abgabegruppen</li><li>Landwirtschaftliche und leichte industrielle Umfüllung</li><li>Wasseraufbereitung, Filtration und Fluid Handling</li><li>Instandhaltung von Industrie- und Transferpumpen</li>",
+        "bx_request_title": "Diese Angaben beschleunigen Ihre Anfrage",
+        "bx_request_list": "<li>Vollständige Teilenummer (ein Foto hilft)</li><li>Modellcode oder P/N (z. B. N6232130), falls angegeben</li><li>Menge und gewünschter Liefertermin</li><li>Anfrage ausschließlich über ABCspareparts</li>",
+        "brand_faq_q1": "Wie frage ich Pentair-Ersatzteile bei ABCspareparts an?",
+        "brand_faq_a1": "Senden Sie die Teilenummer, Menge und den Anlagenkontext über das Formular. Wir prüfen die Anfrage unverbindlich.",
+        "brand_faq_q2": "Liefert ABCspareparts Pentair-Teile in Europa?",
+        "brand_faq_a2": "Ja. Lieferweg und Frist hängen vom Teil und vom Zielort ab. Details klären wir nach Ihrer Anfrage.",
+        "brand_faq_q3": "Wofür steht PGA 60-40 M bzw. N6232130?",
+        "brand_faq_a3": "In den gelisteten Anfragen ist PGA 60-40 M als Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130 geführt. Öffentliche Kataloge nennen N6232130 als PGA 60-40 M (einphasig). Die Reihe PGA wird öffentlich als selbstansaugende Pumpe für Dieseltransfer beschrieben. Die genaue Ausführung folgt der Nummer am Teil.",
+        "brand_faq_q4": "Welche Pentair-Teile werden häufig angefragt?",
+        "brand_faq_a4": "Transferpumpen der Linien Pentair Water, Nocchi und Sta-Rite, darunter PGA 60-40 M / N6232130, sowie Teile für Wasseraufbereitung und Filtration. Nennen Sie die volle Nummer, nicht nur „Pentair-Pumpe“ oder „PGA“.",
+        "brand_faq_q5": "Reicht die Baureihe PGA ohne Teilenummer?",
+        "brand_faq_a5": "Meist nicht, weil Phasenlage (M/T), P/N und Anschluss je nach Nummer differieren. Geben Sie die Nummer vom physischen Teil an. Diese Seite betrifft Transferpumpen und Wassertechnik-Teile, nicht eine vollständige Produktliste.",
+        "brand_faq_q6": "Was soll auf Fotos zu sehen sein?",
+        "brand_faq_a6": "Die Nummer am Pumpengehäuse oder Typenschild (z. B. PGA 60-40 M, N6232130) und, wenn vorhanden, Spannung. Unscharfe Fotos ohne Nummern helfen wenig.",
+        "bx_note": "Pentair ist eine Marke für Wassertechnik (USA), einschließlich Filtration, Fluid Handling und Transferpumpen der Linien Pentair Water, Nocchi und Sta-Rite (u. a. PGA 60-40 M / N6232130). Die Nennung dient ausschließlich der Identifikation der Produkte. Angaben basieren auf öffentlich zugänglichen Quellen und auf den vorliegenden Artikelbeschreibungen. Stand: Dezember 2026."
+      },
+      "en": {
+        "meta_title": "Pentair spare parts | ABCspareparts",
+        "meta_description": "Pentair spare parts for water treatment and transfer pumps, incl. PGA 60-40 M (N6232130). Send the part number – enquiry often within 24 hours.",
+        "brand_h1": "Pentair – water treatment, filtration and transfer pumps",
+        "brand_intro": "Pentair is a US water-technology manufacturer. Public sources cite a 1966 founding and water treatment, filtration, fluid handling, and industrial and transfer pumps, including the Pentair Water, Nocchi and Sta-Rite lines. Listed part PGA 60-40 M is recorded as Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. This page covers transfer pumps and water-technology parts, not a full product catalogue.",
+        "brand_intro_p2": "Request pumps, filters and fluid-handling parts through ABCspareparts: quote the number from the part, a quote often within 24 hours, delivery in Europe.",
+        "related_intro": "Other brands for pumps, water treatment and filtration:",
+        "bx_about_title": "About Pentair",
+        "bx_about_text": "<p>Pentair is a US manufacturer. Public sources cite water treatment, filtration, fluid handling, and industrial and transfer pumps. Founding is given as 1966; public accounts derive the name from the five founders (penta) and the air products then planned (air). The later focus is water technology. In 2004 Pentair acquired Wicor Industries, including the Sta-Rite brand (pumps and filters). Sta-Rite is publicly dated to 1934 (USA). Nocchi is an Italian pump maker (public founding 1977); Sta-Rite acquired Nocchi in 1992. In 2018 Pentair separated its electrical business (nVent) and remained a water-technology company. Public sources state that Nocchi fresh-water pumps were marketed under Sta-Rite in Europe from 1 October 2018. The exact spare part is identified by its part number, not by an assumed series. This page covers transfer pumps and water-technology parts, not a full stock list.</p><p>Listed enquiries include PGA 60-40 M as Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. Public product data for series PGA describe self-priming liquid-ring pumps for diesel transfer: cast-iron casing, brass impeller, graphite/ceramic mechanical seal, max. liquid temperature 50 °C, recommended suction height 5 m with foot valve, max. operating pressure 6 bar, speed 2850 rpm. Public catalogues list N6232130 as PGA 60-40 M (single-phase) and N6232140 as PGA 60-40 T (three-phase). Flow, head, port size and motor power differ across public lists; they are not adopted here as fixed values. The exact design follows the number on the part.</p>",
+        "bx_products_title": "Pentair parts often requested",
+        "bx_products_intro": "Typical requests cover:",
+        "bx_products_list": "<li>Self-priming diesel transfer pumps of series PGA (listed: PGA 60-40 M, P/N N6232130, Nocchi / Pentair Water (Sta-Rite); item description Self-priming electric diesel transfer pump for diesel and other light hydrocarbons)</li><li>Other industrial and transfer pumps of the Pentair Water, Nocchi and Sta-Rite lines with a full number from the documentation</li><li>Water-treatment, filtration and fluid-handling parts when the number is known</li>",
+        "bx_tech_title": "What matters in a Pentair enquiry",
+        "bx_tech_list": "<li><strong>Part number:</strong> full number from the nameplate or bill of materials (e.g. PGA 60-40 M and P/N N6232130), not only “Pentair pump” or “PGA”.</li><li><strong>Variant:</strong> do not mix M (single-phase in public catalogues) with T (three-phase, public N6232140).</li><li><strong>Medium:</strong> listed for diesel and other light hydrocarbons; do not assume a water pump.</li><li><strong>Photo:</strong> number on the part and, if present, the pump nameplate.</li>",
+        "bx_apps_title": "Typical applications",
+        "bx_apps_list": "<li>Diesel transfer and delivery assemblies</li><li>Agricultural and light industrial transfer</li><li>Water treatment, filtration and fluid handling</li><li>Maintenance of industrial and transfer pumps</li>",
+        "bx_request_title": "This information speeds up your enquiry",
+        "bx_request_list": "<li>Full part number (a photo helps)</li><li>Model code or P/N (e.g. N6232130) if stated</li><li>Quantity and required delivery date</li><li>Send the request only via ABCspareparts</li>",
+        "brand_faq_q1": "How do I request Pentair spare parts from ABCspareparts?",
+        "brand_faq_a1": "Send the part number, quantity and equipment context via the form. We review the request with no obligation.",
+        "brand_faq_q2": "Does ABCspareparts ship Pentair parts in Europe?",
+        "brand_faq_a2": "Yes. Route and lead time depend on the item and destination. We confirm details after your enquiry.",
+        "brand_faq_q3": "What is PGA 60-40 M / N6232130?",
+        "brand_faq_a3": "Listed enquiries record PGA 60-40 M as Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. Public catalogues name N6232130 as PGA 60-40 M (single-phase). Series PGA is publicly described as a self-priming pump for diesel transfer. The exact design follows the number on the part.",
+        "brand_faq_q4": "Which Pentair parts are often requested?",
+        "brand_faq_a4": "Transfer pumps of the Pentair Water, Nocchi and Sta-Rite lines, including PGA 60-40 M / N6232130, plus water-treatment and filtration parts. Give the full number, not only “Pentair pump” or “PGA”.",
+        "brand_faq_q5": "Is series PGA enough without a part number?",
+        "brand_faq_a5": "Usually not, because phase (M/T), P/N and connection differ by number. State the number from the physical part. This page covers transfer pumps and water-technology parts, not a full product list.",
+        "brand_faq_q6": "What should photos show?",
+        "brand_faq_a6": "The number on the pump casing or nameplate (e.g. PGA 60-40 M, N6232130) and, if present, voltage. Blurry photos without numbers help little.",
+        "bx_note": "Pentair is a name for water technology (USA), including filtration, fluid handling and transfer pumps of the Pentair Water, Nocchi and Sta-Rite lines (including PGA 60-40 M / N6232130), mentioned solely to identify products. Information is based on publicly available sources and on the item descriptions on file. As of December 2026."
+      },
+      "it": {
+        "meta_title": "Pentair Ricambi | ABCspareparts",
+        "meta_description": "Pentair ricambi per trattamento acque e pompe di trasferimento, tra cui PGA 60-40 M (N6232130). Invii il codice – richiesta spesso entro 24 ore.",
+        "brand_h1": "Pentair – trattamento acque, filtrazione e pompe di trasferimento",
+        "brand_intro": "Pentair è un produttore statunitense di tecnologia per l’acqua. Le fonti pubbliche citano la fondazione nel 1966 e il trattamento acque, la filtrazione, il fluid handling e le pompe industriali e di trasferimento, comprese le linee Pentair Water, Nocchi e Sta-Rite. Il ricambio elencato PGA 60-40 M figura come Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. Questa pagina riguarda pompe di trasferimento e ricambi di tecnologia per l’acqua, non un catalogo completo.",
+        "brand_intro_p2": "Richieda pompe, filtri e componenti di fluid handling tramite ABCspareparts: indichi il numero sul pezzo, preventivo spesso entro 24 ore, consegna in Europa.",
+        "related_intro": "Altre marche per pompe, trattamento acque e filtrazione:",
+        "bx_about_title": "Chi è Pentair",
+        "bx_about_text": "<p>Pentair è un produttore statunitense. Le fonti pubbliche citano trattamento acque, filtrazione, fluid handling e pompe industriali e di trasferimento. La fondazione è indicata nel 1966; i resoconti pubblici fanno derivare il nome dai cinque fondatori (penta) e dai prodotti per l’aria allora previsti (air). In seguito il focus è la tecnologia per l’acqua. Nel 2004 Pentair acquisì Wicor Industries, compreso il marchio Sta-Rite (pompe e filtri). Sta-Rite è datato pubblicamente al 1934 (USA). Nocchi è un produttore italiano di pompe (fondazione pubblica 1977); Sta-Rite acquisì Nocchi nel 1992. Nel 2018 Pentair separò il ramo elettrico (nVent) e restò un’azienda di tecnologia per l’acqua. Le fonti pubbliche indicano che le pompe per acqua dolce Nocchi furono commercializzate in Europa sotto Sta-Rite dal 1° ottobre 2018. Il ricambio esatto si identifica con il numero di parte, non con una serie ipotizzata. Questa pagina riguarda pompe di trasferimento e ricambi di tecnologia per l’acqua, non un elenco completo di magazzino.</p><p>Le richieste elencate riguardano PGA 60-40 M come Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. I dati prodotto pubblici della serie PGA descrivono pompe autoadescanti ad anello liquido per trasferimento gasolio: corpo in ghisa, girante in ottone, tenuta meccanica grafite/ceramica, temperatura max. del liquido 50 °C, altezza di aspirazione consigliata 5 m con valvola di piede, pressione max. di esercizio 6 bar, velocità 2850 giri/min. I cataloghi pubblici indicano N6232130 come PGA 60-40 M (monofase) e N6232140 come PGA 60-40 T (trifase). Portata, prevalenza, attacco e potenza del motore differiscono tra le liste pubbliche; qui non sono ripresi come valori fissi. L’esecuzione esatta segue il numero sul pezzo.</p>",
+        "bx_products_title": "Ricambi Pentair richiesti di frequente",
+        "bx_products_intro": "Le richieste tipiche riguardano:",
+        "bx_products_list": "<li>Pompe autoadescanti di trasferimento gasolio della serie PGA (elencata: PGA 60-40 M, P/N N6232130, Nocchi / Pentair Water (Sta-Rite); nella descrizione Self-priming electric diesel transfer pump for diesel and other light hydrocarbons)</li><li>Altre pompe industriali e di trasferimento delle linee Pentair Water, Nocchi e Sta-Rite con numero completo dalla documentazione</li><li>Ricambi per trattamento acque, filtrazione e fluid handling quando il numero è noto</li>",
+        "bx_tech_title": "Cosa conta in una richiesta Pentair",
+        "bx_tech_list": "<li><strong>Numero di parte:</strong> numero completo dalla targhetta o dalla distinta (es. PGA 60-40 M e P/N N6232130), non solo «pompa Pentair» o «PGA».</li><li><strong>Esecuzione:</strong> non scambiare M (monofase nei cataloghi pubblici) con T (trifase, pubblico N6232140).</li><li><strong>Fluido:</strong> elencata per gasolio e altri idrocarburi leggeri; non assumere una pompa per acqua.</li><li><strong>Foto:</strong> numero sul pezzo e, se presente, targhetta della pompa.</li>",
+        "bx_apps_title": "Applicazioni tipiche",
+        "bx_apps_list": "<li>Trasferimento gasolio e gruppi di erogazione</li><li>Travaso agricolo e industriale leggero</li><li>Trattamento acque, filtrazione e fluid handling</li><li>Manutenzione di pompe industriali e di trasferimento</li>",
+        "bx_request_title": "Questi dati accelerano la richiesta",
+        "bx_request_list": "<li>Numero di parte completo (una foto aiuta)</li><li>Codice modello o P/N (es. N6232130) se indicato</li><li>Quantità e data di consegna</li><li>Richiesta solo tramite ABCspareparts</li>",
+        "brand_faq_q1": "Come richiedo ricambi Pentair ad ABCspareparts?",
+        "brand_faq_a1": "Invii numero di parte, quantità e contesto impianto con il modulo. Esaminiamo la richiesta senza impegno.",
+        "brand_faq_q2": "ABCspareparts spedisce pezzi Pentair in Europa?",
+        "brand_faq_a2": "Sì. Percorso e tempi dipendono dal pezzo e dalla destinazione. I dettagli si definiscono dopo la richiesta.",
+        "brand_faq_q3": "Che cos’è PGA 60-40 M / N6232130?",
+        "brand_faq_a3": "Nelle richieste elencate PGA 60-40 M figura come Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. I cataloghi pubblici indicano N6232130 come PGA 60-40 M (monofase). La serie PGA è descritta pubblicamente come pompa autoadescante per trasferimento gasolio. L’esecuzione esatta segue il numero sul pezzo.",
+        "brand_faq_q4": "Quali ricambi Pentair vengono chiesti di frequente?",
+        "brand_faq_a4": "Pompe di trasferimento delle linee Pentair Water, Nocchi e Sta-Rite, tra cui PGA 60-40 M / N6232130, e ricambi per trattamento acque e filtrazione. Indichi il numero completo, non solo «pompa Pentair» o «PGA».",
+        "brand_faq_q5": "Basta la serie PGA senza numero di parte?",
+        "brand_faq_a5": "Di solito no, perché fase (M/T), P/N e attacco differiscono per numero. Indichi il numero del pezzo fisico. Questa pagina riguarda pompe di trasferimento e ricambi di tecnologia per l’acqua, non un elenco completo.",
+        "brand_faq_q6": "Cosa deve vedere la foto?",
+        "brand_faq_a6": "Il numero sul corpo pompa o sulla targhetta (es. PGA 60-40 M, N6232130) e, se presente, la tensione. Foto sfocate senza numeri aiutano poco.",
+        "bx_note": "Pentair è un nome di tecnologia per l’acqua (USA), comprese filtrazione, fluid handling e pompe di trasferimento delle linee Pentair Water, Nocchi e Sta-Rite (tra cui PGA 60-40 M / N6232130), citato solo per identificare i prodotti. Informazioni da fonti pubbliche e dalle descrizioni articolo in archivio. Aggiornato: dicembre 2026."
+      },
+      "es": {
+        "meta_title": "Pentair Recambios | ABCspareparts",
+        "meta_description": "Pentair recambios de tratamiento de agua y bombas de transferencia, p. ej. PGA 60-40 M (N6232130). Envíe la referencia – solicitud a menudo en 24 h.",
+        "brand_h1": "Pentair – tratamiento de agua, filtración y bombas de transferencia",
+        "brand_intro": "Pentair es un fabricante estadounidense de tecnología del agua. Las fuentes públicas citan la fundación en 1966 y el tratamiento de agua, la filtración, el manejo de fluidos y las bombas industriales y de transferencia, incluidas las líneas Pentair Water, Nocchi y Sta-Rite. El recambio listado PGA 60-40 M figura como Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. Esta página cubre bombas de transferencia y recambios de tecnología del agua, no un catálogo completo.",
+        "brand_intro_p2": "Solicite bombas, filtros y componentes de manejo de fluidos a ABCspareparts: indique el número de la pieza, presupuesto a menudo en 24 horas, entrega en Europa.",
+        "related_intro": "Otras marcas de bombas, tratamiento de agua y filtración:",
+        "bx_about_title": "Sobre Pentair",
+        "bx_about_text": "<p>Pentair es un fabricante estadounidense. Las fuentes públicas citan tratamiento de agua, filtración, manejo de fluidos y bombas industriales y de transferencia. La fundación se indica en 1966; los relatos públicos derivan el nombre de los cinco fundadores (penta) y de los productos de aire entonces previstos (air). Más adelante el foco es la tecnología del agua. En 2004 Pentair adquirió Wicor Industries, incluida la marca Sta-Rite (bombas y filtros). Sta-Rite se data públicamente en 1934 (EE. UU.). Nocchi es un fabricante italiano de bombas (fundación pública 1977); Sta-Rite adquirió Nocchi en 1992. En 2018 Pentair separó el negocio eléctrico (nVent) y permaneció como empresa de tecnología del agua. Las fuentes públicas indican que las bombas de agua dulce Nocchi se comercializaron en Europa bajo Sta-Rite desde el 1 de octubre de 2018. El recambio exacto se identifica por el número de pieza, no por una serie supuesta. Esta página cubre bombas de transferencia y recambios de tecnología del agua, no un listado completo de stock.</p><p>Las solicitudes listadas cubren PGA 60-40 M como Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. Los datos de producto públicos de la serie PGA describen bombas autocebantes de anillo líquido para transferencia de gasóleo: cuerpo de fundición, impulsor de latón, cierre mecánico grafito/cerámica, temperatura máx. del líquido 50 °C, altura de succión recomendada 5 m con válvula de pie, presión máx. de servicio 6 bar, velocidad 2850 rpm. Los catálogos públicos indican N6232130 como PGA 60-40 M (monofásica) y N6232140 como PGA 60-40 T (trifásica). Caudal, altura, conexión y potencia del motor difieren entre listas públicas; aquí no se adoptan como valores fijos. El diseño exacto sigue el número de la pieza.</p>",
+        "bx_products_title": "Recambios Pentair solicitados con frecuencia",
+        "bx_products_intro": "Las solicitudes habituales abarcan:",
+        "bx_products_list": "<li>Bombas autocebantes de transferencia de gasóleo de la serie PGA (listada: PGA 60-40 M, P/N N6232130, Nocchi / Pentair Water (Sta-Rite); en la descripción Self-priming electric diesel transfer pump for diesel and other light hydrocarbons)</li><li>Otras bombas industriales y de transferencia de las líneas Pentair Water, Nocchi y Sta-Rite con número completo de la documentación</li><li>Recambios de tratamiento de agua, filtración y manejo de fluidos cuando se conoce el número</li>",
+        "bx_tech_title": "Qué importa en una solicitud Pentair",
+        "bx_tech_list": "<li><strong>Número de pieza:</strong> número completo de la placa o de la lista (p. ej. PGA 60-40 M y P/N N6232130), no solo «bomba Pentair» o «PGA».</li><li><strong>Ejecución:</strong> no mezclar M (monofásica en catálogos públicos) con T (trifásica, público N6232140).</li><li><strong>Fluido:</strong> listada para gasóleo y otros hidrocarburos ligeros; no asumir una bomba de agua.</li><li><strong>Foto:</strong> número en la pieza y, si existe, placa de la bomba.</li>",
+        "bx_apps_title": "Aplicaciones típicas",
+        "bx_apps_list": "<li>Transferencia de gasóleo y grupos de suministro</li><li>Trasiego agrícola e industrial ligero</li><li>Tratamiento de agua, filtración y manejo de fluidos</li><li>Mantenimiento de bombas industriales y de transferencia</li>",
+        "bx_request_title": "Estos datos aceleran su solicitud",
+        "bx_request_list": "<li>Número de pieza completo (una foto ayuda)</li><li>Código de modelo o P/N (p. ej. N6232130) si está indicado</li><li>Cantidad y fecha de entrega</li><li>Solicitud solo a través de ABCspareparts</li>",
+        "brand_faq_q1": "¿Cómo solicito recambios Pentair a ABCspareparts?",
+        "brand_faq_a1": "Envíe número de pieza, cantidad y contexto de equipo con el formulario. Revisamos la solicitud sin compromiso.",
+        "brand_faq_q2": "¿ABCspareparts envía piezas Pentair en Europa?",
+        "brand_faq_a2": "Sí. Ruta y plazo dependen de la pieza y del destino. Los detalles se confirman tras su solicitud.",
+        "brand_faq_q3": "¿Qué es PGA 60-40 M / N6232130?",
+        "brand_faq_a3": "En las solicitudes listadas, PGA 60-40 M figura como Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. Los catálogos públicos indican N6232130 como PGA 60-40 M (monofásica). La serie PGA se describe públicamente como bomba autocebante para transferencia de gasóleo. El diseño exacto sigue el número de la pieza.",
+        "brand_faq_q4": "¿Qué recambios Pentair se solicitan con frecuencia?",
+        "brand_faq_a4": "Bombas de transferencia de las líneas Pentair Water, Nocchi y Sta-Rite, entre ellas PGA 60-40 M / N6232130, y recambios de tratamiento de agua y filtración. Indique el número completo, no solo «bomba Pentair» o «PGA».",
+        "brand_faq_q5": "¿Basta la serie PGA sin número de pieza?",
+        "brand_faq_a5": "Por lo general no, porque la fase (M/T), el P/N y la conexión difieren según el número. Indique el número de la pieza física. Esta página cubre bombas de transferencia y recambios de tecnología del agua, no un listado completo.",
+        "brand_faq_q6": "¿Qué deben mostrar las fotos?",
+        "brand_faq_a6": "El número en el cuerpo de la bomba o en la placa (p. ej. PGA 60-40 M, N6232130) y, si existe, la tensión. Fotos borrosas sin números ayudan poco.",
+        "bx_note": "Pentair es un nombre de tecnología del agua (EE. UU.), incluidas filtración, manejo de fluidos y bombas de transferencia de las líneas Pentair Water, Nocchi y Sta-Rite (entre ellas PGA 60-40 M / N6232130), mencionado solo para identificar los productos. Información de fuentes públicas y de las descripciones de artículo en archivo. Actualizado: diciembre de 2026."
+      },
+      "fr": {
+        "meta_title": "Pentair Pièces | ABCspareparts",
+        "meta_description": "Pentair pièces pour traitement de l’eau et pompes de transfert, dont PGA 60-40 M (N6232130). Indiquez la référence – demande souvent sous 24 h.",
+        "brand_h1": "Pentair – traitement de l’eau, filtration et pompes de transfert",
+        "brand_intro": "Pentair est un fabricant américain de technologies de l’eau. Les sources publiques citent la fondation en 1966 ainsi que le traitement de l’eau, la filtration, le fluid handling et les pompes industrielles et de transfert, y compris les lignes Pentair Water, Nocchi et Sta-Rite. La pièce listée PGA 60-40 M figure comme Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. Cette page concerne les pompes de transfert et les pièces de technologies de l’eau, non un catalogue complet.",
+        "brand_intro_p2": "Demandez pompes, filtres et pièces de fluid handling via ABCspareparts : indiquez le numéro sur la pièce, devis souvent sous 24 heures, livraison en Europe.",
+        "related_intro": "Autres marques pour pompes, traitement de l’eau et filtration :",
+        "bx_about_title": "À propos de Pentair",
+        "bx_about_text": "<p>Pentair est un fabricant américain. Les sources publiques citent le traitement de l’eau, la filtration, le fluid handling et les pompes industrielles et de transfert. La fondation est indiquée en 1966 ; les récits publics font dériver le nom des cinq fondateurs (penta) et des produits d’air alors prévus (air). Le focus ultérieur est la technologie de l’eau. En 2004, Pentair a acquis Wicor Industries, y compris la marque Sta-Rite (pompes et filtres). Sta-Rite est datée publiquement de 1934 (États-Unis). Nocchi est un fabricant italien de pompes (fondation publique 1977) ; Sta-Rite a acquis Nocchi en 1992. En 2018, Pentair a séparé l’activité électrique (nVent) et est resté une entreprise de technologies de l’eau. Les sources publiques indiquent que les pompes d’eau douce Nocchi ont été commercialisées en Europe sous Sta-Rite à compter du 1er octobre 2018. La pièce exacte s’identifie par son numéro, non par une série supposée. Cette page concerne les pompes de transfert et les pièces de technologies de l’eau, non une liste complète de stock.</p><p>Les demandes listées concernent PGA 60-40 M comme Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. Les données produit publiques de la série PGA décrivent des pompes auto-amorçantes à anneau liquide pour transfert de gazole : corps en fonte, turbine en laiton, garniture mécanique graphite/céramique, température max. du liquide 50 °C, hauteur d’aspiration recommandée 5 m avec clapet de pied, pression max. de service 6 bar, vitesse 2850 tr/min. Les catalogues publics indiquent N6232130 comme PGA 60-40 M (monophasé) et N6232140 comme PGA 60-40 T (triphasé). Débit, HMT, raccord et puissance moteur diffèrent selon les listes publiques ; ils ne sont pas repris ici comme valeurs fixes. L’exécution exacte suit le numéro sur la pièce.</p>",
+        "bx_products_title": "Pièces Pentair souvent demandées",
+        "bx_products_intro": "Les demandes typiques concernent :",
+        "bx_products_list": "<li>Pompes auto-amorçantes de transfert de gazole de la série PGA (listée : PGA 60-40 M, P/N N6232130, Nocchi / Pentair Water (Sta-Rite) ; dans la description Self-priming electric diesel transfer pump for diesel and other light hydrocarbons)</li><li>Autres pompes industrielles et de transfert des lignes Pentair Water, Nocchi et Sta-Rite avec numéro complet de la documentation</li><li>Pièces pour traitement de l’eau, filtration et fluid handling lorsque le numéro est connu</li>",
+        "bx_tech_title": "Ce qui compte dans une demande Pentair",
+        "bx_tech_list": "<li><strong>Numéro de pièce :</strong> numéro complet de la plaque ou de la nomenclature (p. ex. PGA 60-40 M et P/N N6232130), pas seulement « pompe Pentair » ou « PGA ».</li><li><strong>Exécution :</strong> ne pas mélanger M (monophasé dans les catalogues publics) et T (triphasé, public N6232140).</li><li><strong>Fluide :</strong> listée pour gazole et autres hydrocarbures légers ; ne pas supposer une pompe à eau.</li><li><strong>Photo :</strong> numéro sur la pièce et, s’il existe, plaque de la pompe.</li>",
+        "bx_apps_title": "Applications typiques",
+        "bx_apps_list": "<li>Transfert de gazole et groupes de distribution</li><li>Transvasement agricole et industriel léger</li><li>Traitement de l’eau, filtration et fluid handling</li><li>Maintenance de pompes industrielles et de transfert</li>",
+        "bx_request_title": "Ces informations accélèrent votre demande",
+        "bx_request_list": "<li>Numéro de pièce complet (une photo aide)</li><li>Code modèle ou P/N (p. ex. N6232130) s’il est indiqué</li><li>Quantité et date de livraison</li><li>Demande uniquement via ABCspareparts</li>",
+        "brand_faq_q1": "Comment demander des pièces Pentair à ABCspareparts ?",
+        "brand_faq_a1": "Envoyez numéro de pièce, quantité et contexte installation via le formulaire. Nous étudions la demande sans engagement.",
+        "brand_faq_q2": "ABCspareparts livre-t-il des pièces Pentair en Europe ?",
+        "brand_faq_a2": "Oui. Itinéraire et délai dépendent de la pièce et de la destination. Les détails se précisent après votre demande.",
+        "brand_faq_q3": "Que désigne PGA 60-40 M / N6232130 ?",
+        "brand_faq_a3": "Dans les demandes listées, PGA 60-40 M figure comme Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130. Les catalogues publics indiquent N6232130 comme PGA 60-40 M (monophasé). La série PGA est décrite publiquement comme pompe auto-amorçante pour transfert de gazole. L’exécution exacte suit le numéro sur la pièce.",
+        "brand_faq_q4": "Quelles pièces Pentair sont souvent demandées ?",
+        "brand_faq_a4": "Pompes de transfert des lignes Pentair Water, Nocchi et Sta-Rite, dont PGA 60-40 M / N6232130, et pièces pour traitement de l’eau et filtration. Indiquez le numéro complet, pas seulement « pompe Pentair » ou « PGA ».",
+        "brand_faq_q5": "La série PGA suffit-elle sans numéro de pièce ?",
+        "brand_faq_a5": "Le plus souvent non, car phase (M/T), P/N et raccord diffèrent selon le numéro. Indiquez le numéro de la pièce physique. Cette page concerne les pompes de transfert et les pièces de technologies de l’eau, non une liste complète.",
+        "brand_faq_q6": "Que doivent montrer les photos ?",
+        "brand_faq_a6": "Le numéro sur le corps de pompe ou la plaque (p. ex. PGA 60-40 M, N6232130) et, s’il est indiqué, la tension. Des photos floues sans numéros aident peu.",
+        "bx_note": "Pentair est un nom de technologies de l’eau (États-Unis), y compris filtration, fluid handling et pompes de transfert des lignes Pentair Water, Nocchi et Sta-Rite (dont PGA 60-40 M / N6232130), cité uniquement pour identifier les produits. Informations de sources publiques et des descriptions d’article en fichier. Mise à jour : décembre 2026."
+      }
+    }
   }
 }
