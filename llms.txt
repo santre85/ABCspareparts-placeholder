@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-188 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302370 part references.
+189 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302371 part references.
 
 - [Aalborg](https://abcspareparts.eu/marche/aalborg.html): 261 1171
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
@@ -142,6 +142,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Omec](https://abcspareparts.eu/marche/omec.html): AA34222022T001-C, AA34222051T001-C
 - [PALAZZANI](https://abcspareparts.eu/marche/palazzani.html): 0014140082, 0014140085, 0050120247, 0053070049 (+1 more)
 - [Parker](https://abcspareparts.eu/marche/parker.html): A36LB2126
+- [Pentair](https://abcspareparts.eu/marche/pentair.html): PGA 60-40 M
 - [Pepperl+Fuchs](https://abcspareparts.eu/marche/pepperl-plus-fuchs.html): 115794, NJ2-11-SN-G
 - [Pflitsch](https://abcspareparts.eu/marche/pflitsch.html): M16x1,5/8,0-5,0
 - [Phoenix Contact](https://abcspareparts.eu/marche/phoenix-contact.html): 1046805, 1085256, 2295554, 2296058 (+51 more)
@@ -1811,6 +1812,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [PALAZZANI 0053070049](https://abcspareparts.eu/marche/palazzani.html#quote=0053070049) — FUEL FILTER CARTRIDGE
 - [PALAZZANI 0053070050](https://abcspareparts.eu/marche/palazzani.html#quote=0053070050) — ENGINE OIL FILTER
 - [Parker A36LB2126](https://abcspareparts.eu/marche/parker.html#quote=A36LB2126) — Parker A36LB2126valve
+- [Pentair PGA 60-40 M](https://abcspareparts.eu/marche/pentair.html#quote=PGA%2060-40%20M) — Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite),…
 - [Pepperl+Fuchs 115794](https://abcspareparts.eu/marche/pepperl-plus-fuchs.html#quote=115794) — Retroreflective Sensor MLV12-54-G/76b/124/128
 - [Pepperl+Fuchs NJ2-11-SN-G](https://abcspareparts.eu/marche/pepperl-plus-fuchs.html#quote=NJ2-11-SN-G)
 - [Pflitsch M16x1,5/8,0-5,0](https://abcspareparts.eu/marche/pflitsch.html#quote=M16x1%2C5%2F8%2C0-5%2C0) — Winkelkabelverschraubung M16x1,5/8,0-5,*
@@ -2227,8 +2229,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 Indexable URLs only (no `?part=` / `?lang=` variants — those are client-side UX):
 
 - [Sitemap index](https://abcspareparts.eu/sitemap-index.xml)
-- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 188 high-priority brand URLs
-- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11789 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
+- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 189 high-priority brand URLs
+- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11788 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
 - [Success stories](https://abcspareparts.eu/sitemap-cases.xml)
 - [MVP part pages](https://abcspareparts.eu/sitemap-parts.xml) — dedicated `/parts/{brand}/{code}` URLs
 - [Core pages](https://abcspareparts.eu/sitemap.xml)

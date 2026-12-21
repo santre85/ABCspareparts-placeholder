@@ -23,7 +23,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/allen-bradley.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -119,7 +119,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/bosch-rexroth.html</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -533,7 +533,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/leuze.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -712,6 +712,12 @@ layout: none
     <priority>0.85</priority>
   </url>
   <url>
+    <loc>https://abcspareparts.eu/marche/pentair.html</loc>
+    <lastmod>2026-11-09</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.85</priority>
+  </url>
+  <url>
     <loc>https://abcspareparts.eu/marche/pepperl-plus-fuchs.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>weekly</changefreq>
@@ -791,7 +797,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/rexroth.html</loc>
-    <lastmod>2026-11-09</lastmod>
+    <lastmod>2026-12-19</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
@@ -911,7 +917,7 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/marche/siemens.html</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-18</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.85</priority>
   </url>
