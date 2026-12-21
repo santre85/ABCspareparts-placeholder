@@ -1,6 +1,6 @@
 {
   "source": "erp-priced-items.tsv",
-  "imported": "2026-12-18",
+  "imported": "2026-12-21",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -2398,6 +2398,16 @@
         {
           "part_number": "A36LB2126",
           "description": "Parker A36LB2126valve"
+        }
+      ]
+    },
+    {
+      "brand": "Pentair",
+      "brand_slug": "pentair",
+      "parts": [
+        {
+          "part_number": "PGA 60-40 M",
+          "description": "Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite),…"
         }
       ]
     },
