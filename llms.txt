@@ -22,7 +22,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-189 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302371 part references.
+190 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302372 part references.
 
 - [Aalborg](https://abcspareparts.eu/marche/aalborg.html): 261 1171
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
@@ -125,6 +125,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [METEOR](https://abcspareparts.eu/marche/meteor.html): 00.002.618
 - [Mettler Toledo](https://abcspareparts.eu/marche/mettler-toledo.html): 119106, 119171, 51119547, 51119999
 - [Minimax](https://abcspareparts.eu/marche/minimax.html): 186004
+- [MOGENSEN](https://abcspareparts.eu/marche/mogensen.html): 28-10-0381
 - [Mori Seiki](https://abcspareparts.eu/marche/mori-seiki.html): RIBSTAR BELT 15PK2008
 - [MOTOR POWER COMPANY](https://abcspareparts.eu/marche/motor-power-company.html): T.115.SR.7.R.L.17.501.A.16.116
 - [MST](https://abcspareparts.eu/marche/mst.html): 028603, 135859, 149826, 2485C041 (+15 more)
@@ -1717,6 +1718,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Mettler Toledo 51119547](https://abcspareparts.eu/parts/mettler-toledo/51119547.html) — PT100 Ofen DSC821E
 - [Mettler Toledo 51119999](https://abcspareparts.eu/parts/mettler-toledo/51119999.html) — Keramiksensor FRS 5+ (DSC 1/3)
 - [Minimax 186004](https://abcspareparts.eu/marche/minimax.html#quote=186004) — Düse Nozzle Ar/N2 - Art. Nr. 186004
+- [MOGENSEN 28-10-0381](https://abcspareparts.eu/marche/mogensen.html#quote=28-10-0381) — Siebbelag 10X Q MW=2,50
 - [Mori Seiki RIBSTAR BELT 15PK2008](https://abcspareparts.eu/marche/mori-seiki.html#quote=RIBSTAR%20BELT%2015PK2008) — Mori Seiki RIBSTAR BELT 15PK2008
 - [MOTOR POWER COMPANY T.115.SR.7.R.L.17.501.A.16.116](https://abcspareparts.eu/marche/motor-power-company.html#quote=T.115.SR.7.R.L.17.501.A.16.116) — Servomotor
 - [MST 028603](https://abcspareparts.eu/marche/mst.html#quote=028603) — O-Ring
@@ -2229,8 +2231,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 Indexable URLs only (no `?part=` / `?lang=` variants — those are client-side UX):
 
 - [Sitemap index](https://abcspareparts.eu/sitemap-index.xml)
-- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 189 high-priority brand URLs
-- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11788 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
+- [Brand pages with parts](https://abcspareparts.eu/sitemap-brand-parts.xml) — 190 high-priority brand URLs
+- [Other indexable brand pages](https://abcspareparts.eu/sitemap-brands.xml) — 11787 public /marche/ URLs (not duplicated in sitemap-brand-parts.xml)
 - [Success stories](https://abcspareparts.eu/sitemap-cases.xml)
 - [MVP part pages](https://abcspareparts.eu/sitemap-parts.xml) — dedicated `/parts/{brand}/{code}` URLs
 - [Core pages](https://abcspareparts.eu/sitemap.xml)
