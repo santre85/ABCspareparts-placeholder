@@ -8,6 +8,14 @@
       "brand_slug": "aalborg",
       "parts": [
         {
+          "part_number": "0389020080",
+          "description": "Membrane für DP32 (250 cm²) Rollmembrane NBR"
+        },
+        {
+          "part_number": "0389020083",
+          "description": "Membrane für DP33 (400 cm²) Rollmembrane NBR"
+        },
+        {
           "part_number": "261 1171",
           "description": "SAFETY VALVE, FULL LIFT, TYPE 25.912, DN32/50, PN40/16 Aalborg Industries Mission OC Boiler - Composite boiler Aalborg…"
         }
@@ -1074,16 +1082,6 @@
       ]
     },
     {
-      "brand": "Hübner Elektromaschinen AG",
-      "brand_slug": "hubner-elektromaschinen-ag",
-      "parts": [
-        {
-          "part_number": "GT9.06L/420k",
-          "description": "Hübner Tachogenerator GT9.06L/420kHübner GT 9.06 L / 420K Analog-Tacho / Longlife - DC - Tachogenerator20V bei 1000/min…"
-        }
-      ]
-    },
-    {
       "brand": "HUMPHREY",
       "brand_slug": "humphrey",
       "parts": [
@@ -1220,6 +1218,16 @@
       ]
     },
     {
+      "brand": "Hübner Elektromaschinen AG",
+      "brand_slug": "hubner-elektromaschinen-ag",
+      "parts": [
+        {
+          "part_number": "GT9.06L/420k",
+          "description": "Hübner Tachogenerator GT9.06L/420kHübner GT 9.06 L / 420K Analog-Tacho / Longlife - DC - Tachogenerator20V bei 1000/min…"
+        }
+      ]
+    },
+    {
       "brand": "ICE",
       "brand_slug": "ice",
       "parts": [
@@ -1230,6 +1238,10 @@
         {
           "part_number": "STS7041",
           "description": "Check Synchronising Protective Relay Référence n° : LDR STS7041 Indice : D"
+        },
+        {
+          "part_number": "STS7041 A/9848",
+          "description": "Relay"
         }
       ]
     },
@@ -1578,20 +1590,6 @@
       ]
     },
     {
-      "brand": "Kübler",
-      "brand_slug": "kubler",
-      "parts": [
-        {
-          "part_number": "279383",
-          "description": "1.667.200.009.2911.667.200.009.291 | K67.20.4.291/HT5VDC/0 | Impulszähler | 5 VDC/10 Hz |mit Flachstecker 0,8x2,8 mm |-…"
-        },
-        {
-          "part_number": "8.F5863.1234.G221",
-          "description": "1 =Klemmflansch, ø 58 mm, IP65 2 =ø10mmx20mm 3 =SSI, BiSS + 2048 ppr SinCos / 5 V DC 4 =M23-Stecker radial, 12-polig G=…"
-        }
-      ]
-    },
-    {
       "brand": "Kuhnke",
       "brand_slug": "kuhnke",
       "parts": [
@@ -1612,6 +1610,20 @@
         {
           "part_number": "KP22580HA2BL-C",
           "description": "Hochleistungs-Axiallüfter für industrielle Anwendungen.Technische Daten:Spannung: 220V AC (50/60Hz)Leistung: 42W / 52WN…"
+        }
+      ]
+    },
+    {
+      "brand": "Kübler",
+      "brand_slug": "kubler",
+      "parts": [
+        {
+          "part_number": "279383",
+          "description": "1.667.200.009.2911.667.200.009.291 | K67.20.4.291/HT5VDC/0 | Impulszähler | 5 VDC/10 Hz |mit Flachstecker 0,8x2,8 mm |-…"
+        },
+        {
+          "part_number": "8.F5863.1234.G221",
+          "description": "1 =Klemmflansch, ø 58 mm, IP65 2 =ø10mmx20mm 3 =SSI, BiSS + 2048 ppr SinCos / 5 V DC 4 =M23-Stecker radial, 12-polig G=…"
         }
       ]
     },
@@ -2322,6 +2334,10 @@
         {
           "part_number": "8020865",
           "description": "SOLENOID VALVE 3/2-WAY-600PSI"
+        },
+        {
+          "part_number": "84711-818-987",
+          "description": "Pressure Regulator / Druckregler 0,02-0,5 G1/4"
         },
         {
           "part_number": "DUSB-100/100",
@@ -3058,16 +3074,6 @@
       ]
     },
     {
-      "brand": "Römheld",
-      "brand_slug": "romheld",
-      "parts": [
-        {
-          "part_number": "HBZ 500160/100/100",
-          "description": "Zylinder"
-        }
-      ]
-    },
-    {
       "brand": "ROSS",
       "brand_slug": "ross",
       "parts": [
@@ -3084,6 +3090,16 @@
         {
           "part_number": "ELR.SO.SK70200-20X23E3 (ex: SK70220-20X21A3)",
           "description": "Endlagenrückmeldung wie folgt: / Limit switch box as follows: SK = Gehäuse aus Aluminiumdruckguss / Die-cast aluminium…"
+        }
+      ]
+    },
+    {
+      "brand": "Römheld",
+      "brand_slug": "romheld",
+      "parts": [
+        {
+          "part_number": "HBZ 500160/100/100",
+          "description": "Zylinder"
         }
       ]
     },
