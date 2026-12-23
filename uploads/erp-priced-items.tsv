@@ -32,6 +32,9 @@ item_code	brand	description
 0306.1115.4	Müller Martini	AnschlagUrsprungsland: CH Zolltarifnummer: 84409000 Gewicht: 0,302 KG
 0306.1116.4	Müller Martini	AnschlagUrsprungsland: CH Zolltarifnummer: 84409000 Gewicht: 0,292 KG
 031.033	R2 Rinaldi	031.033
+0389020080	AALBORG	Membrane für DP32 (250 cm²) Rollmembrane NBR
+0389020083	AALBORG	Membrane für DP33 (400 cm²) Rollmembrane NBR
+04231507	Deutz	Cylinder liner (previous number 04231226)
 0501 303 905	Mtu	Gasket
 0634713	HENGSTLER	HENGSTLER IMP.ZAE 24DC 7ST RO
 077048752	HÄBERLE	Schneckenrad ET H300-325-350 T6,05
@@ -113,13 +116,24 @@ item_code	brand	description
 1614A0039	BIESSE	Saugerplatte 160x152x24mm
 16501	Deutz	O-SEAL (1164515)
 1734-AENT	Rockwell	Ethernet Adapter
+1734-AENTR	Allen Bradley	POINT I/O Ethernet adapter module, 2 Ethernet ports
 1734-EP24DC	Rockwell	EXTENDED POWER MODULE
 1734-IB4	Rockwell	Input Module
+1734-IB8	Allen Bradley	POINT I/O 8-channel sinking digital input module
+1734-IB8S	Allen Bradley	POINT I/O 8-channel safety digital input module
+1734-IE8C	Allen Bradley	POINT I/O 8-channel high-density analog current input module
+1734-IR2	Allen Bradley	POINT I/O 2-channel RTD input module
+1734-IT2I	Allen Bradley	POINT I/O 2-channel thermocouple input module
 1734-MB	Allen Bradley	Allen Bradley 1734-MBAllen Bradley · Teminal Base Point I/O Allen Br 1734-MB · 1734-MB
 1734-OB4E	Rockwell	Output Module
+1734-OB8	Allen Bradley	POINT I/O 8-channel digital output module
+1734-OB8S	Allen Bradley	POINT I/O 8-channel safety digital output module
 1734-OE2C	Allen Bradley	Allen Bradley 1734-OE2CAllen Bradley · Analogue Output 4-2mA Allen B 1734-OE2C · 1734-OE2C
+1734-OE4C	Allen Bradley	POINT I/O 4-channel analog current output module
 1734-OV2V	Rockwell	ANALOG OUTPUT MODULE
+1734-TBCJC	Allen Bradley	POINT I/O terminal base with cold-junction compensation (CJC)
 1734-TBS	Rockwell	PLUG TYPE TERMINAL
+1734-TOP	Allen Bradley	POINT I/O terminal base with screw clamp, 8 terminations
 174126	MULAG	MULAG 174126
 1747-L552	Rockwell	Processor
 1747-L552 (NEW)	Rockwell	Processor
@@ -134,6 +148,8 @@ item_code	brand	description
 1756-M16SE	Rockwell	16 Axis Servo Module
 1756-M8SE	Rockwell	8 Axis Servo Module
 1756-PA72	Rockwell	POWER MODULE
+1783-US16T	Allen Bradley	Stratix 2000 16-port unmanaged switch
+1783-US8T	Allen Bradley	Stratix 2000 8T-port unmanaged switch
 1784-CF64	Rockwell	MEMORY CARD
 1794-IB16	Allen Bradley	Allen Bradley 1794-IB16Allen Bradley · Flex 16 Point Digital Input Module · 1794-IB16
 18.00.00.072	R2 Rinaldi	18.00.00.072
@@ -141,7 +157,7 @@ item_code	brand	description
 186004	Minimax	Düse Nozzle Ar/N2 - Art. Nr. 186004
 1FT7105-5AF71-1NL2	Siemens	Motor
 1LE1523-1CB29-0KB4-Z	Siemens	Motor{M1Y:380VD_50HZ_10HP} {M1Y:440VD_60HZ_10HP}-1:1 replacement for UD1808/2056935-001-002
-1LE1523-1CB29-0KB4-Z  F50+F70+H20+M11+M1Y+Q02+R12+R50+Y99	Siemens	1LE1523-1CB29-0KB4-ZF50+F70+H20+M11+M1Y+Q02+R12+R50+Y99Y99:spezielles MotordesignM1Y: 50Hz 380VD S3/50% 7.5kW, 60Hz 440VDS3/50% 7.5kWxxx:Bremse KFB10 
+1LE1523-1CB29-0KB4-Z  F50+F70+H20+M11+M1Y+Q02+R12+R50+Y99	Siemens	1LE1523-1CB29-0KB4-ZF50+F70+H20+M11+M1Y+Q02+R12+R50+Y99Y99:spezielles MotordesignM1Y: 50Hz 380VD S3/50% 7.5kW, 60Hz 440VDS3/50% 7.5kWxxx:Bremse KFB10
 1PH7912-1AB14-0AA0	Siemens	Replacement Fan
 1PV2V5‑22/08REC‑1MC70A1	Rexroth	Pump
 1SDA038324R0001	ABB	Getriebemotor für ABB-SACE Leistungsschalter, M/1 mit (1) (11) M/2 ,220-250 V DC; 0,85 ... 1,1 Un; 500 W, 200 W
@@ -208,10 +224,12 @@ item_code	brand	description
 2700356	Phoenix contact	PCR-PS20-1NO-1NC-24DC-SC
 2708274	Phoenix contact	Phoenix Contact 2708274PSI-MOS-PROFIB/FO 850 E (2708274)PHOENIX CONTACT · CONVERTER,PSIMOSPROFIBFO850E,PHOE-CON · PSI-MOS-PROFIB/FO 850 E (2708274)
 2711P-T12C4D1	Rockwell	HMI, PANEL VIEW PLUS
+2711P-T12W22D9P	Allen Bradley	PanelView Plus 7 graphic terminal
 2711P-T6C20D8	Allen Bradley	Allen Bradley 2711P-T6C20D8Allen Bradley · Panel View 600 Color Allen 2711P-T6C20D8 · 2711P-T6C20D8
 2711PT10C4D2	Rockwell	Panelview Plus
 2744416	Phoenix contact	Phoenix Contact 2744416PSM-ME-RS232/RS485-P (2744416)PHOENIX CONTACT · CONVERTER,INTFC,PHOE-CON,PSMMERS232RS48+ · PSM-ME-RS232/RS485-P (2744416)
 279383	Kübler	1.667.200.009.2911.667.200.009.291 | K67.20.4.291/HT5VDC/0 | Impulszähler | 5 VDC/10 Hz |mit Flachstecker 0,8x2,8 mm |-20÷85°C | Einbauzahler Anzeigev
+28-10-0381	Morgensen	Siebbelag 10X Q MW=2,50
 280106300	BIESSE	DRUCKFEDER FÜR VAKUUMTELLER
 28229150	SEW Eurodrive	TASTIERINO SEW DBG 60B-10 PER MOVIDRIVE MDX TIPO B
 2866242	Phoenix contact	Phoenix Contact 2866242QUINT-DC-UPS/24DC/40 (2866242)PHOENIX CONTACT · POSU,24VDC,42A,2866242,PHOE-CON · QUINT-DC-UPS/24DC/40 (2866242)
@@ -283,6 +301,7 @@ item_code	brand	description
 32751	Deutz	LUB OIL LINE
 32752	Deutz	LUBRICAT. OIL LINE
 32753	Deutz	LUBRICAT. OIL LINE
+350LE0150-PWR10A00-V5,0-M-R5	Rexroth	Pressure filter
 361605	HYDAC	ADAPTER FPU A2-5/8-18UNF OLAER (BAUGR)
 361619	HYDAC	ADAPTER FPU A1-M16x1,5 MINIMESS (BAUGR)
 365-8050-0097-RP	MEASUREX	PCBA Frame Controller IV(Refurb)
@@ -293,6 +312,33 @@ item_code	brand	description
 3D.1L.30.01	HERBORNER PUMPEN	Bearing 6205-2Z-N-C3Item 320.1
 3DIC08172 (Turcon-Variseal PVC100197-Z80S)	Trelleborg	Turcon Variseal spring-energized seal
 3E.3F.30.00	HERBORNER PUMPEN	Anti-friction bearing 3306-C3Item 320.2
+3GBP131260-ASK	ABB	ABB M3BP 132SMF 2 – three-phase cast iron motor for process industry, 5.5 kW, 2-pole (approx. 2900 rpm), 230/400 V D/Y, 50 Hz, IE3 Premium Efficiency,
+3RH2911-1FA22	Siemens	Front auxiliary switch block, 2 NO + 2 NC, current paths: 1 NO, 1 NC, 1 NC, 1 NO
+3RH2911-1HA31	Siemens	Auxiliary switch block, 3 NO + 1 NC, conducting paths: 1 NC, 1 NO
+3RN2010-1CW30	Siemens	Thermistor motor protection relay, 1 NO, 1 NC, BIMET 17.5
+3RT2015-1AP01	Siemens	Power contactor, 3 kW, 400 V AC / 230 V AC, 1 NO
+3RT2015-1BB41	Siemens	Power contactor, 3 kW, 400 V AC / 24 V DC, 1 NO
+3RT2016-1AP01	Siemens	Contactor, AC-3, 4 kW, 1 NO, 230 V AC 50/60 Hz
+3RT2018-1AP01	Siemens	Contactor, AC-3, 7.5 kW, 1 NO, 230 V AC 50/60 Hz
+3RT2024-1AP00	Siemens	Power contactor, 5.5 kW, 400 V AC / 230 V AC, 1 NO + 1 NC
+3RT2027-1AP00	Siemens	Power contactor, 15 kW, 400 V AC / 230 V AC, 1 NO + 1 NC
+3RT2028-1AP00	Siemens	Contactor, AC-3, 18.5 kW / 400 V, 1 NO + 1 NC, 230 V AC 50 Hz
+3RT2036-1AP00	Siemens	Power contactor, 22 kW, 400 V AC / 230 V AC, 1 NO + 1 NC
+3RT2046-1AP00	Siemens	Power contactor, 45 kW, 400 V AC / 230 V AC, 1 NO + 1 NC
+3RV2011-0GA10	Siemens	Motor circuit breaker, 0.45–0.63 A
+3RV2011-0JA10	Siemens	Motor circuit breaker, 0.7–1 A
+3RV2011-0KA10	Siemens	Motor circuit breaker, 0.9–1.25 A
+3RV2011-1CA10	Siemens	Motor circuit breaker, 1.8–2.5 A
+3RV2011-1FA10	Siemens	Motor circuit breaker, 3.5–5 A
+3RV2011-1JA10	Siemens	Motor circuit breaker, 7–10 A
+3RV2011-1KA10	Siemens	Motor circuit breaker, 9–12.5 A
+3RV2021-4BA10	Siemens	Motor circuit breaker, 13–20 A
+3RV2021-4EA10	Siemens	Motor circuit breaker, 27–32 A
+3RV2021-4FA10	Siemens	Motor circuit breaker, 34–40 A
+3RV2031-4JA10	Siemens	Motor circuit breaker, 54–65 A
+3RV2031-4UA10	Siemens	Motor circuit breaker, 32–40 A
+3RV2031-4VA10	Siemens	Motor circuit breaker, 35–45 A
+3RV2041-4MA10	Siemens	Circuit breaker, screw-type, 100 A
 3SU1052-2BC40-0AA0	Siemens	Siemens 3SU1052-2BC40-0AA0
 3SU1052-2BL10-0AA0	Siemens	Siemens 3SU1052-2BL10-0AA0
 3SU1400-1AA10-1BA0	Siemens	Siemens 3SU1400-1AA10-1BA0
@@ -310,8 +356,23 @@ item_code	brand	description
 466255	Rickmeier	Set of gearshafts R65/500 ZNet weight: 13,10 kg / pc.customs tariff code: 84139100
 47423	Deutz	COOLING WATER LINE
 49944	MST	SEAL KIT
+4WE 10 J5X/EG24N9K4/M	Rexroth	Directional control valve
+4WE 6 H6X/EG24N9K4	Rexroth	Directional control valve
+4WRKE16W000L-3X/6EG24K31/A1M-909	Rexroth	Proportional directional control valve
+50040097	Leuze	5-pin A-coded M12 female connector
+50104363	Leuze	Reflective tape, 749 x 914 mm-S
+50109295	Leuze	Optical distance sensor, 10 m
+50109701	Leuze	Inductive switch M18
+50112155	Leuze	Connector for AMS358
+50113726	Leuze	Optical distance sensor
+50130652	Leuze	Sensor connection cable M12, 4-pin, 5 m
+50132079	Leuze	5-pin M12 female connection cable
+50133521	Leuze	Inductive switch, 40 mm
 5054400244422044	NDW	Motorrolle (Typenschild: 24 V, 36 W, 400 U/min, IP54, 44/2022)
 5056817	FLEXLINK	Ersatzteil-Kit für Rutschkupplung
+5069-L320ERMS3	Allen Bradley	Compact GuardLogix SIL3 2.0/1.0M Motion
+5069-L320ERS2	Allen Bradley	PLC CPU unit, 1 MB memory, dual Ethernet ports, USB
+5069-RTB64-SCREW	Allen Bradley	Compact 5000 screw RTB
 5111584	FLEXLINK	Ersatzteil-Kit Einlaufgleitstück XL
 5111590	FLEXLINK	Antriebsrad XL
 5111591	FLEXLINK	Ersatzteil-Kit Führungen (XLER)
@@ -438,6 +499,10 @@ item_code	brand	description
 6AV6642-0BA01-1AX1 (NEW)	Siemens	6AV6642-0BA01-1AX1 (NEW)
 6AV6647-0AF11-3AX0	Siemens	DISPLAY, DIGITAL, 10.4" COLOR P/N: 6AV6647-0AF11-3AX0 (Siemens SIMATIC) Supplied with programming software
 6DR5622-0EG00-0AA0	Siemens	SIPART PS2 Smart, electropneumatic positioner, FOUNDATION Fieldbus, Ex/nEx, double-acting, SST enclosure, no window, for pneumatic linear and part-tur
+6EP1334-2BA20	Siemens	Power supply, 120–230 V AC / 24 V DC, 10 A
+6EP1336-2BA10	Siemens	Power supply, 120–230 V AC / 24 V DC, 20 A
+6EP1436-2BA10	Siemens	Power supply, 400–500 V AC / 24 V DC, 20 A
+6EP1961-2BA00	Siemens	SITOP SELECT diagnostic module, 24 V DC, 4 x 2–10 A
 6ES7318-3EL01-0AB0	Siemens	SCHEDA CPU SIEMENS 6ES7318-3EL01-0AB0 SIMATIC S7-300 CPU319 3PN/DP
 6ES7730-1AC24-0BA0	Siemens	SIMATIC IPC MD-57A
 6ES7822-1AE24-0YA5	Siemens	SIMATIC STEP 7 Prof. V20, Floating License
@@ -445,7 +510,7 @@ item_code	brand	description
 6SL3055-0AA00-5BA3 (NEW)	Siemens	6SL3055-0AA00-5BA3 (NEW)
 6SL3055-0AA00-5CA1	Siemens	Sensor Module
 6SL3055-0AA00-5CA2 (NEW)	Siemens	Sensor Module
-6SL3210-1PE34-8AL0	Siemens	SINAMICS G120/S120 POWER MODULE PM240-2 FSG C2 WITH BUILT IN BRAKING CHOPPER 3AC380-480V+10/-10% 47-63Hz OUTPUT HIGH OVERLOAD: 200kW FOR 200% 3S,150% 
+6SL3210-1PE34-8AL0	Siemens	SINAMICS G120/S120 POWER MODULE PM240-2 FSG C2 WITH BUILT IN BRAKING CHOPPER 3AC380-480V+10/-10% 47-63Hz OUTPUT HIGH OVERLOAD: 200kW FOR 200% 3S,150%
 6SL51201UE230SC1	Siemens	SINAMICS S220 Motor Module
 70.1.405810	R2 Rinaldi	70.1.405810
 700 429 033000	Mtu	O-RING 33 X 3,5
@@ -464,9 +529,10 @@ item_code	brand	description
 76.147.92.00	KUHNKE	Elettrovalvola
 761479100	KUHNKE	5/2 ELECTRICAL VALVE
 7633018	TLD	TLD 7633018
+7MF0340-1DM01-5AF2-Z A00+B11+E01+H01	Siemens	Furnace pressure transmitter, 4–20 mA
 7MH7114 - 1BA10	Siemens	Sensing Plate
 7MH7114-1AA10	Siemens	Sensing Plate
-8.F5863.1234.G221	Kübler	1 =Klemmflansch, ø 58 mm, IP65 2 =ø10mmx20mm 3 =SSI, BiSS + 2048 ppr SinCos / 5 V DC 4 =M23-Stecker radial, 12-polig G=SSI, Gray 2 =12bit ST 2 =12bit 
+8.F5863.1234.G221	Kübler	1 =Klemmflansch, ø 58 mm, IP65 2 =ø10mmx20mm 3 =SSI, BiSS + 2048 ppr SinCos / 5 V DC 4 =M23-Stecker radial, 12-polig G=SSI, Gray 2 =12bit ST 2 =12bit
 8020865	NORGREN	SOLENOID VALVE 3/2-WAY-600PSI
 80701.000507	ATLAS COPCO SCA	BALL JOINT ASSEMBLY
 8253854	SEW Eurodrive	Raddrizzatore SEW BGE 1.5
@@ -474,6 +540,7 @@ item_code	brand	description
 8440-2088	Woodward	Control - Easygen-3500XT-P2 Genset Controller../1-5A 24VDC
 8440-2088 (EX. 8440-1407 )	Woodward	Control - Easygen-3500XT-P2 Genset Controller../1-5A 24VDC
 8445-1046 (ex. 5448-902 )	Woodward	Esepro Profibus Gateway for Canopen Controllers
+84711-818-987	NORGREN	Pressure Regulator / Druckregler 0,02-0,5 G1/4
 85365019	Wenglor	SENSORE DISTANZA LASER TOF WENGLOR P1PY131
 855523	Handtmann	Vanes for the rotors
 855542	Handtmann	Rotor
@@ -511,6 +578,7 @@ AA34222022T001-C	Omec	OMT1-IE3 90L2 2,2kW 230/400V 50Hz V1Iso F-B / IP55 / PTC15
 AA34222051T001-C	Omec	OMT1-IE3 90L2 2,2kW 400/690V 50Hz B3 Iso F-B / IP55 / PTC150°C / Shaft 24j6 / Ral 7031 / Fixed with circlip
 AAX0052	Ingeteam	RS485 communication board
 ABC04016	CISCO	Cornetta per Cisco SPA504G (Serie SPA 500)
+ABZMS-41-1X	Rexroth	Floating level switch
 AC0502-0108	Powasert	KugellagerZolltarifnummer: 847990 Ursprungsland -NU Gewicht pro Stück: 0,011 kg
 AC0502-0155	Powasert	KugellagerZolltarifnummer: 847990 Ursprungsland -NU Gewicht pro Stück: 0,004 kg
 AC4110-0621-90	Powasert	Lamellen ( Satz, 5 Stk ) Zolltarifnummer: 847990 Ursprungsland -NU Gewicht pro Stück: 0,005 kg
@@ -525,6 +593,7 @@ ASF3-25RD-200240L	Steimel	Pump unit
 ATS-U M	Phoenix  Contact	SEPARATOR PLATE
 AX09 165/10	ALFAMATIC	PNEUMO-HYDRAULIC CYLINDER
 AZPF-11-008RCB20MB	BOSCH REXROTH	PumpRefurbished12 months warranty
+AZPG-22-036RDC15MB	Rexroth	Gear pump
 Arbeitszeit		Arbeitszeit
 B-SC9291	MADATEC	RED PTFE/WHITE SILICONE SEPTA, 9*1MM, 9MM BLUESHORT SCREW PP CAP, BONDED 6MM CENTRE HOLE(100PCS/PACK) - EQUIV.AGILENT 5190-7021
 B15159101	Kennametal	B159-850 50mm Conventional Long Venturi Boron Carbide Blast Nozzle, 1/2" Bore, 1-1/4" Entry, 50mm Thread
@@ -548,6 +617,9 @@ D201138L	valmet	CARD/MODULE BUS CONTROLLER METSO
 D201379L	valmet	BOARD MBB-IBC/IPS MOUNTING APPLICATION DCS SYSTEM FLASH FURNACE MODEL
 D201832L	valmet	POWER SUPPLY CONDITION FIX INPUT VOLTAGE 21...32 VDC OUTPUT VOLTAGE 5.3/24 VDC OUTPUT CURRENT 8/2 A
 D2171B6012W-2 ( EX. D2171B6012)	Ross	G1PL 2/2-WAY VALVE N.G.SOLENOID-OPERATED 24 VDCPart Number: 84812090Country of Origin: US
+DB 20 K1-1X/350XY	Rexroth	Pressure safety valve
+DBDS 20 K1X/315	Rexroth	Pressure relief valve
+DBDS 6 K1X/315	Rexroth	Pressure relief valve
 DEN9723701	Qualitrol	DEN9723701
 DH30	AMPLIDAN - DNH	DNH Horn without driver 345mm for DST100 RAL7035
 DMR-363X-1000	Cognex	DataMatrix reader, fixed mount with PowerGrid
@@ -559,7 +631,7 @@ DUSB-100/100	NORGREN	Cylinder
 DataMan 300 – 10.3mm Liquid Lens Kit	Cognex	Liquid lens kit
 ED6M-1-LR-Y	Tsubaki	Gear Box
 ELR.SO.SK70200-20X23E3 (ex: SK70220-20X21A3)	Rotork	Endlagenrückmeldung wie folgt: / Limit switch box as follows: SK = Gehäuse aus Aluminiumdruckguss / Die-cast aluminium enclosure 70 = Induktiver NAMUR
-EM1-1-1	Leg	Effektivwertmesser mit Grenzwertschalter 1w,Versorgung 24VDCEingang: 0...10VACAusgang: 0...10VDCStat. commodity no.: 85389091Origin: Germany, Weight: 
+EM1-1-1	Leg	Effektivwertmesser mit Grenzwertschalter 1w,Versorgung 24VDCEingang: 0...10VACAusgang: 0...10VDCStat. commodity no.: 85389091Origin: Germany, Weight:
 EMBSTS7041	ICE	Base for STS 7041
 EN580C.ML-BN12.HH2PB.21160.H	Baumer	Absoluter Drehgeber
 EN580C.ML-BN12.HH2PB.21160.H-11262807	Baumer	Absoluter Drehgeber EN580C
@@ -575,8 +647,9 @@ GT9.06L/420k	Hübner Elektromaschinen AG	Hübner Tachogenerator GT9.06L/420kHüb
 GXM7W.Z15	Elumatec	Encoder Abs. EMAX 8192x1024GXM7W.Z15
 Guarnizione coperchio 550 e11	Harmsco	Guarnizione EPDM/HIF7/24-HUR-BB-HP rif. HARMSCO 550-E
 HBZ 500160/100/100	Römheld	Zylinder
+HM 20-2X/400-C-K35-N	Rexroth	Pressure transmitter
 HMC3 250M-2 B3 55kW IE3@50 400/690@50 RAL9005	Hoyer Motors	Motor
-HPR-2H	Hi force	Hi-Force Model no.: HPR-2H, 50 tonnes pin and bush replacement tool kit incorporating Hi-Force HHA504 lightweight, aluminium, hollow piston hydraulic 
+HPR-2H	Hi force	Hi-Force Model no.: HPR-2H, 50 tonnes pin and bush replacement tool kit incorporating Hi-Force HHA504 lightweight, aluminium, hollow piston hydraulic
 HR-B1	Keyence	BATTERY MODEL HR-B1 FOR BARCODE READER KEYENCE HR-100B
 ID268508, DKC11.3-040-7-FW R911279433 (Refurbished)	Indramat	Servoregler
 IG0337	IFM	Induktiver Sensor IGA2005-ABOA/SL/LS-100AK/RT
@@ -609,7 +682,7 @@ MPL-B4560F-SJ22AA	Rockwell	SERVO MOTOR
 MPL-B540D-SJ24AA	Rockwell	SERVO MOTOR
 MREL119040212213	Mellor Electric	BRUSHLESS,DC MOTOR,24VDC,2346RPMP/N: DCB2106
 MSOEB-3-24V DC	Festo	Magnetspule
-Maintenance kit for EcoCondens-35	TERMET	1.Ionisation electrode Z1780.04.04.002.Electrode gasket Z1780.04.00.203. Ignition electrode Z1780.04.03.004. Gasket electrode Z1780.04.00.195. Gasket 
+Maintenance kit for EcoCondens-35	TERMET	1.Ionisation electrode Z1780.04.04.002.Electrode gasket Z1780.04.00.203. Ignition electrode Z1780.04.03.004. Gasket electrode Z1780.04.00.195. Gasket
 N01R-550-M (C081 R-C-V)	Euchner	Limit switch, 1 plunger
 NAFM3000-N03	SMC	Mist Separator
 NF7-5S1E1A001	Nivus	NIVUS NF7-5S1E1A001NIVUS NivuFlow 750 transmitter
@@ -623,8 +696,10 @@ OP-88679	Keyence	M12 connector, A-coded, 12-pin, female connector to open cable 
 OPTI-0050L0PB0016-D5S00S0E600IB	Keystone	OptiSeal weichdichtende Absperrklappe
 PA-DPS-88	Sontay	Pressure Transmitter
 PF33752100	Ter	Limit Switch PF33752100 TER Series 7000
+PGA 60-40 M	Pentair	Self-priming electric diesel transfer pump for diesel and other light hydrocarbons, Nocchi / Pentair Water (Sta-Rite), model PGA 60-40 M, P/N N6232130
 PGN-plus 64-2-AS / 371093	Schunk	Universal Gripper
 PKC50	Hi force	Hi-Force Model no.: PKC50, 50 tonne capacity comprehensive hydraulic puller kit comprising 2-jaw, 3-jaw, bearing pullers, bearing cup pullers and cros
+PRK46C/4P-M12	Leuze	Reflective photoelectric sensor
 PT00004423	PITCO	Digital Controller, 12 Keys
 PZ-51	Keyence	compact through-beam photoelectric sensor
 Presskopf PP520	Intercable tools	Presskopf PP520
@@ -660,6 +735,7 @@ SPC/141548	IMI NORGREN	Entkuppelzylinder 50/Hub=80mm EW P-Zyli*
 SPC/171502	IMI NORGREN	Zylinder SPC/171502
 SR-X100	Keyence	AI-Powered 1D/2D Code Reader – Standard Model (1.4 MP)
 STS7041	ICE	Check Synchronising Protective Relay Référence n° : LDR STS7041 Indice : D
+STS7041 A/9848	ICE	Relay
 SW10108-LN5/LN8/L05	Westlock	XT-90 Rhodium Magnum Switch Hermetically Sealed SPDT
 SYBTU2-PLP	Schneider Electric	battery module
 SYPM10K16H	Schneider Electric	Symmetra PX2 UPS Power Module
@@ -681,6 +757,7 @@ VHF28-12IO5	Ixys	Bridge rectifier: half-controlled
 VM321-10 (EX. VM221-10 )	ATR	Effektivwert-Messverstärker (rms/DC-Wandler)
 VP2310BD461MB200	IMI NORGREN	Proportional pressure control valve
 WA5-220S12E2	SJL	Power supply
+WE-1SP-M12X1	Rexroth	Filter clogging switch
 WKB 3T-*/S90	Turck	Steckverbinder 1/2" 5,3MM 2000MM PUR Ar*
 WM008766	Wayne	IGEM ISFS LON Board
 WSY2CSPS	Schneider Electric	UPS power supply Symmetra PX2
@@ -695,6 +772,6 @@ XP56918300002	Mtu	O-Ring Bottom – Oil Filter Seal
 XP56918300003	Mtu	O-Ring Top – Oil Filter Seal
 XPCSG-17BG	ABB	Wellrohr
 XY2CE1A250	Telemecanique	XY2CE1A250
-ZSM1-121L	SMC	Diaphragm type vacuum switch, ZSM1‑121 series, reed contact type, connection R 1/8, max. operating pressure 0.5 MPa, regulating range −27 to −80 kPa, 
+ZSM1-121L	SMC	Diaphragm type vacuum switch, ZSM1‑121 series, reed contact type, connection R 1/8, max. operating pressure 0.5 MPa, regulating range −27 to −80 kPa,
 ZUB0NFW0IP68	Nivus	NIVUS ZUB0NFW0IP68NIVUS protective housing for transmitters, type NFxx
 ZXL-726	KACON	Limit switch

@@ -184,6 +184,18 @@ layout: none
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://abcspareparts.eu/parts/aalborg/0389020080.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/parts/aalborg/0389020083.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://abcspareparts.eu/parts/deutz/04231507.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -2938,6 +2950,12 @@ layout: none
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://abcspareparts.eu/parts/norgren/84711-818-987.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
     <loc>https://abcspareparts.eu/parts/wenglor/85365019.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
@@ -4037,6 +4055,12 @@ layout: none
   </url>
   <url>
     <loc>https://abcspareparts.eu/parts/ice/sts7041.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://abcspareparts.eu/parts/ice/sts7041-a-9848.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

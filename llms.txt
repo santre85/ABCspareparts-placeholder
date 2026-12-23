@@ -22,9 +22,9 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-190 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302372 part references.
+190 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302376 part references.
 
-- [Aalborg](https://abcspareparts.eu/marche/aalborg.html): 261 1171
+- [Aalborg](https://abcspareparts.eu/marche/aalborg.html): 0389020080, 0389020083, 261 1171
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
 - [Allen Bradley](https://abcspareparts.eu/marche/allen-bradley.html): 150-F43NBD, 1734-AENTR, 1734-IB8, 1734-IB8S (+21 more)
@@ -86,7 +86,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [Hübner Elektromaschinen AG](https://abcspareparts.eu/marche/hubner-elektromaschinen-ag.html): GT9.06L/420k
 - [HUMPHREY](https://abcspareparts.eu/marche/humphrey.html): 41024VDC
 - [Hydac](https://abcspareparts.eu/marche/hydac.html): 2103421, 2108819, 2110629, 2114310 (+26 more)
-- [ICE](https://abcspareparts.eu/marche/ice.html): EMBSTS7041, STS7041
+- [ICE](https://abcspareparts.eu/marche/ice.html): EMBSTS7041, STS7041, STS7041 A/9848
 - [IFM](https://abcspareparts.eu/marche/ifm.html): EVC001, EVC100, EVC200, EVC500 (+14787 listino codes, search on page)
 - [IMI NORGREN](https://abcspareparts.eu/marche/imi-norgren.html): M/146140/600, M/P43314/11, QM/1525/75/27, QM/1525/75/29 (+5 more)
 - [Impa](https://abcspareparts.eu/marche/impa.html): 732658, 750551
@@ -137,7 +137,7 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 - [NEWHAVEN DISPLAY](https://abcspareparts.eu/marche/newhaven-display.html): NHD-0220JZ-FL-GBW
 - [NINGBO HONGBO WEITE MOTOR CO.,LTD](https://abcspareparts.eu/marche/ningbo-hongbo-weite-motor-co-ltd.html): HB18065HA2B
 - [NIVUS](https://abcspareparts.eu/marche/nivus.html): NF7-5S1E1A001, OCF-02W0ACE, ZUB0NFW0IP68
-- [Norgren](https://abcspareparts.eu/marche/norgren.html): 8020865, DUSB-100/100
+- [Norgren](https://abcspareparts.eu/marche/norgren.html): 8020865, 84711-818-987, DUSB-100/100
 - [NOVEXX](https://abcspareparts.eu/marche/novexx.html): A101972, A101974, A4895, A9029
 - [OILQUICK](https://abcspareparts.eu/marche/oilquick.html): 4113605F
 - [Omec](https://abcspareparts.eu/marche/omec.html): AA34222022T001-C, AA34222051T001-C
@@ -1337,6 +1337,8 @@ ABCspareparts maintains 145 enriched brand pages with detailed product informati
 
 Quotable part references. Large manufacturer listini publish a crawlable sample list on the brand page plus on-page search for the full catalog (codes only, no prices). Deep links use a URL hash (`#quote=CODE`) so Google indexes only the clean brand page — not `?part=` / `?lang=` query variants:
 
+- [Aalborg 0389020080](https://abcspareparts.eu/marche/aalborg.html#quote=0389020080) — Membrane für DP32 (250 cm²) Rollmembrane NBR
+- [Aalborg 0389020083](https://abcspareparts.eu/marche/aalborg.html#quote=0389020083) — Membrane für DP33 (400 cm²) Rollmembrane NBR
 - [Aalborg 261 1171](https://abcspareparts.eu/marche/aalborg.html#quote=261%201171) — SAFETY VALVE, FULL LIFT, TYPE 25.912, DN32/50, PN40/16 Aalborg Industries Mission OC Boiler - Composite boiler Aalborg…
 - [ABB listino](https://abcspareparts.eu/marche/abb.html) — 127792 codes searchable on page (no prices); try searching prefixes like 1SDA, 7TCA, 2CPX, 1STQ, 2CKA, 2CDS
 - [ABB 1SDA013676R1](https://abcspareparts.eu/marche/abb.html#quote=1SDA013676R1) — sample code from manufacturer list (request quote, no price shown)
@@ -1575,6 +1577,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Hydac 635143](https://abcspareparts.eu/marche/hydac.html#quote=635143) — Pressure gauge 0-400bar
 - [ICE EMBSTS7041](https://abcspareparts.eu/marche/ice.html#quote=EMBSTS7041) — Base for STS 7041
 - [ICE STS7041](https://abcspareparts.eu/marche/ice.html#quote=STS7041) — Check Synchronising Protective Relay Référence n° : LDR STS7041 Indice : D
+- [ICE STS7041 A/9848](https://abcspareparts.eu/marche/ice.html#quote=STS7041%20A%2F9848) — Relay
 - [IFM listino](https://abcspareparts.eu/marche/ifm.html) — 14787 codes searchable on page (no prices); try searching prefixes like EVC0, EVC1, EVC2, EVC5, EVC8, EVCA
 - [IFM EVC001](https://abcspareparts.eu/marche/ifm.html#quote=EVC001) — sample code from manufacturer list (request quote, no price shown)
 - [IFM EVC100](https://abcspareparts.eu/marche/ifm.html#quote=EVC100) — sample code from manufacturer list (request quote, no price shown)
@@ -1800,6 +1803,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [NIVUS OCF-02W0ACE](https://abcspareparts.eu/marche/nivus.html#quote=OCF-02W0ACE) — NIVUS OCF-02W0ACENIVUS OCM F Transmitter – ultrasonic doppler
 - [NIVUS ZUB0NFW0IP68](https://abcspareparts.eu/marche/nivus.html#quote=ZUB0NFW0IP68) — NIVUS ZUB0NFW0IP68NIVUS protective housing for transmitters, type NFxx
 - [Norgren 8020865](https://abcspareparts.eu/marche/norgren.html#quote=8020865) — SOLENOID VALVE 3/2-WAY-600PSI
+- [Norgren 84711-818-987](https://abcspareparts.eu/marche/norgren.html#quote=84711-818-987) — Pressure Regulator / Druckregler 0,02-0,5 G1/4
 - [Norgren DUSB-100/100](https://abcspareparts.eu/marche/norgren.html#quote=DUSB-100%2F100) — Cylinder
 - [NOVEXX A101972](https://abcspareparts.eu/marche/novexx.html#quote=A101972) — Label Sensor without Cable
 - [NOVEXX A101974](https://abcspareparts.eu/marche/novexx.html#quote=A101974) — Label Sensor (with Cable)
