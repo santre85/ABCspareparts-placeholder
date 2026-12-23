@@ -1,6 +1,6 @@
 {
   "source": "erp-priced-items.tsv",
-  "imported": "2026-12-21",
+  "imported": "2026-12-23",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -1926,6 +1926,16 @@
         {
           "part_number": "186004",
           "description": "Düse Nozzle Ar/N2 - Art. Nr. 186004"
+        }
+      ]
+    },
+    {
+      "brand": "MOGENSEN",
+      "brand_slug": "mogensen",
+      "parts": [
+        {
+          "part_number": "28-10-0381",
+          "description": "Siebbelag 10X Q MW=2,50"
         }
       ]
     },
