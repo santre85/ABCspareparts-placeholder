@@ -93,7 +93,6 @@ function generateLegalPage(pageName, lang, outputPath) {
     <section>
       <h2 data-i18n="s4_title">${t.s4_title}</h2>
       <p data-i18n="s4_content">${t.s4_content}</p>
-      <p data-i18n="s4_note">${t.s4_note}</p>
     </section>
     <section>
       <h2 data-i18n="s5_title">${t.s5_title}</h2>
