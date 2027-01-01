@@ -33,7 +33,6 @@ const FOOTER_I18N = {
     footer_shipping: 'Versand',
     footer_cookies: 'Cookies',
     footer_linkedin: 'LinkedIn',
-    footer_rights: 'Alle Rechte vorbehalten.',
     footer_trademark: FOOTER_TRADEMARK_COPY.de
   },
   en: {
@@ -47,7 +46,6 @@ const FOOTER_I18N = {
     footer_shipping: 'Shipping',
     footer_cookies: 'Cookies',
     footer_linkedin: 'LinkedIn',
-    footer_rights: 'All rights reserved.',
     footer_trademark: FOOTER_TRADEMARK_COPY.en
   },
   it: {
@@ -61,7 +59,6 @@ const FOOTER_I18N = {
     footer_shipping: 'Spedizione',
     footer_cookies: 'Cookie',
     footer_linkedin: 'LinkedIn',
-    footer_rights: 'Tutti i diritti riservati.',
     footer_trademark: FOOTER_TRADEMARK_COPY.it
   },
   es: {
@@ -75,7 +72,6 @@ const FOOTER_I18N = {
     footer_shipping: 'Envío',
     footer_cookies: 'Cookies',
     footer_linkedin: 'LinkedIn',
-    footer_rights: 'Todos los derechos reservados.',
     footer_trademark: FOOTER_TRADEMARK_COPY.es
   },
   fr: {
@@ -89,7 +85,6 @@ const FOOTER_I18N = {
     footer_shipping: 'Livraison',
     footer_cookies: 'Cookies',
     footer_linkedin: 'LinkedIn',
-    footer_rights: 'Tous droits réservés.',
     footer_trademark: FOOTER_TRADEMARK_COPY.fr
   }
 };
@@ -148,7 +143,6 @@ function buildFooterHtml(linkPrefix, options) {
         ${buildLinkedInFooterAnchor()}
       </div>
       <div class="footer-info">
-        <p>&copy; 2026 ABCspareparts. <span data-i18n="footer_rights">${escFooter(labels.footer_rights)}</span></p>
         <p id="abc-tm-disclaimer" class="footer-trademark" data-i18n="footer_trademark" data-abc-tm-disclaimer="1" role="note">${tm}</p>
       </div>
     </div>
