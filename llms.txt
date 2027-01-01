@@ -22,12 +22,12 @@ ABCspareparts supplies original parts and vetted alternatives for automation, ma
 
 ## Brand pages with quotable part numbers
 
-190 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302376 part references.
+190 manufacturer pages list specific part numbers from quotations, orders, or price lists — each code is clickable for a no-obligation enquiry (UI languages DE/EN/IT/ES/FR via the on-page selector). No list prices are published. Total: 302379 part references.
 
 - [Aalborg](https://abcspareparts.eu/marche/aalborg.html): 0389020080, 0389020083, 261 1171
 - [ABB](https://abcspareparts.eu/marche/abb.html): 1SDA013676R1, 7TCA017200R0001, 2CPX010000R9999, 1STQ000012W0000 (+127792 listino codes, search on page)
 - [Alfamatic](https://abcspareparts.eu/marche/alfamatic.html): AX09 165/10
-- [Allen Bradley](https://abcspareparts.eu/marche/allen-bradley.html): 150-F43NBD, 1734-AENTR, 1734-IB8, 1734-IB8S (+21 more)
+- [Allen Bradley](https://abcspareparts.eu/marche/allen-bradley.html): 150-F43NBD, 1734-AENTR, 1734-IB8, 1734-IB8S (+23 more)
 - [Alwitco](https://abcspareparts.eu/marche/alwitco.html): 2DEPFE000216
 - [Anton Paar](https://abcspareparts.eu/marche/anton-paar.html): 104453
 - [ASCON TECHNOLOGIC](https://abcspareparts.eu/marche/ascon-technologic.html): M100063
@@ -1391,6 +1391,8 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Allen Bradley 1783-US8T](https://abcspareparts.eu/marche/allen-bradley.html#quote=1783-US8T) — Stratix 2000 8T-port unmanaged switch
 - [Allen Bradley 1794-IB16](https://abcspareparts.eu/marche/allen-bradley.html#quote=1794-IB16) — Allen Bradley 1794-IB16Allen Bradley · Flex 16 Point Digital Input Module · 1794-IB16
 - [Allen Bradley 20AC030A0AYNANC0](https://abcspareparts.eu/marche/allen-bradley.html#quote=20AC030A0AYNANC0) — Allen Bradley 20AC030A0AYNANC0Allen Bradley · PowerFlex 70 AC Drive 30 A at 15 kW 20A · 20AC030A0AYNANC0
+- [Allen Bradley 22A-D6P0N104](https://abcspareparts.eu/marche/allen-bradley.html#quote=22A-D6P0N104) — PowerFlex 40P- 2.2 kW (3 HP) AC DRIVE
+- [Allen Bradley 22B-D010N104](https://abcspareparts.eu/marche/allen-bradley.html#quote=22B-D010N104) — POWERFLEX 40- 4 KW (5 HP) AC DRIVE
 - [Allen Bradley 25B-D4P0N104](https://abcspareparts.eu/marche/allen-bradley.html#quote=25B-D4P0N104) — Allen Bradley 25B-D4P0N104Allen Bradley · Drive Frequency 1.5KW Powerflex 525 · 25B-D4P0N104
 - [Allen Bradley 2711P-T12W22D9P](https://abcspareparts.eu/marche/allen-bradley.html#quote=2711P-T12W22D9P) — PanelView Plus 7 graphic terminal
 - [Allen Bradley 2711P-T6C20D8](https://abcspareparts.eu/marche/allen-bradley.html#quote=2711P-T6C20D8) — Allen Bradley 2711P-T6C20D8Allen Bradley · Panel View 600 Color Allen 2711P-T6C20D8 · 2711P-T6C20D8
@@ -2017,6 +2019,7 @@ Quotable part references. Large manufacturer listini publish a crawlable sample 
 - [Schneider Electric ZB5AA0TQ](https://abcspareparts.eu/marche/schneider-electric.html#quote=ZB5AA0TQ) — sample code from manufacturer list (request quote, no price shown)
 - [Schneider Electric ZB4BA1](https://abcspareparts.eu/marche/schneider-electric.html#quote=ZB4BA1) — sample code from manufacturer list (request quote, no price shown)
 - [Schneider Electric KTA2000CP32](https://abcspareparts.eu/marche/schneider-electric.html#quote=KTA2000CP32) — sample code from manufacturer list (request quote, no price shown)
+- [Schneider Electric HMIDM6600TM](https://abcspareparts.eu/marche/schneider-electric.html#quote=HMIDM6600TM) — P6 Display 12", 4:3
 - [Schneider Electric SYBTU2-PLP](https://abcspareparts.eu/marche/schneider-electric.html#quote=SYBTU2-PLP) — battery module
 - [Schneider Electric SYPM10K16H](https://abcspareparts.eu/marche/schneider-electric.html#quote=SYPM10K16H) — Symmetra PX2 UPS Power Module
 - [Schneider Electric WSY2CSPS](https://abcspareparts.eu/marche/schneider-electric.html#quote=WSY2CSPS) — UPS power supply Symmetra PX2

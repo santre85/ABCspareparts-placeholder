@@ -1,6 +1,6 @@
 {
   "source": "erp-priced-items.tsv",
-  "imported": "2026-12-23",
+  "imported": "2027-01-01",
   "note": "ERPNext items with supplier pricing (prices NOT included here, never published)",
   "brands": [
     {
@@ -140,6 +140,14 @@
         {
           "part_number": "20AC030A0AYNANC0",
           "description": "Allen Bradley 20AC030A0AYNANC0Allen Bradley · PowerFlex 70 AC Drive 30 A at 15 kW 20A · 20AC030A0AYNANC0"
+        },
+        {
+          "part_number": "22A-D6P0N104",
+          "description": "PowerFlex 40P- 2.2 kW (3 HP) AC DRIVE"
+        },
+        {
+          "part_number": "22B-D010N104",
+          "description": "POWERFLEX 40- 4 KW (5 HP) AC DRIVE"
         },
         {
           "part_number": "25B-D4P0N104",
@@ -1082,6 +1090,16 @@
       ]
     },
     {
+      "brand": "Hübner Elektromaschinen AG",
+      "brand_slug": "hubner-elektromaschinen-ag",
+      "parts": [
+        {
+          "part_number": "GT9.06L/420k",
+          "description": "Hübner Tachogenerator GT9.06L/420kHübner GT 9.06 L / 420K Analog-Tacho / Longlife - DC - Tachogenerator20V bei 1000/min…"
+        }
+      ]
+    },
+    {
       "brand": "HUMPHREY",
       "brand_slug": "humphrey",
       "parts": [
@@ -1214,16 +1232,6 @@
         {
           "part_number": "635143",
           "description": "Pressure gauge 0-400bar"
-        }
-      ]
-    },
-    {
-      "brand": "Hübner Elektromaschinen AG",
-      "brand_slug": "hubner-elektromaschinen-ag",
-      "parts": [
-        {
-          "part_number": "GT9.06L/420k",
-          "description": "Hübner Tachogenerator GT9.06L/420kHübner GT 9.06 L / 420K Analog-Tacho / Longlife - DC - Tachogenerator20V bei 1000/min…"
         }
       ]
     },
@@ -1590,6 +1598,20 @@
       ]
     },
     {
+      "brand": "Kübler",
+      "brand_slug": "kubler",
+      "parts": [
+        {
+          "part_number": "279383",
+          "description": "1.667.200.009.2911.667.200.009.291 | K67.20.4.291/HT5VDC/0 | Impulszähler | 5 VDC/10 Hz |mit Flachstecker 0,8x2,8 mm |-…"
+        },
+        {
+          "part_number": "8.F5863.1234.G221",
+          "description": "1 =Klemmflansch, ø 58 mm, IP65 2 =ø10mmx20mm 3 =SSI, BiSS + 2048 ppr SinCos / 5 V DC 4 =M23-Stecker radial, 12-polig G=…"
+        }
+      ]
+    },
+    {
       "brand": "Kuhnke",
       "brand_slug": "kuhnke",
       "parts": [
@@ -1610,20 +1632,6 @@
         {
           "part_number": "KP22580HA2BL-C",
           "description": "Hochleistungs-Axiallüfter für industrielle Anwendungen.Technische Daten:Spannung: 220V AC (50/60Hz)Leistung: 42W / 52WN…"
-        }
-      ]
-    },
-    {
-      "brand": "Kübler",
-      "brand_slug": "kubler",
-      "parts": [
-        {
-          "part_number": "279383",
-          "description": "1.667.200.009.2911.667.200.009.291 | K67.20.4.291/HT5VDC/0 | Impulszähler | 5 VDC/10 Hz |mit Flachstecker 0,8x2,8 mm |-…"
-        },
-        {
-          "part_number": "8.F5863.1234.G221",
-          "description": "1 =Klemmflansch, ø 58 mm, IP65 2 =ø10mmx20mm 3 =SSI, BiSS + 2048 ppr SinCos / 5 V DC 4 =M23-Stecker radial, 12-polig G=…"
         }
       ]
     },
@@ -3074,6 +3082,16 @@
       ]
     },
     {
+      "brand": "Römheld",
+      "brand_slug": "romheld",
+      "parts": [
+        {
+          "part_number": "HBZ 500160/100/100",
+          "description": "Zylinder"
+        }
+      ]
+    },
+    {
       "brand": "ROSS",
       "brand_slug": "ross",
       "parts": [
@@ -3090,16 +3108,6 @@
         {
           "part_number": "ELR.SO.SK70200-20X23E3 (ex: SK70220-20X21A3)",
           "description": "Endlagenrückmeldung wie folgt: / Limit switch box as follows: SK = Gehäuse aus Aluminiumdruckguss / Die-cast aluminium…"
-        }
-      ]
-    },
-    {
-      "brand": "Römheld",
-      "brand_slug": "romheld",
-      "parts": [
-        {
-          "part_number": "HBZ 500160/100/100",
-          "description": "Zylinder"
         }
       ]
     },
@@ -3185,6 +3193,10 @@
       "brand": "Schneider Electric",
       "brand_slug": "schneider-electric",
       "parts": [
+        {
+          "part_number": "HMIDM6600TM",
+          "description": "P6 Display 12\", 4:3"
+        },
         {
           "part_number": "SYBTU2-PLP",
           "description": "battery module"
