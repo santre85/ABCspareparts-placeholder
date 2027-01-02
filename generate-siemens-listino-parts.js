@@ -542,7 +542,7 @@ ${list}
 ${pageCount > 1 ? `<p class="pager">Seiten: ${pager.join(' · ')}</p>` : ''}
 <p><a href="../katalog.html">Alle Siemens-Serien</a> · <a href="../../../marche/siemens.html">Markenseite Siemens</a></p>
 </div></main>
-<footer><a href="../../../marche/siemens.html">Siemens</a>
+<footer><a href="../../../marche/siemens.html">Siemens</a> · © ABCspareparts
 <p id="abc-tm-disclaimer" class="footer-trademark" data-abc-tm-disclaimer="1" role="note">${escapeHtml(FOOTER_TRADEMARK_COPY.de)}</p>
 </footer>
 <script src="/footer-disclaimer.js" defer></script>
@@ -593,7 +593,7 @@ ${rows}
 </ul>
 <p><a href="../../marche/siemens.html">Zur Markenseite Siemens</a></p>
 </div></main>
-<footer><a href="../../marche/siemens.html">Siemens</a>
+<footer><a href="../../marche/siemens.html">Siemens</a> · © ABCspareparts
 <p id="abc-tm-disclaimer" class="footer-trademark" data-abc-tm-disclaimer="1" role="note">${escapeHtml(FOOTER_TRADEMARK_COPY.de)}</p>
 </footer>
 <script src="/footer-disclaimer.js" defer></script>
