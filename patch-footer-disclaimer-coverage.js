@@ -17,12 +17,12 @@ const SCRIPT = '<script src="/footer-disclaimer.js" defer></script>';
 const BRAND_CSS = `    ${CSS}`;
 const SERIE_CSS = CSS;
 
-const TERMS = {
-  de: 'AGB',
-  en: 'Terms',
-  it: 'Condizioni',
-  es: 'Términos',
-  fr: 'CGV'
+const RIGHTS = {
+  de: 'Alle Rechte vorbehalten.',
+  en: 'All rights reserved.',
+  it: 'Tutti i diritti riservati.',
+  es: 'Todos los derechos reservados.',
+  fr: 'Tous droits réservés.'
 };
 
 function jsonVal(s) {
@@ -31,14 +31,14 @@ function jsonVal(s) {
 
 function insertTranslationKeys(html) {
   let out = html;
-  for (const lang of Object.keys(TERMS)) {
-    const terms = TERMS[lang];
-    const needle = `"footer_terms":"${terms}"`;
-    const insert = `"footer_terms":"${terms}","footer_trademark":${jsonVal(COPY[lang])}`;
+  for (const lang of Object.keys(RIGHTS)) {
+    const rights = RIGHTS[lang];
+    const needle = `"footer_rights":"${rights}"`;
+    const insert = `"footer_rights":"${rights}","footer_trademark":${jsonVal(COPY[lang])}`;
     if (out.includes(`"footer_trademark":${jsonVal(COPY[lang])}`)) continue;
     const n = out.split(needle).length - 1;
     if (n !== 1) {
-      throw new Error(`expected 1 footer_terms (${lang}) match, got ${n}`);
+      throw new Error(`expected 1 footer_rights (${lang}) match, got ${n}`);
     }
     out = out.replace(needle, insert);
   }
@@ -56,10 +56,11 @@ function patchBrand(html, file) {
     if (!out.includes(cssMark)) throw new Error(`${file}: missing footer-info CSS`);
     out = out.replace(cssMark, `${cssMark}\n${BRAND_CSS}`);
   }
+  const infoMark =
+    '        <p>&copy; 2026 ABCspareparts. <span data-i18n="footer_rights">Alle Rechte vorbehalten.</span></p>';
   if (!out.includes('id="abc-tm-disclaimer"')) {
-    const infoOpen = '      <div class="footer-info">';
-    if (!out.includes(infoOpen)) throw new Error(`${file}: missing footer-info`);
-    out = out.replace(infoOpen, `${infoOpen}\n        ${DISCLAIMER_P}`);
+    if (!out.includes(infoMark)) throw new Error(`${file}: missing copyright line`);
+    out = out.replace(infoMark, `${infoMark}\n        ${DISCLAIMER_P}`);
   }
   if (!out.includes('src="/footer-disclaimer.js"')) {
     if (!/<\/body>/i.test(out)) throw new Error(`${file}: missing </body>`);
@@ -137,7 +138,7 @@ function main() {
     }
   }
 
-  const serieFooter = '<footer><a href="../../../marche/siemens.html">Siemens</a></footer>';
+  const serieFooter = '<footer><a href="../../../marche/siemens.html">Siemens</a> · © ABCspareparts</footer>';
   for (const file of listHtml(path.join(ROOT, 'parts/siemens/serie'))) {
     const orig = fs.readFileSync(file, 'utf8');
     const { html, skipped } = patchSerie(orig, path.relative(ROOT, file), serieFooter);
@@ -157,7 +158,7 @@ function main() {
 
   const katPath = path.join(ROOT, 'parts/siemens/katalog.html');
   const katOrig = fs.readFileSync(katPath, 'utf8');
-  const katFooter = '<footer><a href="../../marche/siemens.html">Siemens</a></footer>';
+  const katFooter = '<footer><a href="../../marche/siemens.html">Siemens</a> · © ABCspareparts</footer>';
   const kat = patchSerie(katOrig, 'parts/siemens/katalog.html', katFooter);
   if (kat.skipped === 'already') {
     stats.katalogPatched = 0;
